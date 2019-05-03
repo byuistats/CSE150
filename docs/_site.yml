@@ -1,0 +1,48 @@
+name: "CSE 150 Data Intuition and Insight"
+navbar:
+  title: "CSE 150"
+  left:
+    - text: "Syllabus"
+      icon: fa-paperclip
+      href: syllabus.html
+    - text: "Tools"
+      icon: fa-briefcase
+      href: tools.html
+    - text: "Tasks"
+      icon: fa-file-text
+      href: homework.html
+    - text: "Class Meeting"
+      icon: fa-university
+      href: class.html
+    - text: "Project"
+      icon: fa-tachometer
+      href: project.html
+    - text: Readings
+      icon: fa-book
+      menu:
+        - text: "Storytelling with data"
+          href: http://www.storytellingwithdata.com/book
+        - text: "Data formatting"
+          href: http://paldhous.github.io/ucb/2016/intro-data/index.html
+    - text: "Visit Me"
+      icon: fa-calendar
+      href: visitme.html
+output_dir: '.'
+output:
+  html_document:
+    lib_dir: site_libs
+    keep_md: true
+    toc: true
+    theme: readable
+    highlight: textmate
+    mathjax: null
+    toc_depth: 5
+    toc_float:
+      collapsed: false
+    includes:
+      in_header: header.html
+
+
+
+
+
