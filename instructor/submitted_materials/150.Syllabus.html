@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>150.Syllabus.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: "Segoe WPC", "Segoe UI", "SFUIText-Light", "HelveticaNeue-Light", sans-serif, "Droid Sans Fallback";
+	font-size: 14px;
+	padding: 0 12px;
+	line-height: 22px;
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	color: #4080D0;
+	text-decoration: none;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+h1 code,
+h2 code,
+h3 code,
+h4 code,
+h5 code,
+h6 code {
+	font-size: inherit;
+	line-height: auto;
+}
+
+a:hover {
+	color: #4080D0;
+	text-decoration: underline;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left: 5px solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 14px;
+	line-height: 19px;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+.mac code {
+	font-size: 12px;
+	line-height: 18px;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+/** Theming */
+
+.vscode-light,
+.vscode-light pre code {
+	color: rgb(30, 30, 30);
+}
+
+.vscode-dark,
+.vscode-dark pre code {
+	color: #DDD;
+}
+
+.vscode-high-contrast,
+.vscode-high-contrast pre code {
+	color: white;
+}
+
+.vscode-light code {
+	color: #A31515;
+}
+
+.vscode-dark code {
+	color: #D7BA7D;
+}
+
+.vscode-light pre:not(.hljs),
+.vscode-light code > div {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre:not(.hljs),
+.vscode-dark code > div {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre:not(.hljs),
+.vscode-high-contrast code > div {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+.vscode-light blockquote,
+.vscode-dark blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.vscode-high-contrast blockquote {
+	background: transparent;
+	border-color: #fff;
+}
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family:  "Meiryo", "Segoe WPC", "Segoe UI", "SFUIText-Light", "HelveticaNeue-Light", sans-serif, "Droid Sans Fallback";
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+</head>
+<body>
+<hr>
+<h2 id="title-cse-150-syllabus">title: &quot;CSE 150 Syllabus&quot;</h2>
+<h2 id="syllabus">Syllabus</h2>
+<h3 id="course-description">Course Description</h3>
+<p><em>Offering:</em> Full Semester / 1st or 2nd Term</p>
+<p><em>Prerequisite:</em> None</p>
+<p><em>Credits:</em> 2</p>
+<h3 id="course-outcomes">Course Outcomes</h3>
+<p>By the end of the semester, each student will be able to:</p>
+<ol>
+<li>Organize and store tabular data for time-series, spatial, and measured variables</li>
+<li>Calculate data summaries and produce visualizations from data</li>
+<li>Communicate with people of varied backgrounds (e.g., novices, database administrators, data scientists, business decision makers) to obtain the information contained within data</li>
+<li>Describe the implications of data visualization and summaries in the decision-making process</li>
+</ol>
+<h2 id="course-details">Course Details</h2>
+<h3 id="overview">Overview</h3>
+<p><em>How does this course relate to other courses?</em></p>
+<p>This course introduces material related to a set of four courses that focus on data science. It is also designed to be part of a collection of classes to establish a broad degree of computer literacy.</p>
+<p><em>What do I need to be able to do before taking this course?</em></p>
+<p>Students need to have a basic working knowledge of their computer and spreadsheet software.</p>
+<p><em>What will I be prepared to do after this course?</em></p>
+<p>Students will be able to calculate data summaries (e.g., mean, standard deviation, percentiles) from data and use those summaries in visualizations to communicate meaning and decisions while being faithful to the underlying data.</p>
+<h3 id="grading">Grading</h3>
+<ul>
+<li>Preparation 20%: (13 Weekly readings on how to present data in tables, visualizations, and Excel sheets)</li>
+<li>Teach One Another 40%: (13 Weekly small group presentations critiquing articles, presentations, and posts that use data as a vital component of the material.)</li>
+<li>Ponder 20%: (Bi-weekly case studies that require the students to store, visualize, and present preformatted data from varied domains (e.g., Engineering, Chemistry, Construction, etc.))</li>
+<li>Prove 20%: (A semester project that requires the student to use data in a presentation to drive actionable decisions)</li>
+</ul>
+<h3 id="technology-and-textbooks">Technology and Textbooks</h3>
+<ul>
+<li>Excel, Chrome Browser, Web-based visualization tools</li>
+<li>Articles and teacher developed materials</li>
+</ul>
+<h3 id="semester-outline">Semester Outline</h3>
+<p>Below is the outline of the material we will cover for a 14-week semester or 7-week term.</p>
+<p><strong>Task 1:</strong> Visualization Introduction: Introduction to data for communication and decision making.</p>
+<ul>
+<li>Course syllabus and semester outline introduced</li>
+<li>Some interesting articles/videos that describe how data and visualization are used to make decisions.</li>
+<li>Interesting articles where visualization is used as a critical element of the story of the article (e.g., fivethirtyeight.com).</li>
+</ul>
+<p><strong>Task 2:</strong> Describing Lego distribution challenge</p>
+<ul>
+<li>Day 1: Swimming in data and finding meaning (storing and visualizing)</li>
+<li>Day 2: Data vs. summaries</li>
+<li>Day 3: Importing data, summarizing data, and visualizing data</li>
+<li>Day 4: Continue introducing tools and complete report with other groups data included</li>
+</ul>
+<p><strong>Task 3:</strong> Tabular Data and the Grammar of Graphics</p>
+<ul>
+<li>Formalize the definitions of tidy or rectangular data and variable types</li>
+<li>Formalize the terminology for the grammar of graphics</li>
+<li>Introduce the graphical toolbox</li>
+<li>Complete case study 1: Recreating others visualizations</li>
+</ul>
+<p><strong>Task 4:</strong> Case Study 2: Describing Traffic</p>
+<ul>
+<li>Introduce the concept of sampling variability and standard deviation</li>
+<li>Introduce how to visualize data variability (boxplots &amp; confidence intervals)</li>
+<li>Teach the concepts of confidence intervals and percentiles</li>
+<li>Introduce data summaries (Histogram, scatterplot, means, variance)</li>
+<li>Introduce semester project</li>
+</ul>
+<p><strong>Task 5:</strong> Case Study 3: Measuring the growth of children (z-scores)</p>
+<ul>
+<li>Introduce data summaries (Histogram, scatterplot, means, variance)</li>
+<li>Introduce the concepts around derived variables and introduce z-score</li>
+<li>Introduce the use of z-scores as a way to compare individuals from different populations.</li>
+<li>Introduce probability and distributions (Normal)</li>
+</ul>
+<p><strong>Task 6:</strong> Case Study 4: A/B Testing (binary or categorical data over time)</p>
+<ul>
+<li>Introduce hypothesis testing (comparing two groups)</li>
+<li>Introduce randomization and sampling</li>
+<li>Introduce central limit theorem and law of large numbers</li>
+<li>Complete case study (make conclusions and visualize data)</li>
+</ul>
+<p><strong>Task 7:</strong> Class Project Development time and presentation</p>
+
+</body>
+</html>
