@@ -17,7 +17,7 @@ Students will understand
 
 ### Day 1
 
-**Summary:** Students will be broken into teams of 3-4 members and given the project objectives and 1-lb bag of legos. They will most likely begin recording data using a google sheet. Introduce the visualization software that we will be using. 
+**Summary:** Students will be broken into teams of 3-4 members and given the project objectives and 1-lb (or .5 lb) bag of legos. They will most likely begin recording data using a google sheet. Introduce the visualization software that we will be using. 
 
 - Assignment: Get the software installed and going through a short tutorial using the software to make a visualization. Complete a quick quiz about set-up and visualization. Read a short NYT or WSJ article that uses data visualization.
 
