@@ -30,7 +30,7 @@ Exploratory.io does not have as a big a footprint within the United States as Po
 
 #### Registering and Installing
 
-1. Use your BYUI email to [Register for exploratory.io account](https://exploratory.io/plan?plan=Community)
+1. Use your BYUI email to [Register for exploratory.io account](https://exploratory.io/plan?plan=Community) and choose the community plan.
 2. [Download the software](https://exploratory.io/download)
 3. Install the software
 4. Complete the [getting started](https://exploratory.io/note/kanaugust/2617200410576325) training.
