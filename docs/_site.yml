@@ -7,7 +7,13 @@ navbar:
       href: syllabus.html
     - text: "Tools"
       icon: fa-briefcase
-      href: tools.html
+      menu:
+        - text: "Overview"
+          href: tools.html
+        - text: "Google Sheets"
+          href: sheets.html
+        - text: "Chart Studio by Plotly"
+          href: plotly.html
     - text: "Tasks"
       icon: fa-file-text
       href: homework.html
@@ -20,10 +26,8 @@ navbar:
     - text: Readings
       icon: fa-book
       menu:
-        - text: "Storytelling with data"
-          href: http://www.storytellingwithdata.com/book
-        - text: "Data formatting"
-          href: http://paldhous.github.io/ucb/2016/intro-data/index.html
+        - text: "Good Charts"
+          href: https://www.amazon.com/Good-Charts-Smarter-Persuasive-Visualizations/dp/1633690709
     - text: "Visit Me"
       icon: fa-calendar
       href: visitme.html

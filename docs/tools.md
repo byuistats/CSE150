@@ -8,33 +8,23 @@ output:
 
 ## Introduction
 
-We will be using Spreadsheets and Exploratory.io for our data handling and visualization throughout the course.  There are many tools for this type of work.  You may have heard of PowerBI, Tableau, Python, R, SQL, to name a few that touch the space of data handling.  PowerBI and Tableau are described as Graphical User Interface (GUI) tools for Business Analytics and Intelligence (BI) and Data Science (DS). Python, R, and SQL are programming languages that are heavily used in data science.  
+We will be using [Google Spreadsheets](https://www.google.com/sheets/about/) and [Chart Studio by Plotly](https://chart-studio.plot.ly/create/#/) for our data handling and visualization throughout the course.  There are many tools for this type of work.  You may have heard of PowerBI, Tableau, Python, R, SQL, to name a few that touch the space of data handling.  PowerBI and Tableau are described as Graphical User Interface (GUI) tools for Business Analytics and Intelligence (BI) and Data Science (DS). Python, R, and SQL are programming languages that are heavily used in data science.  
 
 Microsoft's Excel program has broad industry penetration and is used by virtually every company on the planet.  Google's spreadsheet tool is a strong competitor and has equally strong user penetration in industry.  
 
-## Spreadsheet tool
+## Google Sheets
 
-[TEXT ABOUT SPREADSHEET CHOICE]
+We will be using Google Sheets in this course.  You will need a Google account to take full advantage of Google Sheets.  However, we will not be using G Suite and you don't need to create a G Suite account. Google has provided some nice documents to help us navigate Google Sheets - [sheets.html](sheets.html).
 
-## Exploratory.io
+## Chart Studio by Plotly
 
-Exploratory.io does not have as a big a footprint within the United States as PowerBI or Tableau.  However, it has a few key benefits that make it an excellent tool for use in our course.  It's benefits include,
+Plotly has provided a full suite of [tutorials](https://help.plot.ly/tutorials/) that we can use during the course. Chart Studio is the tool that was used to make the graphics in our textbook. It pretty intuitive and has Plotly has built R and Python packages as well.
 
-- [Free download and installation](https://exploratory.io/plan?plan=Community) after registration.
-- The visualizations and data handling of Exploratory.io use [R](https://www.r-project.org/) and the [tidyverse](https://www.tidyverse.org/) which are used in [CSE350/MATH335](https://byuistats.github.io/M335/) and a crucial programming language in data science.
-- You don't have to know any programming to use it (although you can embed R scripts and export your R scripts).
-- You don't need to run it on the web, and it works on Mac and Windows operating systems.
-- The visualization interface is built on the [grammar of graphics](https://vita.had.co.nz/papers/layered-grammar.html).
+### Registering and Installing
 
-### Getting Started with exploratory.io
+To keep track of your visualizations we recommend that you create a plotly account.  You can use there [How to sign up for Chart Studio](https://help.plot.ly/how-to-sign-up-to-plotly/) guide. Chart Studio is a web based tool and should work on any device with a browser.  
 
-#### Registering and Installing
+### Exploring the Tool
 
-1. Use your BYUI email to [Register for exploratory.io account](https://exploratory.io/plan?plan=Community) and choose the community plan.
-2. [Download the software](https://exploratory.io/download)
-3. Install the software
-4. Complete the [getting started](https://exploratory.io/note/kanaugust/2617200410576325) training.
+We invite you to move through the tutorials - https://help.plot.ly/tutorials/ or see our [curated set of tutorials](plotly.html)
 
-#### Exploring the Tool
-
-You can explore their [how-to site](https://exploratory.io/howto?language=en) to find other short trainings and helps using the software.
