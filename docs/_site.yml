@@ -10,24 +10,36 @@ navbar:
       menu:
         - text: "Overview"
           href: tools.html
+        - text: "--------"
         - text: "Google Sheets"
+        - text: "Overview of Sheets"
           href: sheets.html
-        - text: "Chart Studio by Plotly"
+        - text: "Sheets Tool"
+          href: https://docs.google.com/spreadsheets/u/0/
+        - text: "---------"
+        - text: "Plot.ly"
+        - text: "Overview of Plot.ly"
           href: plotly.html
-    - text: "Tasks"
-      icon: fa-file-text
-      href: homework.html
+        - text: "Chart Studio by Plotly"
+          href: https://chart-studio.plotly.com/create/#/
     - text: "Class Meeting"
       icon: fa-university
       href: class.html
-    - text: "Project"
+    - text: "Case Studies"
       icon: fa-tachometer
       href: project.html
     - text: Readings
       icon: fa-book
       menu:
+        - text: "Primary Materials"
         - text: "Good Charts"
           href: https://www.amazon.com/Good-Charts-Smarter-Persuasive-Visualizations/dp/1633690709
+        - text: "CSE 150 Data Intuition and Insight Supplements"
+          href: https://byuistats.github.io/BYUI_CSE150_StatBook/
+        - text: "-----------"
+        - text: "Additional Materials"
+        - text: "The Data visualisation Catalogue"
+          href: https://datavizcatalogue.com/
     - text: "Visit Me"
       icon: fa-calendar
       href: visitme.html
