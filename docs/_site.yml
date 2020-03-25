@@ -1,4 +1,5 @@
 name: "CSE 150 Data Intuition and Insight"
+favicon: icons/favicon-196x196.png
 navbar:
   title: "CSE 150"
   left:
