@@ -47,7 +47,7 @@ We will be using two textbooks throughout the semester. Beyond the textbook, we 
 
 **[CSE 150 Data Intuition and Insight Supplement](https://byuistats.github.io/BYUI_CSE150_StatBook/)**: We will be covering more than visualization in the course, and we have written supplemental materials that we will use in tandem with Good Charts.  [This book is online and is free](https://byuistats.github.io/BYUI_CSE150_StatBook/).
 
-We will leverage statistics for the concepts of how to visualize uncertainty and variability while keeping our focus on visualization and data handling to focus on * 'safe-stats'*.[^4] We do expect that you have familiarity with using web-based software.
+We will leverage statistics for the concepts of how to visualize uncertainty and variability while keeping our focus on visualization and data handling to focus on *'safe-stats'*.[^4] We do expect that you have familiarity with using web-based software.
 
 #### Competency Assumptions
 
