@@ -18,7 +18,7 @@ If you have signed up for this class, you are most likely driven by curiosity an
 - Structure course activities to realistically mimic a data scientist's experience
 - Demonstrate the importance of critical thinking/skepticism through examples
 
-[See here](https://byuistats.github.io/M335/quotes.html) for other great quotes about data science and learning. 
+[See here](https://byuistats.github.io/M335/quotes.html) for other great quotes about data science and learning. [This Medium article titled, 'Beyond Data Science: Advancing Data Literacy](https://medium.com/the-many/moving-from-data-science-to-data-literacy-a2f181ba4167) highlights some important goals of this course as well.
 
 ## Course Outcomes
 
