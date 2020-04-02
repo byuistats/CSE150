@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Tableau</title>
+
+<script src="site_libs/jquery-1.11.3/jquery.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/readable.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<script src="site_libs/jqueryui-1.11.4/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/textmate.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<link href="site_libs/font-awesome-5.1.0/css/all.css" rel="stylesheet" />
+<link href="site_libs/font-awesome-5.1.0/css/v4-shims.css" rel="stylesheet" />
+
+<link rel="apple-touch-icon-precomposed" sizes="57x57" href="icons/apple-touch-icon-57x57.png" />
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="icons/apple-touch-icon-114x114.png" />
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="icons/apple-touch-icon-72x72.png" />
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="icons/apple-touch-icon-144x144.png" />
+<link rel="apple-touch-icon-precomposed" sizes="60x60" href="icons/apple-touch-icon-60x60.png" />
+<link rel="apple-touch-icon-precomposed" sizes="120x120" href="icons/apple-touch-icon-120x120.png" />
+<link rel="apple-touch-icon-precomposed" sizes="76x76" href="icons/apple-touch-icon-76x76.png" />
+<link rel="apple-touch-icon-precomposed" sizes="152x152" href="icons/apple-touch-icon-152x152.png" />
+<link rel="icon" type="image/png" href="icons/favicon-196x196.png" sizes="196x196" />
+<link rel="icon" type="image/png" href="icons/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/png" href="icons/favicon-32x32.png" sizes="32x32" />
+<link rel="icon" type="image/png" href="icons/favicon-16x16.png" sizes="16x16" />
+<link rel="icon" type="image/png" href="icons/favicon-128.png" sizes="128x128" />
+<meta name="application-name" content="&nbsp;"/>
+<meta name="msapplication-TileColor" content="#FFFFFF" />
+<meta name="msapplication-TileImage" content="icons/mstile-144x144.png" />
+<meta name="msapplication-square70x70logo" content="icons/mstile-70x70.png" />
+<meta name="msapplication-square150x150logo" content="icons/mstile-150x150.png" />
+<meta name="msapplication-wide310x150logo" content="icons/mstile-310x150.png" />
+<meta name="msapplication-square310x310logo" content="icons/mstile-310x310.png" />
+
+<style type="text/css">code{white-space: pre;}</style>
+<style type="text/css">
+  pre:not([class]) {
+    background-color: white;
+  }
+</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+<style type="text/css">
+h1 {
+  font-size: 34px;
+}
+h1.title {
+  font-size: 38px;
+}
+h2 {
+  font-size: 30px;
+}
+h3 {
+  font-size: 24px;
+}
+h4 {
+  font-size: 18px;
+}
+h5 {
+  font-size: 16px;
+}
+h6 {
+  font-size: 12px;
+}
+.table th:not([align]) {
+  text-align: left;
+}
+</style>
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+code {
+  color: inherit;
+  background-color: rgba(0, 0, 0, 0.04);
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+</style>
+
+
+<style type="text/css">
+/* padding for bootstrap navbar */
+body {
+  padding-top: 66px;
+  padding-bottom: 40px;
+}
+/* offset scroll position for anchor links (for fixed navbar)  */
+.section h1 {
+  padding-top: 71px;
+  margin-top: -71px;
+}
+.section h2 {
+  padding-top: 71px;
+  margin-top: -71px;
+}
+.section h3 {
+  padding-top: 71px;
+  margin-top: -71px;
+}
+.section h4 {
+  padding-top: 71px;
+  margin-top: -71px;
+}
+.section h5 {
+  padding-top: 71px;
+  margin-top: -71px;
+}
+.section h6 {
+  padding-top: 71px;
+  margin-top: -71px;
+}
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #ffffff;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script>
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark it active
+  menuAnchor.parent().addClass('active');
+
+  // if it's got a parent navbar menu mark it active as well
+  menuAnchor.closest('li.dropdown').addClass('active');
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before {
+  content: "";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "&#xe258;";
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+.tocify-subheader {
+  display: inline;
+}
+.tocify-subheader .tocify-item {
+  font-size: 0.95em;
+}
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row-fluid">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">CSE 150</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="syllabus.html">
+    <span class="fa fa-paperclip"></span>
+     
+    Syllabus
+  </a>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+    <span class="fa fa-briefcase"></span>
+     
+    Tools
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="tools.html">Overview</a>
+    </li>
+    <li class="divider"></li>
+    <li class="dropdown-header">Google Sheets</li>
+    <li>
+      <a href="sheets.html">Overview of Sheets</a>
+    </li>
+    <li>
+      <a href="https://docs.google.com/spreadsheets/u/0/">Sheets Tool</a>
+    </li>
+    <li class="divider"></li>
+    <li class="dropdown-header">Tableau</li>
+    <li>
+      <a href="tableau.html">Overview of Tableau</a>
+    </li>
+    <li>
+      <a href="https://www.tableau.com/products/desktop">Tableau Desktop</a>
+    </li>
+  </ul>
+</li>
+<li>
+  <a href="class.html">
+    <span class="fa fa-university"></span>
+     
+    Class Meeting
+  </a>
+</li>
+<li>
+  <a href="project.html">
+    <span class="fa fa-tachometer"></span>
+     
+    Case Studies
+  </a>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+    <span class="fa fa-book"></span>
+     
+    Readings
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li class="dropdown-header">Primary Materials</li>
+    <li>
+      <a href="https://www.amazon.com/Good-Charts-Smarter-Persuasive-Visualizations/dp/1633690709">Good Charts</a>
+    </li>
+    <li>
+      <a href="https://byuistats.github.io/BYUI_CSE150_StatBook/">CSE 150 Data Intuition and Insight Supplements</a>
+    </li>
+    <li class="divider"></li>
+    <li class="dropdown-header">Additional Materials</li>
+    <li>
+      <a href="https://datavizcatalogue.com/">The Data visualisation Catalogue</a>
+    </li>
+  </ul>
+</li>
+<li>
+  <a href="visitme.html">
+    <span class="fa fa-calendar"></span>
+     
+    Visit Me
+  </a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div class="fluid-row" id="header">
+
+
+
+<h1 class="title toc-ignore">Tableau</h1>
+
+</div>
+
+
+<div id="background" class="section level2">
+<h2>Background</h2>
+<p>Tableau is heavily used among business analysts and data scientists. As we use Tableau, we will not be covering all the powerful data connections and dashboard tools in the software in our class. We will be focusing on creating different <a href="https://help.tableau.com/current/pro/desktop/en-us/building_overview.htm">data views for visual analytics</a> in this class. The links below will be used during the semester.</p>
+</div>
+<div id="registration-and-download" class="section level2">
+<h2>Registration and Download</h2>
+<p>Tableau provides <a href="https://www.tableau.com/academic/students#form">free access for college students to their professional tools</a>. They also have a <a href="https://public.tableau.com/en-us/s/">Tableau public</a> option for all users. We will be using their training videos and online guides to help us get up to speed with the tool. You will need to create a <code>sign up</code> through the link at the top right of their website to see some of the videos we will use during the semester.</p>
+<ol style="list-style-type: decimal">
+<li><a href="https://www.tableau.com/tft/activation">Download Tableau Desktop and Tableau Prep here</a></li>
+<li>Select each product download link to get started. When prompted, enter your school email address for Business Email and enter the name of your school for Organization.</li>
+<li>Activate with your product key found on Canvas.</li>
+</ol>
+<!--Spring 2020 TCLU-7B2B-BCB0-AE3E-9C1E -->
+<p>Students can continue using Tableau after the class is over by individually requesting their one-year license through the <a href="http://tableau.com/students">Tableau for Students program</a>.</p>
+</div>
+<div id="traning-materials" class="section level2">
+<h2>Traning materials</h2>
+<!-- https://community.tableau.com/community/teachers/overview -->
+<div id="introduction" class="section level3">
+<h3>Introduction</h3>
+<div id="getting-started" class="section level4">
+<h4>Getting started</h4>
+<ul>
+<li><a href="https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-home.htm">Tutorial: Get Started with Tableau Desktop</a>
+<ul>
+<li><a href="https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-connect.htm">Step 1: Connect to your data</a></li>
+<li><a href="https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-drag.htm">Step 2: Drag and drop to take a first look</a></li>
+<li><a href="https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-focus.htm">Step 3: Focus your results</a></li>
+</ul></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildauto_showme.htm">Use Show Me to Start a View</a></li>
+<li><a href="https://www.tableau.com/learn/tutorials/on-demand/understanding-pill-types">Understanding pill types</a></li>
+<li><a href="https://www.tableau.com/learn/tutorials/on-demand/aggregation-granularity-and-ratio-calculations">Granularity, Aggregation, and Details</a></li>
+</ul>
+</div>
+<div id="a-little-more-intrudction-depth" class="section level4">
+<h4>A little more intrudction depth</h4>
+<p>Once you are logged in, the first 12 minutes of <a href="https://www.tableau.com/learn/tutorials/on-demand/getting-started">this getting started video</a> will be the most useful. Here are some other excellent guides.</p>
+<ul>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/building_overview.htm">Buidling data Views from Scratch</a> and the <a href="https://www.tableau.com/learn/tutorials/on-demand/getting-started-visual-analytics">Getting started with Visual Analytics 6-minute video</a>.</li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildmanual_dragging.htm">Additional features of Drag and drop fields</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/datafields_understanddatawindow_meavalues.htm">Measure Values and Measure Names</a></li>
+</ul>
+</div>
+<div id="editing-your-graphic" class="section level4">
+<h4>Editing your graphic</h4>
+<ul>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildmanual_shelves.htm">Using Shelves and Cards</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/viewparts_marks_marktypes.htm">Changing the mark or geometry of the graphic</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/viewparts_marks_markproperties.htm">Editing the marks or geometry</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/reference_lines.htm#Add_Bullet_Graphs">Reference Lines, Bands, Distributions, and Boxes</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/sortgroup_sorting_computed_howto.htm">Sorting visualization information</a> and <a href="https://www.tableau.com/learn/tutorials/on-demand/sorting">a 6-minute video on sorting</a></li>
+<li><a href="https://www.tableau.com/learn/tutorials/on-demand/ways-filter">Filters</a></li>
+<li><a href="https://www.tableau.com/learn/tutorials/on-demand/tooltips">Editing tooltips</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/annotations_annotations_add.htm">Add annotations</a></li>
+<li><a href="https://www.tableau.com/learn/tutorials/on-demand/grouping">Grouping categories</a></li>
+</ul>
+</div>
+<div id="saving-and-exporting-your-work" class="section level4">
+<h4>Saving and exporting your work</h4>
+<ul>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/save_export_image.htm">Export Views and Workbooks</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/printing.htm">Print Views</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/save_savework.htm">Save your Work</a></li>
+</ul>
+</div>
+</div>
+<div id="common-chart-types" class="section level3">
+<h3>Common chart types</h3>
+<div id="primary-charts" class="section level4">
+<h4>Primary charts</h4>
+<p>We will focus on the first few charts in this section.</p>
+<ul>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildexamples_histogram.htm">Build a Histogram</a> and <a href="https://help.tableau.com/current/pro/desktop/en-us/calculations_bins.htm">Create Bins from a Continuous Measure</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildexamples_line.htm">Build a Line Chart</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildexamples_bar.htm">Build a Bar Chart</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildexamples_boxplot.htm">Build a Box Plot</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildexamples_scatter.htm">Build a Scatter Plot</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/benford.htm">Visualize Benford’s Law</a></li>
+</ul>
+</div>
+<div id="oh-the-charts-we-can-make" class="section level4">
+<h4>Oh the charts we can make</h4>
+<p><a href="http://www.tableaureferenceguide.com/">Here is a more extensive list of charts from other Tableau enthusiests</a>. <a href="https://www.youtube.com/user/kriebela/videos">Andy Kriebel’s YouTube Channel (Free)</a>, who is the Head Coach at the Information Lab. This is a fantastic collection of how-to videos covering all sorts of topics in Tableau. <a href="https://www.youtube.com/user/theinformationlab/videos">The Information Lab’s YouTube Channel (Free)</a> - another extensive collection of tips and how-to videos from various people at the Information Lab.</p>
+<p><strong>The list below provides guides to various chart types from Tableau.</strong></p>
+<ul>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/qs_area_charts.htm">Build an Area Chart</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/qs_bullet_graphs.htm">Build a Bullet Graph</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildexamples_density.htm">Build with Density Marks (Heatmap)</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildexamples_highlight.htm">Build a Highlight Table</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildexamples_bubbles.htm">Build a Packed Bubble Chart</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildexamples_pie.htm">Build a Pie Chart</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildexamples_text.htm">Build a Text Table</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/buildexamples_treemap.htm">Build a Treemap</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/qs_combo_charts.htm">Build Combination Charts</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/pareto.htm">Create a Pareto Chart</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/population_pyramid.htm">Create a Population Pyramid</a></li>
+</ul>
+</div>
+</div>
+<div id="advanced-training" class="section level3">
+<h3>Advanced training</h3>
+<ul>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/viz_in_tooltip.htm">Viz in Tooltips</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/actions.htm">Actions</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/calculations_totals_grandtotal_turnon.htm">Showing totals in a visualization</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/sortgroup_sets_topn.htm">Create Sets for Top N and Others</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/filtering.htm">Advanced Filters</a> and a <a href="https://www.tableau.com/learn/tutorials/on-demand/interactive-filters">video on interactive filters</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/formatting_specific_titlecaption.htm#format-tooltips--tableau-desktop-only">Format Titles, Captions, Tooltips, and Legends</a></li>
+<li><a href="https://www.tableau.com/learn/tutorials/on-demand/drill-down-and-hierarchies">Drill downs and hierarchies</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/calcs_add_calculated_column.htm">Add a Calculated Column to a View</a></li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/calculating_z_scores.htm">Calculate Z-scores</a></li>
+<li><a href="https://www.tableau.com/learn/starter-kits">Tableau Starter Kits</a></li>
+<li><a href="https://www.tableau.com/learn/tutorials/on-demand/device-designer">Device designer</a></li>
+</ul>
+</div>
+</div>
+<div id="great-reads-on-visualization-theory" class="section level2">
+<h2>Great reads on visualization theory</h2>
+<ul>
+<li><a href="https://www.tableau.com/about/blog/2016/4/examining-data-viz-rules-dont-use-red-green-together-53463">5 tips on designing colorblind-friendly visualizations</a></li>
+<li><a href="https://www.tableau.com/about/blog/2016/4/if-you-must-use-text-table-follow-these-5-design-tips-53766">5 tips on designing text tables</a></li>
+<li><a href="files/visualizingtimebeyondthelinechart_final.pdf">Visualizing time: Beyond the line chart</a></li>
+<li><a href="https://research.tableau.com/papers">Tableau visualization research</a></li>
+</ul>
+</div>
+<div id="stuff-you-should-never-do" class="section level2">
+<h2>Stuff you should never do</h2>
+<ul>
+<li><a href="https://help.tableau.com/v10.2/pro/desktop/en-us/help.html#maps_howto_filledpiechart.html">Spatial Pie Charts</a> Tufte said, <em>‘The only thing worse than a pie chart is several of them’</em>. But there is nothing worse than 50 pie charts on a map!</li>
+<li><a href="https://help.tableau.com/current/pro/desktop/en-us/multiple_measures.htm">Dual Axes</a> <em>Maybe this can be done once in a while</em></li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.header').parent('thead').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open')
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2,h3,h4,h5",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_').toLowerCase();
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = false;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+
+</body>
+</html>

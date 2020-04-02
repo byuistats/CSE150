@@ -18,11 +18,11 @@ navbar:
         - text: "Sheets Tool"
           href: https://docs.google.com/spreadsheets/u/0/
         - text: "---------"
-        - text: "Plot.ly"
-        - text: "Overview of Plot.ly"
-          href: plotly.html
-        - text: "Chart Studio by Plotly"
-          href: https://chart-studio.plotly.com/create/#/
+        - text: "Tableau"
+        - text: "Overview of Tableau"
+          href: tableau.html
+        - text: "Tableau Desktop"
+          href: https://www.tableau.com/products/desktop
     - text: "Class Meeting"
       icon: fa-university
       href: class.html
