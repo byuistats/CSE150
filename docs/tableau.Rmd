@@ -32,7 +32,7 @@ Students can continue using Tableau after the class is over by individually requ
 #### Getting started
 
 - [Tutorial: Get Started with Tableau Desktop](https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-home.htm)
-   - [Step 1: Connect to your data](https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-connect.htm)
+   - [Step 1: Connect to your data](https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-connect.htm) and [Connection to Google Sheets](https://www.tableau.com/about/blog/2016/5/connect-directly-your-google-sheets-tableau-10-53954)
    - [Step 2: Drag and drop to take a first look](https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-drag.htm)
    - [Step 3: Focus your results](https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-focus.htm)
 - [Use Show Me to Start a View](https://help.tableau.com/current/pro/desktop/en-us/buildauto_showme.htm)
