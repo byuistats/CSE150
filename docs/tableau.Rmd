@@ -47,23 +47,29 @@ Once you are logged in, the first 12 minutes of [this getting started video](htt
 - [Additional features of Drag and drop fields](https://help.tableau.com/current/pro/desktop/en-us/buildmanual_dragging.htm)
 - [Measure Values and Measure Names](https://help.tableau.com/current/pro/desktop/en-us/datafields_understanddatawindow_meavalues.htm)
 
+*Saving and exporting your work*
+
+- [Export Views and Workbooks](https://help.tableau.com/current/pro/desktop/en-us/save_export_image.htm)
+- [Print Views](https://help.tableau.com/current/pro/desktop/en-us/printing.htm)
+- [Save your Work](https://help.tableau.com/current/pro/desktop/en-us/save_savework.htm)
+
 #### Editing your graphic
+
+*Part 1*
 
 - [Using Shelves and Cards](https://help.tableau.com/current/pro/desktop/en-us/buildmanual_shelves.htm)
 - [Changing the mark or geometry of the graphic](https://help.tableau.com/current/pro/desktop/en-us/viewparts_marks_marktypes.htm)
 - [Editing the marks or geometry](https://help.tableau.com/current/pro/desktop/en-us/viewparts_marks_markproperties.htm)
 - [Reference Lines, Bands, Distributions, and Boxes](https://help.tableau.com/current/pro/desktop/en-us/reference_lines.htm#Add_Bullet_Graphs)
+
+*Part 2*
+
 - [Sorting visualization information](https://help.tableau.com/current/pro/desktop/en-us/sortgroup_sorting_computed_howto.htm) and [a 6-minute video on sorting](https://www.tableau.com/learn/tutorials/on-demand/sorting)
 - [Filters](https://www.tableau.com/learn/tutorials/on-demand/ways-filter)
 - [Editing tooltips](https://www.tableau.com/learn/tutorials/on-demand/tooltips)
 - [Add annotations](https://help.tableau.com/current/pro/desktop/en-us/annotations_annotations_add.htm)
 - [Grouping categories](https://www.tableau.com/learn/tutorials/on-demand/grouping)
 
-#### Saving and exporting your work
-
-- [Export Views and Workbooks](https://help.tableau.com/current/pro/desktop/en-us/save_export_image.htm)
-- [Print Views](https://help.tableau.com/current/pro/desktop/en-us/printing.htm)
-- [Save your Work](https://help.tableau.com/current/pro/desktop/en-us/save_savework.htm)
 
 ### Common chart types
 
