@@ -23,7 +23,7 @@ Tableau provides [free access for college students to their professional tools](
 
 Students can continue using Tableau after the class is over by individually requesting their one-year license through the [Tableau for Students program](http://tableau.com/students).
 
-## Traning materials
+## Training materials
 
 <!-- https://community.tableau.com/community/teachers/overview -->
 
@@ -39,7 +39,7 @@ Students can continue using Tableau after the class is over by individually requ
 - [Understanding pill types](https://www.tableau.com/learn/tutorials/on-demand/understanding-pill-types)
 - [Granularity, Aggregation, and Details](https://www.tableau.com/learn/tutorials/on-demand/aggregation-granularity-and-ratio-calculations)
 
-#### A little more intrudction depth  
+#### A little more introduction depth  
    
 Once you are logged in, the first 12 minutes of [this getting started video](https://www.tableau.com/learn/tutorials/on-demand/getting-started) will be the most useful. Here are some other excellent guides.
 
@@ -78,7 +78,7 @@ We will focus on the first few charts in this section.
 - [Build a Scatter Plot](https://help.tableau.com/current/pro/desktop/en-us/buildexamples_scatter.htm)
 - [Visualize Benford's Law](https://help.tableau.com/current/pro/desktop/en-us/benford.htm)
 
-#### Oh the charts we can make
+#### Oh, the charts we can make
 
 [Here is a more extensive list of charts from other Tableau enthusiests](http://www.tableaureferenceguide.com/). [Andy Kriebel's YouTube Channel (Free)](https://www.youtube.com/user/kriebela/videos), who is the Head Coach at the Information Lab. This is a fantastic collection of how-to videos covering all sorts of topics in Tableau.
 [The Information Lab's YouTube Channel (Free)](https://www.youtube.com/user/theinformationlab/videos) - another extensive collection of tips and how-to videos from various people at the Information Lab.
