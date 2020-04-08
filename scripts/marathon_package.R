@@ -47,6 +47,12 @@ marathon_sample <- dat %>%
   ungroup() %>%
   mutate(finishers = as.integer(finishers), year = as.integer(year))
 
+marathon_2010 <- dat %>%
+  filter(year == 2010)
+
+marathon_2010_international <- dat %>%
+  filter(year == 2010, country != "US")
+
 
 
 # Need to split the file into small enough files to store on GitHub
@@ -86,7 +92,24 @@ dpr_export(marathon_sample, export_folder = path(package_path, "data-raw"),
 dpr_export(marathon_nyc, export_folder = path(package_path, "data-raw"), 
            export_format = c(".csv"))
 
-usethis::use_data(race_info, marathon_sample, marathon_nyc)
+dpr_export(marathon_2010, export_folder = path(package_path, "data-raw"), 
+           export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
+
+dpr_export(marathon_2010_international, export_folder = path(package_path, "data-raw"), 
+           export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
+
+
+usethis::use_data(race_info, marathon_sample, marathon_nyc, marathon_2010, marathon_2010_international)
+
+runner_details <- list(age = "The age of the runner", 
+                       gender = "The gender of the runner (M/F)",
+                       chiptime = "The time in minutes for the runner",
+                       year = "The year of the marathon",
+                       marathon = "The name of the marathon",
+                       country = "The country where the marathon was held",
+                       finishers = "The number of finishers at the marathon")
+
+
 
 dpr_document(race_info, extension = ".R.md", export_folder = usethis::proj_get(),
              object_name = "race_info", title = "Table of Information about Marathons",
@@ -103,29 +126,34 @@ dpr_document(marathon_sample, extension = ".R.md", export_folder = usethis::proj
              object_name = "marathon_sample", title = "A resampled set of runners from all marathons with more 50 runners.",
              description = "Each marathon will have 200 runners. So any marathon with less than 200 runners will have multiple resampled runners. This data set has over 1 million runners. The original data had close to 10 million runners and a few more columns. The NYT had a good article - https://www.nytimes.com/2014/04/23/upshot/what-good-marathons-and-bad-investments-have-in-common.html?rref=upshot&_r=1",
              source = "http://faculty.chicagobooth.edu/george.wu/research/marathon/data.htm",
-             var_details = list(age = "The age of the runner", 
-                                gender = "The gender of the runner (M/F)",
-                                chiptime = "The time in minutes for the runner",
-                                year = "The year of the marathon",
-                                marathon = "The name of the marathon",
-                                country = "The country where the marathon was held",
-                                finishers = "The number of finishers at the marathon"))
+             var_details = runner_details)
 
 
 dpr_document(marathon_nyc, extension = ".R.md", export_folder = usethis::proj_get(),
              object_name = "marathon_nyc", title = "The full set of runners for all years of the New York City marathon.",
              description = "This data set has just under 1 million runners. The NYT had a good article - https://www.nytimes.com/2014/04/23/upshot/what-good-marathons-and-bad-investments-have-in-common.html?rref=upshot&_r=1. The NYC marathon website - https://www.nyrr.org/tcsnycmarathon",
              source = "http://faculty.chicagobooth.edu/george.wu/research/marathon/data.htm",
-             var_details = list(age = "The age of the runner", 
-                                gender = "The gender of the runner (M/F)",
-                                chiptime = "The time in minutes for the runner",
-                                year = "The year of the marathon",
-                                marathon = "The name of the marathon",
-                                country = "The country where the marathon was held",
-                                finishers = "The number of finishers at the marathon"))
+             var_details = runner_details )
+
+dpr_document(marathon_2010, extension = ".R.md", export_folder = usethis::proj_get(),
+             object_name = "marathon_2010", title = "The full set of runners for all races during 2010.",
+             description = "This data set has 800k runners. The NYT had a good article - https://www.nytimes.com/2014/04/23/upshot/what-good-marathons-and-bad-investments-have-in-common.html?rref=upshot&_r=1. The NYC marathon website - https://www.nyrr.org/tcsnycmarathon",
+             source = "http://faculty.chicagobooth.edu/george.wu/research/marathon/data.htm",
+             var_details = runner_details )
+
+dpr_document(marathon_2010_international, extension = ".R.md", export_folder = usethis::proj_get(),
+             object_name = "marathon_2010_international", 
+             title = "The full set of runners for non-US races during 2010.",
+             description = "This data set has 800k runners. The NYT had a good article - https://www.nytimes.com/2014/04/23/upshot/what-good-marathons-and-bad-investments-have-in-common.html?rref=upshot&_r=1. The NYC marathon website - https://www.nyrr.org/tcsnycmarathon",
+             source = "http://faculty.chicagobooth.edu/george.wu/research/marathon/data.htm",
+             var_details = runner_details )
+
+dpr_readme(usethis::proj_get(), package_name_text, user)
+
+dpr_push(folder_dir = usethis::proj_get(), message = "'2010 international'", repo_url = NULL)
 
 
-dpr_push(folder_dir = usethis::proj_get(), message = "'Sample data and race info push'", repo_url = NULL)
+#### Now only add data to the raw-data folder that isn't added to the package.
 
 dat_group <- dat %>%
   group_by(marathon)
@@ -141,10 +169,13 @@ write_csv(dat_m_names, path = str_c(package_path, "/data-raw/marathon/_key.csv")
 
 out <- map2(dat_marathon, 1:length(dat_marathon), ~write_csv(.x, path = str_c(package_path, "/data-raw/marathon/race_", .y, ".csv"))) 
 
-dpr_readme(usethis::proj_get(), package_name_text, user)
+
+dpr_push(folder_dir = usethis::proj_get(), message = "'Full data push'", repo_url = NULL)
+
 
 dpr_write_script(folder_dir = usethis::proj_get(), r_read = "scripts/marathon_package.R", 
                  r_folder_write = "data-raw", r_write = "data4marathons.R")
+
 
 # dat_sample %>%
 #   ggplot(aes(x = chiptime)) +
