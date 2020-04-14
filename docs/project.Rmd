@@ -62,7 +62,6 @@ If you would like more details about each brick you can [read here](https://www.
 
 # Case Study 3: What is normal about marathons?
 
-
 ## Background
 
 In a nod to Greek history, the first marathon in 1896 commemorated the run of the soldier Pheidippides from a battlefield near the town of Marathon, Greece, to Athens in 490 B.C. For the 1908 London Olympics, the course was laid out from Windsor Castle to White City stadium, about 26 miles. An extra 385 yards was added inside the stadium to locate the finish line in front of the royal family's viewing box. 
@@ -87,6 +86,26 @@ You have been asked to create a short story that describes marathons that could 
 5. The end of your article should contain one quote from a reader (like a comment on the article).  The reader should be a spouse or parent.
 
 # Case Study 4: What is a healthy child?
+
+
+## Background
+
+Do you remember you or your sibling going to the doctor for a check-up to hear a conversation about what percentile the measured height and weight were in?  The World Health Organization gets some bad press at times of pandemics, but they do much more than managing pandemics. With the US CDC, they define the standards for those percentiles that you hear - [https://www.cdc.gov/growthcharts/who_charts.htm](https://www.cdc.gov/growthcharts/who_charts.htm).
+
+
+## Your Challenge
+
+We have repeated measurements of weights and heights for children from multiple countries.  We will use these measures to explain the health of the children in each country and to explore children that have poor health over most of their measurements. 
+
+## Deliverables
+
+1. A short presentation (4-8 slides) that visualizes child health using the height measurements.
+2. One slide should show the distribution of heights for the US and Dutch data at ~365 days.
+3. One slide should show a plot of the heights of the dutch children over time.
+4. One slide should explain what a z-score is and how it is calculated for our graphics.
+5. One slide should have visualizations of the health of the children at ~365 days for each country (height adjusted z-scores).
+6. One slide should show height adjusted z-scores (HAZ)  for a healthy and unhealthy child over all their measurements (don’t use the US data).
+7. Be creative with the remaining slides.
 
 # Case Study 5: Does your birthday make you better at baseball?
 

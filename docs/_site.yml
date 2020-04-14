@@ -41,6 +41,8 @@ navbar:
         - text: "Additional Materials"
         - text: "The Data visualisation Catalogue"
           href: https://datavizcatalogue.com/
+        - text: "Communicating Data with Tableau"
+          href: https://dataremixed.com/books/cdwt/
     - text: "Visit Me"
       icon: fa-calendar
       href: visitme.html
