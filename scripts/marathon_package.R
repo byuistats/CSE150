@@ -17,6 +17,8 @@ set.seed(150)
 # dat <- read_csv("https://www.dropbox.com/s/dp80lkd1n89gzma/master_marathon_1m.csv?dl=1")
 # dat <- read_csv("https://byuistats.github.io/M335/data/runners_100k.csv")
 
+race_locations <- read_csv("data/marathon_locations.csv")
+
 race_info <- read_html("https://faculty.chicagobooth.edu/george.wu/research/marathon/marathon_names.htm") %>%
   html_nodes("table") %>% 
   html_table() %>%
@@ -31,8 +33,19 @@ race_info <- race_info[-1,] %>%
          `mean time` = as.numeric(`mean time`)) %>%
   rename(mean_time = `mean time`)
 
+race_location <- select(race_locations,-finishers, -max_mean, -years) %>%
+  left_join(race_info) %>%
+  mutate(day = ifelse(month == 2 & day == 29, 28, day),
+  date = mdy(str_c(month, "/", day, "/", year))) %>%
+  select(marathon, marathon_name = name, state_id, city = city_ascii, finishers, mean_time, lat, lng, elevation_m, date, month, day, year, -marathon_clean )
 
 dat <- read_csv("/Users/hathawayj/odrive/Dropbox/data/master_marathon.csv")
+
+marathon_location <- filter(dat, marathon %in% race_location$marathon) %>%
+  group_by(marathon) %>%
+  filter(year == max(year)) %>%
+  ungroup()
+
 
 dat <- dat %>%
   select(age, gender, chiptime, year, marathon, country, finishers)
@@ -77,10 +90,10 @@ package_path <- str_c(base_folder, package_name_text)
 
 #github_info <- dpr_create_github(user, package_name_text)
 
-package_path <- dpr_create_package(list_data = NULL, 
-                                   package_name = package_name_text, 
-                                   export_folder = base_folder, 
-                                   git_remote = github_info$clone_url)
+# package_path <- dpr_create_package(list_data = NULL, 
+#                                    package_name = package_name_text, 
+#                                    export_folder = base_folder, 
+#                                    git_remote = github_info$clone_url)
 
 # ##### dpr_delete_github(user, package_name_text) ####
 # 
@@ -109,9 +122,10 @@ dpr_export(marathon_big_sur, export_folder = path(package_path, "data-raw"),
 dpr_export(marathon_jerusalem, export_folder = path(package_path, "data-raw"), 
            export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
 
-
 usethis::use_data(race_info, marathon_sample, marathon_2010,
                   marathon_nyc, marathon_berlin, marathon_big_sur, marathon_jerusalem)
+
+
 
 runner_details <- list(age = "The age of the runner", 
                        gender = "The gender of the runner (M/F)",
@@ -120,8 +134,6 @@ runner_details <- list(age = "The age of the runner",
                        marathon = "The name of the marathon",
                        country = "The country where the marathon was held",
                        finishers = "The number of finishers at the marathon")
-
-
 
 dpr_document(race_info, extension = ".R.md", export_folder = usethis::proj_get(),
              object_name = "race_info", title = "Table of Information about Marathons",
@@ -173,6 +185,51 @@ dpr_document(marathon_jerusalem, extension = ".R.md", export_folder = usethis::p
              description = "This data set has ~2.5k observations.  Marathon website - https://jerusalem-marathon.com/en/home-page/",
              source = "http://faculty.chicagobooth.edu/george.wu/research/marathon/data.htm",
              var_details = runner_details )
+
+# spatial
+
+dpr_export(marathon_location, export_folder = path(package_path, "data-raw"), 
+           export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
+
+dpr_export(race_location, export_folder = path(package_path, "data-raw"), 
+           export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
+
+usethis::use_data(marathon_location, race_location)
+
+dpr_document(marathon_location, extension = ".R.md", export_folder = usethis::proj_get(),
+             object_name = "marathon_location", 
+             title = "All of the runners for one year of data for marathons with lat and long locations",
+             description = "This data set has ~150k observations.",
+             source = "http://faculty.chicagobooth.edu/george.wu/research/marathon/data.htm",
+             var_details = runner_details)
+
+dpr_document(race_location, extension = ".R.md", export_folder = usethis::proj_get(),
+             object_name = "race_location", 
+             title = "",
+             description = "This data set has ~2k observations.",
+             source = "http://faculty.chicagobooth.edu/george.wu/research/marathon/data.htm and https://simplemaps.com/data/us-cities",
+             var_details = list(marathon = "The name of the marathon that matches all other files",
+                                marathon_name = "A cleaned name of the marathon",
+                                state_id = "The two letter ID for each US state",
+                                city = "The name of the city where the race is held",
+                                finishers = "The number of finishers at the marathon",
+                                mean_time = "The average finish time in minutes.",
+                                lat = "The lattitude of the city as listed at https://simplemaps.com/data/us-cities",
+                                lng = "The longitude of the city as listed at https://simplemaps.com/data/us-cities",
+                                elevation_m = "The elevation in meters above sea level as estimated from the elevatr R package.",
+                                date = "The approximate date of the marathon.  The year is correct but the month and day changes every year and we have marked it the same.",
+                                month = "Approximate month of the marathon", 
+                                day = "Approximate day of the month of the marathon.",
+                                year = "The year of the marathon"))
+
+dpr_write_script(folder_dir = usethis::proj_get(), r_read = "scripts/marathon_spatial.R", 
+                 r_folder_write = "data-raw", r_write = "data4marathons_spatial.R")
+
+dpr_push(folder_dir = usethis::proj_get(), message = "'Spatial data'", repo_url = NULL)
+
+# End Spatial
+
+
 
 
 
