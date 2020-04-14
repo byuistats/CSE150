@@ -87,7 +87,6 @@ You have been asked to create a short story that describes marathons that could 
 
 # Case Study 4: What is a healthy child?
 
-
 ## Background
 
 Do you remember you or your sibling going to the doctor for a check-up to hear a conversation about what percentile the measured height and weight were in?  The World Health Organization gets some bad press at times of pandemics, but they do much more than managing pandemics. With the US CDC, they define the standards for those percentiles that you hear - [https://www.cdc.gov/growthcharts/who_charts.htm](https://www.cdc.gov/growthcharts/who_charts.htm).
@@ -107,7 +106,7 @@ We have repeated measurements of weights and heights for children from multiple 
 6. One slide should show height adjusted z-scores (HAZ)  for a healthy and unhealthy child over all their measurements (don’t use the US data).
 7. Be creative with the remaining slides.
 
-# Case Study 5: Does your birthday make you better at baseball?
+# Case Study 5: Does your birthday make you better at sports?
 
 # Case Study 6: Catch me, if you can?
 
