@@ -108,6 +108,27 @@ We have repeated measurements of weights and heights for children from multiple 
 
 # Case Study 5: Does your birthday make you better at sports?
 
+## Background
+
+Matthew 25:29 explains that _‘whoever has will be given more, and they will have an abundance. Whoever does not have, even what they have will be taken from them’ _which has lead many researchers to describe how some get more and others get less as the[ ‘Matthew Effect’](https://en.wikipedia.org/wiki/Matthew_effect) in our society. 
+
+One way to evaluate this effect is to look at professional athletes. Malcolm Gladwell studies the birth dates of successful hockey players in a chapter of his 2008 non-fiction book Outliers to provide an example of the Matthew Effect. Please read the [Matthew Effect chapter](https://byuistats.github.io/CSE150/files/matthew_effect_gladwell.pdf) to get more background.
+
+Hockey’s cutoff date is December 31st, but baseball’s cutoff date has historically been [July 31st](https://www.billjamesonline.com/article1191/). Football’s cutoff is [July 31st](https://www.americanyouthfootball.com/football/) as well but they also have weight categories as well for older ages. Basketball’s AAU cutoff date is [August 31st](http://sba.aauboysbasketball.org/Rules-Articles/ArtMID/3766/ArticleID/42964/AAU-Boys-Basketball-Eligibility).
+
+
+## Your Challenge
+
+Malcolm Gladwell’s chapter on the Matthew Effect is persuasive as a narrative.  He even has a couple of tables.  After reading his [Matthew Effect chapter](https://byuistats.github.io/CSE150/files/matthew_effect_gladwell.pdf), your job is to create a few persuasive visualizations about the birthday distributions within each sport.  In addition, you will need to compare the sport birthday distributions to the distributions of birthdays in the US population to verify that the population of birthdays is in fact different.  
+
+## Deliverables
+
+1. Build a 6-10 slide presentation that provides data visualizations to pair up with text from Malcolm Gladwell’s chapter on the Matthew Effect.
+2. At least one slide should have a visualization that compares the US population of births to a sport of your preference with persuasive annotations added to the graphics.
+3. At least three slides should describe and show the statistical comparison you performed to provide justification for your inference.
+4. Your final slide should have your conclusions beyond the observed data.
+
+
 # Case Study 6: Catch me, if you can?
 
 # Case Study 7: Can you help me with my data problem?
