@@ -126,11 +126,34 @@ Malcolm Gladwell’s chapter on the Matthew Effect is persuasive as a narrative.
 3. At least three slides should describe and show the statistical comparison you performed to provide justification for your inference.
 4. Your final slide should have your conclusions beyond the observed data.
 
-
 # Case Study 6: Catch me, if you can?
+
+## Background
+
+You have recently been hired by the U.S. internal revenue service (IRS) to catch corporate cheaters.  You have been given three companies to investigate. You will need to decide if the IRS should build a legal case to investigate the institution for fraud.
+
+*   **Sino Forest Corporation:** You have the values from the financial statement numbers of Sino Forest Corporation's 2010 Report.
+*   **Government Entity: **A dataset containing the card transactions for a government entity - 2010.
+*   **General Motors: **The amounts paid to vendors for the 90 days preceding General Motor's 2009 liquidation.
+
+## Your Challenge
+
+You will be responsible to report as much evidence as you can with the data provided for each institution above.  The government entity has more available data than the other two which will require you to dig deeper to find additional clues.
+
+## Deliverables
+
+1. A 8-12 slide presentation to your IRS managers on the case against each entity.
+2. At least one slide that shows the statistical test results from the analysis you performed.
+3. At least one slide per institution that visualizes their first digit distribution compared to Benford’s law.
+4. At least one slide for one of the institutions that compares the last digit distribution to what would be expected. 
+5. Multiple visualizations of the **Government Entity** data to find other interesting insights.
+
 
 # Case Study 7: Can you help me with my data problem?
 
+
 # Case Study 8: Do you want to be a data scientist?
+
+
 
 [^1]: Some might ask, "Why would we ever try to sell Lego blocks like this?" I would respond that we are learning the principles of data collection and entry.  While not Lego blocks, I have worked with data of 1000's of children without ever seeing a picture of them.  I am left to look at measured values of their height, weight, age, parental income, and other variables to build a story, picture, or analysis for a client. Figuring out ways to visualize measured values on observations to tell a story is an important process in data science.
