@@ -61,9 +61,7 @@ document_download <- function(x){
 
 
 
-csv_files <- csv_files_get(repo_name = "data4benfords")
-
-repo_names <- c("data4benfords", "data4births", "data4marathons", "data4childhealth")
+repo_names <- c("data4benfords", "data4births", "data4marathons", "data4childhealth", "data4tuberculosis")
 
 csv_list <- repo_names %>%
   map( ~csv_files_get(repo_name = .x)) %>% 
