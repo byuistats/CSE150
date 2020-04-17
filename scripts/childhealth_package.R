@@ -234,9 +234,7 @@ dpr_document(height_coef, extension = ".R.md", export_folder = usethis::proj_get
 dpr_readme(usethis::proj_get(), package_name_text, user)
 
 
-dpr_write_script(folder_dir = usethis::proj_get(), r_read = "scripts/childhealth_package.R", 
-                 r_folder_write = "data-raw", r_write = "data4childhealth.R")
-
-
-dpr_push(folder_dir = usethis::proj_get(), message = "'third push'", repo_url = NULL)
-
+dpr_write_script(folder_dir = package_path, r_read = "scripts/tuberculosis_package.R", 
+                 r_folder_write = "data-raw", r_write = str_c(package_name_text, ".R"))
+devtools::document(package_path)
+dpr_push(folder_dir = package_path, message = "'documentation'", repo_url = NULL)

@@ -568,7 +568,13 @@ dpr_document(last_digit_accounting, extension = ".md.R", export_folder = usethis
              source = "https://github.com/carloscinelli/benford.analysis and https://www.amazon.com/Benfords-Law-Applications-Accounting-Detection/dp/1118152859",
              var_details = last_digit_description)
 
-dpr_push(folder_dir = usethis::proj_get(), message = "'Accounting data push'", repo_url = NULL)
+
+dpr_write_script(folder_dir = package_path, r_read = "scripts/tuberculosis_package.R", 
+                 r_folder_write = "data-raw", r_write = str_c(package_name_text, ".R"))
+devtools::document(package_path)
+dpr_push(folder_dir = package_path, message = "'documentation'", repo_url = NULL)
+
+
 
 
 

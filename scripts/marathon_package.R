@@ -257,10 +257,10 @@ write_csv(dat_m_names, path = str_c(package_path, "/data-raw/marathon/_key.csv")
 out <- map2(dat_marathon, 1:length(dat_marathon), ~write_csv(.x, path = str_c(package_path, "/data-raw/marathon/race_", .y, ".csv"))) 
 
 
-dpr_write_script(folder_dir = usethis::proj_get(), r_read = "scripts/marathon_package.R", 
-                 r_folder_write = "data-raw", r_write = "data4marathons.R")
-
-dpr_push(folder_dir = usethis::proj_get(), message = "'Full data push'", repo_url = NULL)
+dpr_write_script(folder_dir = package_path, r_read = "scripts/tuberculosis_package.R", 
+                 r_folder_write = "data-raw", r_write = str_c(package_name_text, ".R"))
+devtools::document(package_path)
+dpr_push(folder_dir = package_path, message = "'documentation'", repo_url = NULL)
 
 
 # dat_sample %>%
