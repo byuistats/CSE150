@@ -23,6 +23,7 @@ navbar:
           href: tableau.html
         - text: "Tableau Desktop"
           href: https://www.tableau.com/products/desktop
+        - text: "----------------"
         - text: "Statistics Sheet"
           href: https://docs.google.com/spreadsheets/d/1KUq-7qEHB642UB9olN7Fw0Yp9pYoKyCQIhs1TCPP198/template/preview
     - text: "Class Meeting"
