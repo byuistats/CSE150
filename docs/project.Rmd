@@ -182,6 +182,19 @@ Adress the following questions;
 
 # Case Study 8: Do you want to be a data scientist?
 
+## Background
+
+Data scientists need to have resumes that show strong experience in solving real-world problems. While employers know that their job candidates need experience, they often don’t know what experience they need and often list too many requirements.  
+
+## Your Challenge
+
+To finish the semester you will need to create your hypothetical resume that you could use upon graduation from BYU-I to a data science or analytics position. Your resume will need to combine the three elements of coursework available, the real-work experience you can accumulate over your next few years before graduation, and the job requirements of the currently available positions for undergraduate data scientists.
+
+## Deliverables
+
+1. A one-page dream data science resume.
+2. A second page of sources that you used to justify the stuff in your resume.
+3. A cover letter that describes what you have learned from this course
 
 
 [^1]: Some might ask, "Why would we ever try to sell Lego blocks like this?" I would respond that we are learning the principles of data collection and entry.  While not Lego blocks, I have worked with data of 1000's of children without ever seeing a picture of them.  I am left to look at measured values of their height, weight, age, parental income, and other variables to build a story, picture, or analysis for a client. Figuring out ways to visualize measured values on observations to tell a story is an important process in data science.
