@@ -39,7 +39,7 @@ If you have signed up for this class, you are most likely driven by curiosity an
 
 ### Course Materials and Requirements
 
-We will not focus on traditional statistical hypothesis testing or complex statistical modeling. We will leverage statistics for the concepts of how to visualize uncertainty and variability while keeping our focus on visualization and data handling to focus on 'safe-stats.'[^4] We will not focus on traditional statistical hypothesis testing or complex statistical modeling. 
+We will not focus on traditional statistical hypothesis testing or sophisticated statistical modeling. We will leverage statistics for the concepts of how to visualize uncertainty and variability while keeping our focus on visualization and data handling to focus on 'safe-stats.'[^4] We will not focus on traditional statistical hypothesis testing or sophisticated statistical modeling. 
 
 #### Course Materials
 
@@ -53,39 +53,61 @@ We will leverage statistics for the concepts of how to visualize uncertainty and
 
 #### Competency Assumptions
 
-There are no course prerequisites for this course. But we do assume that you love using data to make decisions.
+There are no course prerequisites for this course. However, we do assume that you love using data to make decisions.
 
 ### Course Format
 
-We will meet for 1 hour twice a week and use the following weekly rhythm. After the first week, we will complete multiple 4-class day data projects. We expect 1-3 hours of work to be completed outside of class.
+We will meet for 1 hour twice a week and use the following weekly rhythm. After the first week, we will complete multiple 4-class day data projects. We expect 1-3 hours of work to be completed outside of class for each class period.
 
 #### Preparation
 
-In my experience, getting lectured training outside of college is even more expensive than it is in college. A week's worth of training can cost more than a semester of school here at BYUI. Due to this expense, learning how to digest material that is online and get up to speed on a topic before going to the expert for questions is a valuable skill to develop. I expect that you have completed the assigned reading material before class begins. You will also have tasks to complete after class.
+In my experience, getting lectured training outside of college is even more expensive than it is in college. A week's worth of training can cost more than a semester of school here at BYUI. Due to this expense, learning how to digest online material and get up to speed on a topic before going to the expert for questions is a valuable skill to develop. I expect that you have completed the assigned reading material before class begins. You will also have work to complete after class.
 
 #### Class time
 
-As described in the weekly format, we will have shorter assignments due at the beginning of each period and case studies. We will use class time to enforce the analytics and visualization concepts needed for the weekly topic covered in the case study.
+We will use class time to enforce the analytics and visualization concepts needed for the weekly topic covered in the case study.
 
 ### Grading
 
-Grading is a nasty side effect of mass learning and academia. We are in a class at a university and will have to manage this side effect. **However, we don't have to let it control our learning, thinking, or this class. Learning and thinking should motivate each activity.**
+Grading is a nasty side effect of mass learning and academia. We are in a class at a university and will have to manage this side effect. **However, we do not have to let it control our learning, thinking, or this class. Learning and thinking should motivate each activity.**
 
-#### Specifications Grading
+We will complete work in the following areas.
 
-As we team, teacher and student, we have the challenge to become more in 2-credits! We have worked hard to identify the specifications needed to be an educated consumer of data as well as a decision-maker with data. Our goal is to align your grade with the skill specification you have mastered. In other words, the grade you want will determine how much work you will do. Individual tasks in the class will not be traditionally graded. If your work meets the specified criteria, you will get full credit and only then (there is no partial credit on tasks).
+1. Weekly reading (30%)
+2. Case Study Preparation (5%)
+3. Case Study  (40%)
+4. Teach one another (15%)
+5. Visualization challenge(10%)
 
-In a specifications-grading system, all tasks are evaluated on a high-standards pass/fail basis using detailed checklists of task requirements and expectations4. Letter grades are earned by passing marks on a set of tasks. This system provides for a variety of choices and is closer to how learning and work, is done in the real world. It will be easy for us to tell if work is complete, done in good faith, and consistent with the requirements.
+#### Weekly reading
+
+To keep up with the conversation in class, you will need to keep up to date with the reading.  We have a couple of quiz questions about the readings with some self-reporting on your reading completion.
+
+#### Case Study 
+
+Our class is focused on 6 data case studies. This section will count for over 50% of your grade.
+
+- Preparation for the case study (5%): You will have two checkpoints for each project. 
+- Case Study completion (40%): Each student will submit their final presentations based on the requirements of the case study.
+- Teach one another (10%): Each student will be responsible for presenting to another student and then provide questions and feedback on another project as a part of teaching one another.
+
+#### Teach one another
+
+This section includes three elements - 1) Tooltips presentations, 2) Case study presentations, and 3) Case study comments. Each is worth 5% of your overall grade.  There will be one quiz that you can repeatedly take over the semester to document your completion.
+
+#### Visualization challenge
+
+We expect to provide an in-class and take-home challenge that you can start on the last day of class. It will cover three elements.
+
+1. A messy data set that requires you to describe its issues and what you would do to clean it up for use in visualization.
+2. A data journalism article review where you identify the strengths and weaknesses of the visualizations used to tell their story.
+3. A visualization request to be done in Tableau with the data set that we provide.
 
 #### Semester deliverables
 
 1. A cover letter stating the key concepts and techniques that you learned during our projects and your goals to continue learning in this area - include a grade request that represents your knowledge and task completion
-2. A dream data science resume covering your desired skills when you graduate.
-3. A semester task form that records your completed tasks during the semester
+2. A dream data science resume that covers the skills you desire upon graduation.
 
-#### Competency Scale
-
-STUFF FOR TASK BASED GRADES
 
 ### Goals
 
@@ -95,7 +117,7 @@ After reviewing the material above, please make a list of learning goals you hav
 
 Our class will uphold the [following](http://www.byui.edu/mathematics/policies) as well.
 
-[^1]: See [New York Times artilce](https://www.nytimes.com/2014/08/18/technology/for-big-data-scientists-hurdle-to-insights-is-janitor-work.html).  They say, *'Yet far too much handcrafted work — what data scientists call "data wrangling," "data munging" and "data janitor work" — is still required. Data scientists, according to interviews and expert estimates, spend from 50 percent to 80 percent of their time mired in this more mundane labor of collecting and preparing unruly digital data, before it can be explored for useful nuggets.'* and quote Monica Rogati, *'Data wrangling is a huge — and surprisingly so — part of the job, It's something that is not appreciated by data civilians. At times, it feels like everything we do.'*
+[^1]: See [New York Times artilce](https://www.nytimes.com/2014/08/18/technology/for-big-data-scientists-hurdle-to-insights-is-janitor-work.html).  They say, *'Yet far too much-handcrafted work — what data scientists call "data wrangling," "data munging" and "data janitor work" — is still required. Data scientists, according to interviews and expert estimates, spend from 50 percent to 80 percent of their time mired in this more mundane labor of collecting and preparing unruly digital data, before it can be explored for useful nuggets.'* and quote Monica Rogati, *'Data wrangling is a huge — and surprisingly so — part of the job, It's something that is not appreciated by data civilians. At times, it feels like everything we do.'*
 [^2]: [Plot.ly for Python](https://plotly.com/python/), [Plot.ly for R](https://plotly.com/r/), [Google Sheets for R](https://googlesheets4.tidyverse.org/), and [Google Sheets for Python](https://developers.google.com/sheets/api/quickstart/python).  See [Matthew Lincoln's great post on using Google Sheets in his data science work](https://matthewlincoln.net/2018/03/26/best-practices-for-using-google-sheets-in-your-data-project.html).
 [^3]: [What makes a good data scientist-engineer?](https://towardsdatascience.com/what-makes-a-good-data-scientist-engineer-a8b4d7948a86#.jr80wl98y)
-[^4]: Donoho correctly confirms that applied statisticians regularly engage in all the activities touted in press releases, like the one he quotes: "the collection, management, processing, analysis, visualization, and interpretation of vast amounts of heterogeneous data associated with a diverse array of … applications." **But there is currently a big gap between what statisticians do and what is considered worthy of study. The incentive structures of academic statistics still signal that mathematical statistics and the creation of new models and inferential procedures are more valuable than work related to data manipulation, visualisation, and programming.** This is reflected in the content of for-credit courses, qualifying exams, and standards for funding and promotion. Graduate students and junior faculty are caught between a rock and a hard place (Waller 2017). It can be very difficult to present modern data scientific work as impactful scholarly activity when the system still defines that primarily as theory and methodology papers. - [Wickham and Bryan](https://arxiv.org/pdf/1712.07349.pdf) -
+[^4]: Donoho correctly confirms that applied statisticians regularly engage in all the activities touted in press releases, like the one he quotes: "the collection, management, processing, analysis, visualization, and interpretation of vast amounts of heterogeneous data associated with a diverse array of … applications." **But there is currently a big gap between what statisticians do and what is considered worthy of study. The incentive structures of academic statistics still signal that mathematical statistics and the creation of new models and inferential procedures are more valuable than work related to data manipulation, visualization, and programming.** This is reflected in the content of for-credit courses, qualifying exams, and standards for funding and promotion. Graduate students and junior faculty are caught between a rock and a hard place (Waller 2017). It can be very difficult to present modern data scientific work as impactful scholarly activity when the system still defines that primarily as theory and methodology papers. - [Wickham and Bryan](https://arxiv.org/pdf/1712.07349.pdf) -
