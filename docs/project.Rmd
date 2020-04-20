@@ -15,7 +15,7 @@ knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
 
 # Background / Purpose
 
-We have built the class around a set of data driven projects.  During each of those projects we will cover readings in visualzation, data handling, and statistics. Excluding the first two days and the last two days of class, we will spend four days of class on each case study.  
+We have built the class around a set of data driven projects.  During each of those projects we will cover readings in visualzation, data handling, and statistics. Excluding the first two days and the last two days of class, we will spend four days of class on each case study.  You can find [data for each project on the data page](data.html)
 
 # Case Study 1: Introduction
 

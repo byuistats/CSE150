@@ -1,0 +1,533 @@
+part_num,type,description,length,width,height,size_name,part_cat_id
+11291,Wedge,Cutout,3,4,0.67,3 x 4 x 2/3,6
+13269,Slope 45°,Double / 33° [Train Roof],6,4,NA,6 x 4,6
+13349,Wedge,Triple Inverted [4 Connections between Front Studs],4,4,NA,4 x 4,6
+13548,Wedge,(Slope 45° Corner),2,2,NA,2 x 2,6
+14413,Facet,,4,4,NA,4 x 4,6
+14716,Brick,,1,1,3,1 x 1 x 3,11
+15571,Slope 45°,Triple with Inside Stud Holder,2,1,NA,2 x 1,3
+15672,Slope 45°,with 2/3 Cutout [New Version],2,1,NA,2 x 1,3
+18759,Slope Inverted 45°,Double with 2 Blocked Open Studs,3,1,NA,3 x 1,3
+22388,Slope 45°,Quadruple Convex,1,1,0.67,1 x 1 x 2/3,3
+22390,Wedge,with Pointed Cutout,6,8,NA,6 x 8,6
+22391,Wedge,Pointed,4,4,NA,4 x 4,6
+22886,Brick,with Bottom Stud Holder,1,2,3,1 x 2 x 3,11
+22889,Slope Inverted 45°,Double with 2 x 4 Cutout,6,2,NA,6 x 2,3
+2341,Slope Inverted 45°,Double with 2 Completely Open Studs,3,1,NA,3 x 1,3
+2356,Brick,,4,6,NA,4 x 6,11
+2357,Brick,Corner,2,2,NA,2 x 2,11
+2399,Wedge,[No Stud Notches],3,4,NA,3 x 4,6
+2449,Slope Inverted 75°,,2,1,3,2 x 1 x 3,3
+2453a,Brick,with Blocked Open Stud,1,1,5,1 x 1 x 5,11
+2453b,Brick,with Solid Stud,1,1,5,1 x 1 x 5,11
+2454pa0,Brick  1 x  2 x  5,NA,1,2,5,1 x 2 x 5,2
+2454ps5,Brick,with Han Solo in Carbonite Print,1,2,5,1 x 2 x 5,2
+2456,Brick,,2,6,NA,2 x 6,11
+2462,Facet,,3,3,NA,3 x 3,6
+2463,Brick Special Facet,Top,3,3,2,3 x 3 x 2,6
+2464,Brick Special Facet,Bottom,3,3,2,3 x 3 x 2,6
+2465,Brick,,1,16,NA,1 x 16,11
+2465p70,Brick,with Fire Logo Badge and Red Diagonal Stripes Print,1,16,NA,1 x 16,2
+2622,Boat Bow Brick,,8,10,1,8 x 10 x 1,6
+2626,Boat Bow Brick,,6,6,1,6 x 6 x 1,6
+28192,Slope 45°,with 2/3 Inverted Cutout and no stud,2,1,NA,2 x 1,3
+2875,Slope 45°,,2,6,0.67,2 x 6 x 2/3,3
+2876,Slope 45°,Double / 33° [aka Train Roof End],6,6,NA,6 x 6,6
+3001,Brick,,2,4,NA,2 x 4,11
+3001a,Brick,without Cross Supports,2,4,NA,2 x 4,11
+3001p01,Brick,with Three Black Squares Print,2,4,NA,2 x 4,2
+3001p02,Brick,with Red Stripe and 4 Black Windows Print,2,4,NA,2 x 4,2
+3001p03,Brick,with Blue Stripe and 8 Black Windows Print,2,4,NA,2 x 4,2
+3001p04,Brick,with Red Stripe and 8 Black Windows Print,2,4,NA,2 x 4,2
+3001p05,Brick,with Black Random Spots Print,2,4,NA,2 x 4,2
+3001p06,Brick,with White Diagonal Stripes Print on Both Sides,2,4,NA,2 x 4,2
+3001p07,Brick,with Red Diagonal Stripes Print,2,4,NA,2 x 4,2
+3001p08,Brick,with Wavy Mouth and Eyes Print,2,4,NA,2 x 4,2
+3001p09,Brick,with Eyes and Bushy Eyebrows Print,2,4,NA,2 x 4,2
+3001p0a,Brick,"with Snout, Fangs, and Whiskers Print",2,4,NA,2 x 4,2
+3001p0b,Brick,with Wavy Mouth and Fangs Print,2,4,NA,2 x 4,2
+3001p0c,Brick,with Smiling Face,2,4,NA,2 x 4,2
+3001p0d,Brick,with Angled Red Stripes Between Two Horizontal Red Stripes Print,2,4,NA,2 x 4,2
+3001p10,Brick,"with Car Grille (2 Circles, 2 Lines) Black Print",2,4,NA,2 x 4,2
+3001p11,Brick,with Yellow Car Grille Print,2,4,NA,2 x 4,2
+3001p17,Brick  2 x  4,NA,2,4,NA,2 x 4,2
+3001ph0,Brick,with 'KNIGHT BUS' Print,2,4,NA,2 x 4,2
+3001pt0,Brick,with Black '390' Print,2,4,NA,2 x 4,2
+3001pt1,Brick,with SHELL Print classic,2,4,NA,2 x 4,11
+3001pt2,Brick,with White 'POLICE' Thin Print,2,4,NA,2 x 4,2
+3002,Brick,,2,3,NA,2 x 3,11
+3003,Brick,,2,2,NA,2 x 2,11
+3003a,Brick,without Bottom Tubes,2,2,NA,2 x 2,11
+3003p01,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p02,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p03,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p04,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p05,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p06,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p07,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p08,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p09,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p10,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p11,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p12,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p13,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p14,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p15,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p16,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p17,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p18,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p19,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p20,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p21,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p22,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p23,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p24,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p25,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p26,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p27,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p28,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p29,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p30,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003p31,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003pd0,Brick,with Gray Squares on 2 Sides Print,2,2,NA,2 x 2,2
+3003pe0,Brick,with Mail Envelope Print,2,2,NA,2 x 2,2
+3003pe1,Brick,"with Eye [No Pupils] Print on Two Sides, Offset",2,2,NA,2 x 2,2
+3003pe2,Brick,with Eye,2,2,NA,2 x 2,2
+3003pe3,Brick  2 x  2,NA,2,2,NA,2 x 2,2
+3003pe4,Brick,with Red Dot on One Side Print,2,2,NA,2 x 2,2
+3003pe5,Brick,with Blue Dot on One Side Print,2,2,NA,2 x 2,2
+3003pt1,Brick,with LEGO Logo,2,2,NA,2 x 2,2
+3004,Brick,,1,2,NA,1 x 2,11
+3004p01,Brick,with Yellow Left Arrow,1,2,NA,1 x 2,2
+3004p02,~Brick,with Yellow Right Arrow and Black Border Print,1,2,NA,1 x 2,2
+3004p03,Brick,with Yellow Down Arrow and Black Border Print,1,2,NA,1 x 2,2
+3004p05,Brick,with Yellow Grill Print,1,2,NA,1 x 2,2
+3004p06,Brick,with Black Grill Print,1,2,NA,1 x 2,2
+3004p07,Brick  1 x  2,NA,1,2,NA,1 x 2,2
+3004p0a,Brick,with Black and White Squinting Eyes and Hair Print,1,2,NA,1 x 2,2
+3004p0b,Brick,with Eyes and Smile Print,1,2,NA,1 x 2,2
+3004p12,Brick,with White Grill Print,1,2,NA,1 x 2,2
+3004p13,Brick,with Telephone Print,1,2,NA,1 x 2,2
+3004p18,Brick,with Thin Black POLICE Print,1,2,NA,1 x 2,2
+3004p20,Brick,with White Down Arrow Print,1,2,NA,1 x 2,2
+3004p21,Brick  1 x  2,NA,1,2,NA,1 x 2,2
+3004p50,Brick,with White Old Style LEGO Logo,1,2,NA,1 x 2,2
+3004p51,Brick,with Red / Black Three-Dot Face Print,1,2,NA,1 x 2,2
+3004p60,Brick,with Shell Logo Type I Print,1,2,NA,1 x 2,2
+3004p70,Brick,with Fire Logo Badge and White Stripes Print,1,2,NA,1 x 2,2
+3004p90,Brick,with Classic Space Logo Print,1,2,NA,1 x 2,2
+3004pc0,Brick,with TV Screen and 3 Buttons Print,1,2,NA,1 x 2,2
+3004ph1,Brick  1 x  2,NA,1,2,NA,1 x 2,2
+3004ph2,Brick,with Silver Snake on Green Shield Print,1,2,NA,1 x 2,2
+3004prc,Brick,with Red Cross Print,1,2,NA,1 x 2,2
+3004pt1,Brick,with 10 Marker Print,1,2,NA,1 x 2,2
+3004pt2,Brick,with Shell Logo Small Print,1,2,NA,1 x 2,2
+3004pt3,Brick,with Shell Logo 1971 Large Print,1,2,NA,1 x 2,11
+3004pt6,Brick,with LEGO Logo,1,2,NA,1 x 2,2
+3005,Brick,,1,1,NA,1 x 1,11
+3005p02,Brick,with Bold White 2 Print,1,1,NA,1 x 1,2
+3005p03,Brick,with Bold Black 3 Print thick,1,1,NA,1 x 1,2
+3005pe1,Brick,with Simple Eye Black and White Print,1,1,NA,1 x 1,2
+3005pe2,Brick  1 x  1,NA,1,1,NA,1 x 1,2
+3005pe3,Brick  1 x  1,NA,1,1,NA,1 x 1,2
+3005pt0,Brick,with Blue '0' Print,1,1,NA,1 x 1,2
+3005pt1,Brick,with Blue '1' Print,1,1,NA,1 x 1,2
+3005pt2,Brick,with Blue '2' Print,1,1,NA,1 x 1,2
+3005pt3,Brick,with Blue '3' Print,1,1,NA,1 x 1,2
+3005pt4,Brick,with Blue '4' Print,1,1,NA,1 x 1,2
+3005pt5,Brick,with Blue '5' Print,1,1,NA,1 x 1,2
+3005pt6,Brick,with Blue '6' Print,1,1,NA,1 x 1,2
+3005pt7,Brick,with Blue '7' Print,1,1,NA,1 x 1,2
+3005pt8,Brick,with Blue '8' Print,1,1,NA,1 x 1,2
+3005pt9,Brick,with Blue '9' Print,1,1,NA,1 x 1,2
+3005pta,Brick,with Blue A Print,1,1,NA,1 x 1,2
+3005ptb,Brick,with Blue B Print,1,1,NA,1 x 1,2
+3005ptc,Brick,with Blue C Print,1,1,NA,1 x 1,2
+3005ptd,Brick,with Blue D Print,1,1,NA,1 x 1,2
+3005pte,Brick,with Blue E Print,1,1,NA,1 x 1,2
+3005ptf,Brick,with Blue F Print,1,1,NA,1 x 1,2
+3005ptg,Brick,with Blue G Print,1,1,NA,1 x 1,2
+3005pth,Brick,with Blue H Print,1,1,NA,1 x 1,2
+3005pti,Brick,with Blue I Print,1,1,NA,1 x 1,2
+3005ptj,Brick,with Blue J Print,1,1,NA,1 x 1,2
+3005ptk,Brick,with Blue K Print,1,1,NA,1 x 1,2
+3005ptl,Brick,with Blue L Print,1,1,NA,1 x 1,2
+3005ptm,Brick,with Blue M Print,1,1,NA,1 x 1,2
+3005ptn,Brick,with Blue N Print,1,1,NA,1 x 1,2
+3005pto,Brick,with Blue O Print,1,1,NA,1 x 1,2
+3005ptp,Brick,with Blue P Print,1,1,NA,1 x 1,2
+3005ptq,Brick,with Blue Q Print,1,1,NA,1 x 1,2
+3005ptr,Brick,with Blue R Print,1,1,NA,1 x 1,2
+3005pts,Brick,with Blue S Print,1,1,NA,1 x 1,2
+3005ptt,Brick,with Blue T Print,1,1,NA,1 x 1,2
+3005ptu,Brick,with Blue U Print,1,1,NA,1 x 1,2
+3005ptv,Brick,with Blue V Print,1,1,NA,1 x 1,2
+3005ptw,Brick,with Blue W Print,1,1,NA,1 x 1,2
+3005ptx,Brick,with Blue X Print,1,1,NA,1 x 1,2
+3005pty,Brick,with Blue Y Print,1,1,NA,1 x 1,2
+3005ptz,Brick,with Blue Z Print,1,1,NA,1 x 1,2
+3005pua,Brick,with Blue AE Diphthong Print danish,1,1,NA,1 x 1,11
+3005pv1,Brick,with Lightblue 1 Print,1,1,NA,1 x 1,11
+3005pv6,Brick,with Lightblue 6 Print,1,1,NA,1 x 1,11
+3005pv8,Brick,with Lightblue 8 Print,1,1,NA,1 x 1,2
+3005pva,Brick  1 x  1,NA,1,1,NA,1 x 1,2
+3005pvp,Brick,"with Lightblue P Print letters,numbers",1,1,NA,1 x 1,2
+3005pwe,Brick,"with Lightblue O Dieresis Print letters, numbers",1,1,NA,1 x 1,11
+3006,Brick,,2,10,NA,2 x 10,11
+3007,Brick,,2,8,NA,2 x 8,11
+30072,Brick,,12,24,NA,12 x 24,11
+3007p01,Brick,with Fire Logo Badge and White Diagonal Stripes Print,2,8,NA,2 x 8,2
+3008,Brick,,1,8,NA,1 x 8,11
+3008p01,Brick,with Red Cross Upper Half Print,1,8,NA,1 x 8,2
+3008p02,Brick,with Red Cross Lower Half Print,1,8,NA,1 x 8,2
+3008p03,Brick,"with Black 'GARAGE' Sans-Serif Thick Print, Plain 'G'",1,8,NA,1 x 8,2
+3008p04,Brick,with INT-EUROPE Print,1,8,NA,1 x 8,2
+3008p05,Brick,with Gold 723 Print,1,8,NA,1 x 8,2
+3008p06,Brick,with White GARAGE Print,1,8,NA,1 x 8,2
+3008p07,Brick,with Blue Long ESSO SERVICE Print,1,8,NA,1 x 8,2
+3008p08,Brick,with Fire Logo Badge and White Diagonal Stripes Print,1,8,NA,1 x 8,2
+3008p21,Brick,with Ferry Squares Light Blue 32 in 2 Lines Print,1,8,NA,1 x 8,2
+3008p22,Brick,with Ferry Square Windows Black 16 in 1 Line Print,1,8,NA,1 x 8,2
+3008p23,Brick,with Six Light Blue Rectangles Print ferry windows,1,8,NA,1 x 8,2
+3008p24,Brick,with Black Stripe and 16 Blue Squares Print,1,8,NA,1 x 8,2
+3008p25,Brick,with 32 Black Squares Print,1,8,NA,1 x 8,2
+3008p28,Brick  1 x  8,NA,1,8,NA,1 x 8,2
+3009,Brick,,1,6,NA,1 x 6,11
+3009p01,Brick,with Black Car Grill Print,1,6,NA,1 x 6,2
+3009p02,Brick,with White 'TRANSPORT' Solid Print,1,6,NA,1 x 6,2
+3009p03,Brick,with White 'LEGO' Text Print,1,6,NA,1 x 6,2
+3009p04,Brick,with Blue HOTEL Print,1,6,NA,1 x 6,2
+3009p17,Brick  1 x  6,NA,1,6,NA,1 x 6,2
+3009p18,Brick  1 x  6,NA,1,6,NA,1 x 6,2
+3009p21,Brick,with Ferry Squares Light Blue in 2 Lines Print,1,6,NA,1 x 6,2
+3009p22,Brick,with Ferry Squares Light Blue in 1 Line At Top Print (Set 1554),1,6,NA,1 x 6,2
+3009p23,Brick,with Centred Light Blue Squares Print,1,6,NA,1 x 6,2
+3009p24,Brick,with Ferry Squares Light Blue and Black in 2 Lines Print (Set 1554),1,6,NA,1 x 6,2
+3009p25,Brick,"with 24 Black Squares Print boat,ferry,windows,Viking Line Ferry",1,6,NA,1 x 6,2
+3009p26,Brick,with 12 Black Squares Print,1,6,NA,1 x 6,2
+3009p27,Brick  1 x  6,NA,1,6,NA,1 x 6,2
+3009p70,Brick,with TURBO and Stars Print black stripes,1,6,NA,1 x 6,2
+3009pt0,Brick,with Blue 'KLM' Print,1,6,NA,1 x 6,2
+3009pt1,Brick,with Red Rounded 'Shell' Print,1,6,NA,1 x 6,2
+3009pt2,Brick  1 x  6,NA,1,6,NA,1 x 6,2
+3009ptb,Brick  1 x  6,NA,1,6,NA,1 x 6,2
+3009pte,Brick  1 x  6,NA,1,6,NA,1 x 6,2
+3010,Brick,,1,4,NA,1 x 4,11
+3010p01,Brick,with Black Smile Print,1,4,NA,1 x 4,2
+3010p02,Brick,with Blue Triangles Print,1,4,NA,1 x 4,2
+3010p03,Brick,with Garage Tools Print,1,4,NA,1 x 4,2
+3010p05,Brick,with White Grill Print,1,4,NA,1 x 4,2
+3010p06,Brick,with Red Danger Stripes Print,1,4,NA,1 x 4,2
+3010p08,Brick,with Basic Car Headlights Print,1,4,NA,1 x 4,2
+3010p09,Brick,with Basic Car Tail-lights Print,1,4,NA,1 x 4,2
+3010p11,Brick,with Black TAXI Print,1,4,NA,1 x 4,2
+3010p12,Brick  1 x  4,NA,1,4,NA,1 x 4,2
+3010p13,Brick  1 x  4,NA,1,4,NA,1 x 4,2
+3010p15,Brick,with Red Danger Stripes on White Background Print,1,4,NA,1 x 4,2
+3010p20b,Brick,with Town Car Grille Black,1,4,NA,1 x 4,2
+3010p20c,Brick,with Town Car Grille Chrome,1,4,NA,1 x 4,2
+3010p20w,Brick,with Car Grille White Print,1,4,NA,1 x 4,2
+3010p21,Brick,with Ferry Squares Light Blue in 2 Lines Print,1,4,NA,1 x 4,2
+3010p22,Brick,with Black Stripe and 8 Blue Squares Print,1,4,NA,1 x 4,2
+3010p30,Brick,with Black Legoland Logo Print,1,4,NA,1 x 4,2
+3010p31,Brick,with White Legoland Logo Print,1,4,NA,1 x 4,2
+3010p40,Brick,with Black 20 Bars Grill Print,1,4,NA,1 x 4,2
+3010p41,Brick,with Homemaker Stove Switch Print,1,4,NA,1 x 4,2
+3010p42,Brick,with Yellow Left Arrow and Black Border Print,1,4,NA,1 x 4,2
+3010p70,Brick,with Fire Logo Badge and White Diagonal Stripes Print,1,4,NA,1 x 4,2
+3010p71,Brick,with Car Headlights and Blinkers Black Print,1,4,NA,1 x 4,2
+3010p72,Brick  1 x  4,NA,1,4,NA,1 x 4,2
+3010pt0,Brick,"with HE 124 Print text,Black, he124, embossed",1,4,NA,1 x 4,2
+3010pt1,Brick  1 x  4,NA,1,4,NA,1 x 4,2
+3010pt6,Brick,with White TRANSPORT Stencil Print,1,4,NA,1 x 4,2
+30144,Brick,,2,4,3,2 x 4 x 3,11
+30144p01,Brick,with Black Outlined White Stripes Print,2,4,3,2 x 4 x 3,2
+30145,Brick,,2,2,3,2 x 2 x 3,11
+30145p01,Brick,with White Stripes Black Outlined Print,2,2,3,2 x 2 x 3,2
+30145p02,Brick,with 3 Green Dots Print,2,2,3,2 x 2 x 3,2
+30180,Slope 45°,Double,10,2,2,10 x 2 x 2,3
+30180p01,Slope Brick 45 10 x  2 x  2 Double,NA,10,2,2,10 x 2 x 2,3
+30181,Brick Wedged,with Cut Corners,4,10,NA,4 x 10,6
+30181p01,Brick,"without Two Corners with White ""POLICE"" Red Line Print",4,10,NA,4 x 10,6
+30182,Slope 45°,,4,4,NA,4 x 4,3
+30183,Slope Inverted 45Â°,Double with Recessed Center,6,4,NA,6 x 4,3
+30183p01,Slope Brick 45  6 x  4 Double Inverted,NA,6,4,NA,6 x 4,3
+30249,Slope 55°,,6,1,5,6 x 1 x 5,3
+30249ps0,Slope 55°,with Red and Dark Gray Print,1,6,5,1 x 6 x 5,3
+30283,Slope Inverted 45°,Double with 4 x 4 Cutout,6,4,NA,6 x 4,3
+30299,Cockpit,2/3,14,10,2,14 x 10 x 2,6
+30363,Slope 18°,,4,2,NA,4 x 2,3
+30363ps1,Slope Brick 18  4 x  2,NA,4,2,NA,4 x 2,3
+30363ps2,Slope Brick 18  4 x  2,NA,4,2,NA,4 x 2,3
+3037,Slope 45°,,2,4,NA,2 x 4,3
+30373,Slope Inverted 65Â°,Quad with Cutouts,6,6,2,6 x 6 x 2,3
+3037pc0,Slope 45°,"with '268', Map Lines, Bar Gauges Print",2,4,NA,2 x 4,3
+3037ps0,Slope 45°,with Red and Gold Triangles Left Print,2,4,NA,2 x 4,3
+3037ps1,Slope 45°,with Red and Gold Triangles Right Print,2,4,NA,2 x 4,3
+3037ps2,Slope 45°,with Red Dragon Left Print,2,4,NA,2 x 4,3
+3037ps3,Slope 45°,with Red Dragon Right Print,2,4,NA,2 x 4,3
+3038,Slope 45°,,2,3,NA,2 x 3,3
+30382,Wedge,Triple,2,16,NA,2 x 16,6
+3038p01,Slope 45°,with Yellow Line and Black Border Print,2,3,NA,2 x 3,3
+3039,Slope 45°,,2,2,NA,2 x 2,3
+3039p01,Slope 45°,with Right Green Inverse 1/4 Disc Print,2,2,NA,2 x 2,3
+3039p02,Slope 45°,with Left Green Inverse 1/4 Disc Print,2,2,NA,2 x 2,3
+3039p03,Slope 45°,with Palm Tree Print,2,2,NA,2 x 2,3
+3039p05,Slope 45°,with Black Grill Print,2,2,NA,2 x 2,3
+3039p08,Slope 45°,with Police Yellow Star Badge Print,2,2,NA,2 x 2,3
+3039p09,Slope 45°,with Fire Logo Print,2,2,NA,2 x 2,3
+3039p0u,Slope 45°,with Red/Blue U-shaped Stripe Print,2,2,NA,2 x 2,3
+3039p10,Slope 45°,with Yellow Grill Print,2,2,NA,2 x 2,3
+3039p11,Slope 45°,with Black Phone Print,2,2,NA,2 x 2,3
+3039p12,Slope 45°,with White Phone Print,2,2,NA,2 x 2,3
+3039p15,Slope 45°,with Space Display Print,2,2,NA,2 x 2,3
+3039p23,Slope 45°,with Computer Screen Print,2,2,NA,2 x 2,3
+3039p32,Slope 45°,"with 12 Buttons, 3 Red Lamps, Black Panel Print",2,2,NA,2 x 2,3
+3039p33,Slope 45°,"with 12 Buttons, 3 Red Lamps, Yellow Panel Print",2,2,NA,2 x 2,3
+3039p34,Slope 45°,with Computer Panel Print,2,2,NA,2 x 2,3
+3039p58,Slope 45°,with Divers Computer Print,2,2,NA,2 x 2,3
+3039p68,Slope 45°,with MTron Logo Print,2,2,NA,2 x 2,3
+3039p70,Slope 45°,with Buttons and 15.00 Print,2,2,NA,2 x 2,3
+3039p71,Slope 45°,with Red '1' in Yellow Outline Print,2,2,NA,2 x 2,3
+3039p72,Slope 45°,with Red '2' and Green Stripes Print,2,2,NA,2 x 2,3
+3039p73,Slope 45°,"with ""3"" over Black Stripes Print",2,2,NA,2 x 2,3
+3039p74,Slope 45°,with Black 4 over Red and Green Stripes Print,2,2,NA,2 x 2,3
+3039p75,Slope 45°,with Red/White '5' and White Stripe Print,2,2,NA,2 x 2,3
+3039p76,Slope 45°,with Red/Yellow '6' Print,2,2,NA,2 x 2,3
+3039pc0,Slope 45°  2 x  2,NA,2,2,NA,2 x 2,3
+3039pc1,Slope 45°,with Horizon Screen Print,2,2,NA,2 x 2,3
+3039pc2,Slope Brick 45,with Flame and Control Panel Print fire,2,2,NA,2 x 2,3
+3039pc3,Slope 45°,with Horizon Indicator Screen Print,2,2,NA,2 x 2,3
+3039pc4,Slope 45°,with 3 Gauges and 3 Knobs Print,2,2,NA,2 x 2,3
+3039pc5,Slope 45°,with Flight Control Print,2,2,NA,2 x 2,3
+3039pc7,Slope 45°,with Spyrius Droid Image Print,2,2,NA,2 x 2,3
+3039pc8,Slope Brick 45°  2 x  2,NA,2,2,NA,2 x 2,3
+3039ph1,Slope 45°  2 x  2,NA,2,2,NA,2 x 2,3
+3039ph2,Slope 45°,with Pillow Print,2,2,NA,2 x 2,3
+3039ps2,Slope Brick 45°,with SW AT-AT Print,2,2,NA,2 x 2,3
+3039ps3,Slope Brick 45°,with Green and Grey Controls Print,2,2,NA,2 x 2,3
+3039ps4,Slope Brick 45° 2 x  2,NA,2,2,NA,2 x 2,3
+3039ps5,Slope 45°,with SW Droid Tri-Fighter Print,2,2,NA,2 x 2,3
+3039pt1,Slope Brick 45°,with White Number 1 Print,2,2,NA,2 x 2,3
+3039pt2,Slope Brick 45,with White Number 2 Print,2,2,NA,2 x 2,3
+30400,Brick,,4,18,NA,4 x 18,11
+3040a,Slope 45°,- without Bottom Tube,2,1,NA,2 x 1,3
+3040b,Slope 45°,with Bottom Pin,2,1,NA,2 x 1,3
+3040p01,Slope 45°,"with 3 Red Lamps, 3 Yellow Buttons, Yellow Border Print",2,1,NA,2 x 1,3
+3040p02,Slope Brick 45,with White Rotary Dial Print,2,1,NA,2 x 1,3
+3040p03,Slope 45°,with Black Rotary Dial Print,2,1,NA,2 x 1,3
+3040p04,Slope 45°,"with 3 White Buttons, Red and Green Lamps Print",2,1,NA,2 x 1,3
+3040p05,Slope Brick 45  2 x  1,NA,2,1,NA,2 x 1,3
+3040p32,Slope 45°,with 9 Large + 3 Small Black Buttons Print,2,1,NA,2 x 1,3
+3040p33,Slope 45°,with 9 Large + 3 Small White Buttons Print,2,1,NA,2 x 1,3
+3040p58,Slope 45°,with Black Crosshairs and Green Insectoid Print,2,1,NA,2 x 1,3
+3041,Slope 45°,Double,2,4,NA,2 x 4,3
+3042,Slope 45°,Double,2,3,NA,2 x 3,3
+3043,Slope 45°,Double,2,2,NA,2 x 2,3
+3044a,Slope 45°,Double without Bottom Pin,2,1,NA,2 x 1,3
+3044b,Slope 45°,Double with Ovoid Bottom Pin,2,1,NA,2 x 1,3
+3044p37,Slope 45°,Double with Double 3 Button Black Print,2,1,NA,2 x 1,3
+3045,Slope 45°,Double Convex,2,2,NA,2 x 2,3
+3048a,Slope 45°,Triple with Hollow Underside,2,1,NA,2 x 1,3
+3048b,Slope 45°,Triple Smooth,2,1,NA,2 x 1,3
+3049,Slope Brick 45°,[Undetermined Underside],2,1,NA,2 x 1,3
+3049a,Slope 45°,Double / Inverted - with Bottom Tube,2,1,NA,2 x 1,3
+3049b,Slope 45°,Double / Inverted with Bottom Pin,1,2,NA,1 x 2,3
+3049c,Slope 45°,Double / Inverted - with Hollow Bottom,2,1,NA,2 x 1,3
+30505,Wedge,Cut Corner,3,3,NA,3 x 3,6
+30603,Brick,"No Studs, Sloped with 3 Side Pistons Raised Edges",2,2,NA,2 x 2,3
+30614,Roof Piece,Peaked,6,6,3,6 x 6 x 3,3
+3065,Brick,without Bottom Tube,1,2,NA,1 x 2,11
+3066,Brick,without Bottom Tubes,1,4,NA,1 x 4,11
+3066p01,Brick  1 x  4,NA,1,4,NA,1 x 4,2
+3067,Brick,without Bottom Tubes,1,6,NA,1 x 6,11
+3067p10,Brick,without Centre Studs with White STATION Print,1,6,NA,1 x 6,2
+3067p11,Brick,without Centre Studs with TAXI Print,1,6,NA,1 x 6,2
+3067p12,Brick,without Centre Studs with POLICE Print white,1,6,NA,1 x 6,2
+3067p14,Brick,without Centre Studs with Yellow/Blue HOTEL Print,1,6,NA,1 x 6,2
+3067pt1,Brick,without Centre Studs with Red/White Shell Print,1,6,NA,1 x 6,2
+32083,Slope 45°,Double [aka Train Roof],6,4,NA,6 x 4,3
+32084,Wedge,Cutout,6,8,NA,6 x 8,6
+3245a,Brick,with Center Pin,1,2,2,1 x 2 x 2,11
+3245ap01,Brick  1 x  2 x  2,NA,1,2,2,1 x 2 x 2,2
+3245ap02,Brick  1 x  2 x  2,NA,1,2,2,1 x 2 x 2,2
+3245b,Brick,with Inside Axle Holder,1,2,2,1 x 2 x 2,11
+3245bp01,Brick,with Inside Axleholder and Train Point Print switch,1,2,2,1 x 2 x 2,2
+3245bp02,Brick,with Inside Axleholder and Yellow Triangle Print train decoupler,1,2,2,1 x 2 x 2,2
+3245c,Brick,with Inside Stud Holder,1,2,2,1 x 2 x 2,11
+3297,Slope 33°,,3,4,NA,3 x 4,3
+3297p01,Slope 33°,with Red Stripes Print,3,4,NA,3 x 4,3
+3297p02,Slope 33°,with Yellow Triangles Print,3,4,NA,3 x 4,3
+3297p03,Slope 33°,with White Stripes Print,3,4,NA,3 x 4,3
+3297p04,Slope 33°,with Purple Roof Tiles Print,3,4,NA,3 x 4,3
+3297p05,Slope 33°,with Yellow Stripes Print [3041 / 4267],3,4,NA,3 x 4,3
+3297p06,Slope Brick 33  3 x  4,NA,3,4,NA,3 x 4,3
+3297p10,Slope Brick 33  3 x  4,NA,3,4,NA,3 x 4,3
+3297p11,Slope Brick 33  3 x  4,NA,3,4,NA,3 x 4,3
+3297p14,Slope Brick  3 x  4,NA,3,4,NA,3 x 4,3
+3297p15,Slope 33°,with Train Railyard Switching Print,3,4,NA,3 x 4,3
+3297p90,Slope 33°,with Classic Space Logo Print,3,4,NA,3 x 4,3
+3297ps1,Slope 33,with Grille Print,3,4,NA,3 x 4,3
+3298,Slope 33°,,3,2,NA,3 x 2,3
+3298p01,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3298p04,Slope 33°,with Purple Roof Tiles Print,3,2,NA,3 x 2,3
+3298p10,Slope 33°,with Explorien Logo Print,3,2,NA,3 x 2,3
+3298p11,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3298p12,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3298p13,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3298p15,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3298p16,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3298p17,Slope 33°,with Red Stripes Print,3,2,NA,3 x 2,3
+3298p18,Slope 33°,with Yellow Triangles Print,3,2,NA,3 x 2,3
+3298p19,Slope 33°,with Freestyle Flag Print,3,2,NA,3 x 2,3
+3298p1b,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3298p20,Slope 33°,with White Stripes Print,3,2,NA,3 x 2,3
+3298p21,Slope 33°,with Red Stars Print,3,2,NA,3 x 2,3
+3298p53,Slope 33°,with Space Police I Print,3,2,NA,3 x 2,3
+3298p54,Slope 33°,with Number 1 Print,3,2,NA,3 x 2,3
+3298p55,Slope 33°,with Number 2 Print,3,2,NA,3 x 2,3
+3298p56,Slope 33°,with Number 3 Print,3,2,NA,3 x 2,3
+3298p57,Slope 33°,with Yellow Number 4 and Stripes Print,3,2,NA,3 x 2,3
+3298p61,Slope 33°,with Ice Planet Logo Print,3,2,NA,3 x 2,3
+3298p68,Slope 33°,with MTron Logo Print,3,2,NA,3 x 2,3
+3298p6u,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3298p71,Slope Brick 33,with Red '1' and Yellow Outline Print,3,2,NA,3 x 2,3
+3298p72,Slope Brick 33º  3 x  2,NA,3,2,NA,3 x 2,3
+3298p74,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3298p75,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3298p76,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3298p90,Slope 33°,with Classic Space Logo Print,3,2,NA,3 x 2,3
+3298ps0,Slope Brick 33  3 x  2,NA,3,2,NA,3 x 2,3
+3299,Slope 33°,Double,2,4,NA,2 x 4,3
+3300,Slope 33°,Double,2,2,NA,2 x 2,3
+33215,Tower Roof,,6,8,9,6 x 8 x 9,3
+3622,Brick,,1,3,NA,1 x 3,11
+3622p01,Brick  1 x  3,NA,1,3,NA,1 x 3,2
+3622p02,Brick,with Control Panel Print,1,3,NA,1 x 3,2
+3622pf1,Brick,with Cash Register Print,1,3,NA,1 x 3,2
+3622px1,Brick,with Radio and Tape Player Print,1,3,NA,1 x 3,2
+3660,Slope Inverted 45°,"[Ovoid Bottom Pin, Bar-sized Stud Holes]",2,2,NA,2 x 2,3
+3660p01,Slope Inverted 45,with Computer Screen and Right Side Buttons Print,2,2,NA,2 x 2,3
+3660p02,Slope 45°,Inverted with 4 Black Rectangles Print,2,2,NA,2 x 2,3
+3660p03,Slope 45°,Inverted with Black/Blue Stripes Print,2,2,NA,2 x 2,3
+3665,Slope Inverted 45°,,2,1,NA,2 x 1,3
+3665a,Slope Inverted 45°,[Old Type with Small Stud Hole],2,1,NA,2 x 1,3
+3665p01,Slope Inverted 45°,with 2 Black Rectangles (Ferry Windows) Print,2,1,NA,2 x 1,3
+3675,Slope 33°,Double Convex,3,3,NA,3 x 3,3
+3676,Slope Inverted 45°,Double Convex,2,2,NA,2 x 2,3
+3678a,Slope 65°,Smooth without Bottom Tube,2,2,2,2 x 2 x 2,3
+3678ap01,Slope 65°,Smooth without Bottom Tube with Witch's Dress Print,2,2,2,2 x 2 x 2,3
+3678ap4h,Slope Brick 65  2 x  2 x  2,NA,2,2,2,2 x 2 x 2,3
+3678apc0,Slope Brick 65  2 x  2 x  2,NA,2,2,2,2 x 2 x 2,3
+3678b,Slope 65°,with Bottom Tube,2,2,2,2 x 2 x 2,3
+3678p01,Slope Brick 65,with Witch's Dress Print,2,2,2,2 x 2 x 2,3
+3684,Slope 75°,[Hollow Studs],2,2,3,2 x 2 x 3,3
+3684p22,Slope 75°,with Ferry Windows Black Print,2,2,3,2 x 2 x 3,3
+3685,Slope 75°,Double Convex,2,2,3,2 x 2 x 3,3
+3688,Slope 75°,Quadruple Convex,2,2,2,2 x 2 x 2,3
+3747a,Slope Inverted 33°,[No Connections between Studs],3,2,NA,3 x 2,3
+3747b,Slope Inverted 33°,[Connections between Studs],3,2,NA,3 x 2,3
+3754,Brick,,1,6,5,1 x 6 x 5,11
+3755,Brick,,1,3,5,1 x 3 x 5,11
+3939,Slope 33°,,3,6,NA,3 x 6,3
+3939p68,Slope 33,with MTron Logo Print,3,6,NA,3 x 6,3
+3939p90,Slope 33°,with Small Classic Space Logo Print,3,6,NA,3 x 6,3
+3939p91,Slope 33°,with Large Classic Space Logo Print,3,6,NA,3 x 6,3
+3939ps1,Slope Brick 33  3 x  6,NA,3,6,NA,3 x 6,3
+3939ps2,Slope Brick 33  3 x  6,NA,3,6,NA,3 x 6,3
+4161,Slope 33°,,3,3,NA,3 x 3,3
+41747,Wedge,Right,6,2,NA,6 x 2,6
+41748,Wedge,Left,6,2,NA,6 x 2,6
+41749,Wedge,Open Right,8,3,2,8 x 3 x 2,6
+41750,Wedge,Open Left,8,3,2,8 x 3 x 2,6
+41761,Wedge  6 x  8 x  2 Triple Inverted,NA,6,8,2,6 x 8 x 2,6
+41764,Wedge,Inverted Right,6,2,NA,6 x 2,6
+41765,Wedge,Inverted Left,6,2,NA,6 x 2,6
+41767,Wedge,Right,4,2,NA,4 x 2,6
+41768,Wedge,Left,4,2,NA,4 x 2,6
+4201,Brick,,8,8,NA,8 x 8,11
+4202,Brick,,4,12,NA,4 x 12,11
+42021,Cockpit,Curved,8,6,2,8 x 6 x 2,6
+4204,Brick,,8,16,NA,8 x 16,11
+42060,Wedge,Right,12,3,NA,12 x 3,6
+42061,Wedge,Left,12,3,NA,12 x 3,6
+4286,Slope 33°,,3,1,NA,3 x 1,3
+4287,Slope Inverted 33°,,3,1,NA,3 x 1,3
+43708,Wedge,(Slope 18 Corner),4,4,NA,4 x 4,3
+43710,Wedge,Triple Left,4,2,NA,4 x 2,6
+43711,Wedge,Triple Right,4,2,NA,4 x 2,6
+43712,Wedge,Triple Curved,6,4,NA,6 x 4,6
+43713,Wedge,Inverted Curved,6,4,NA,6 x 4,6
+43720,Wedge,Sloped Right,4,2,NA,4 x 2,6
+43721,Wedge,Sloped Left,4,2,NA,4 x 2,6
+4445,Slope 45°,,2,8,NA,2 x 8,3
+4460a,Slope 75°,with Open Stud,2,1,3,2 x 1 x 3,3
+4460b,Slope 75°,with Hollow Stud,2,1,3,2 x 1 x 3,3
+4509,Slope 33°,Double (Train Roof),6,6,NA,6 x 6,3
+4515,Slope 10°,,6,8,NA,6 x 8,3
+4515p02,Slope 10,with Green Stripes Print,6,8,NA,6 x 8,3
+4515p03,Slope 10°,with Slate Roof Print,6,8,NA,6 x 8,3
+45301,Wedge,Triple Curved,16,4,NA,16 x 4,6
+46212,Brick,without Side Supports,1,2,5,1 x 2 x 5,11
+47406,Cockpit,Curved,10,6,2,10 x 6 x 2,6
+47456,Brick Wedged,"Two Studs, Wing End",2,3,0.67,2 x 3 x 2/3,6
+47458,Brick Wedged,"No Studs, Wing End",1,2,0.67,1 x 2 x 2/3,6
+47753,Wedge,No Top Studs,4,4,NA,4 x 4,6
+47757,Wedge,Pyramid Center,4,4,NA,4 x 4,6
+47759,Wedge,Triple,2,4,NA,2 x 4,6
+47846,Cockpit,Curved,10,4,2,10 x 4 x 2,6
+4854,Slope Inverted 45°,Double,4,4,NA,4 x 4,3
+4855,Wedge,Triple Inverted [2 Connections between Front Studs],4,4,NA,4 x 4,6
+4858,Wedge,Taper,4,4,NA,4 x 4,6
+4858p01,Wedge,Taper with Blacktron I Logo Print,4,4,NA,4 x 4,6
+4858p1k,Wedge,"with TV Logo Print News, Crisis, 6553, Television, Helicopter, Cameraman, Reporter, Van",4,4,NA,4 x 4,6
+4858p90,Wedge,Taper with Classic Space Print,4,4,NA,4 x 4,6
+4861,Slope 45°,Double / 33,3,4,NA,3 x 4,3
+4871,Slope Inverted 45°,Double,4,2,NA,4 x 2,3
+48933,Wedge,Triple with Stud Notches,4,4,NA,4 x 4,6
+50373,Wedge,[Stud Notches],3,4,NA,3 x 4,6
+50948,Wedge,"Cut Back with Cutout, Two Studs",4,3,NA,4 x 3,6
+50955,Wedge,Left,10,3,NA,10 x 3,6
+50956,Wedge,Right,10,3,NA,10 x 3,6
+52501,Slope Inverted 45°,Double with 1 x 4 Cutout,6,1,NA,6 x 1,3
+54200,Slope 30°,(Cheese Slope),1,1,0.67,1 x 1 x 2/3,3
+58181,Slope 33°,No Inner Walls,3,6,NA,3 x 6,3
+60219,Slope Inverted 45Â°,Double with 4 x 4 Cutout and 3 Holes,6,4,NA,6 x 4,3
+6044,Slope 53°,1/3 with Studs on Slope,3,1,3,3 x 1 x 3,3
+60477,Slope 18°,,4,1,NA,4 x 1,3
+60481,Slope 65°,,2,1,2,2 x 1 x 2,3
+6058,Cockpit,2/3 Inverted Slope,11,4,2,11 x 4 x 2,6
+6069,Wedge,Triple without Stud Notches,4,4,NA,4 x 4,6
+6069p01,Wedge  4 x  4 Triple,NA,4,4,NA,4 x 4,6
+6069ps1,Wedge,Triple without Stud Notches with SW X-wing Nose Print [7140 / 7142],4,4,NA,4 x 4,6
+6069ps2,Wedge,Triple with SW Mini Slave 1 Print,4,4,NA,4 x 4,6
+6069ps3,Wedge  4 x  4 Triple,NA,4,4,NA,4 x 4,6
+6107,Brick Wedged Facet,,5,5,NA,5 x 5,6
+6111,Brick,,1,10,NA,1 x 10,11
+6112,Brick,,1,12,NA,1 x 12,11
+61409,Slope 18°,with 4 Slots,2,1,0.67,2 x 1 x 2/3,3
+6153a,Wedge,Cutout [No Stud Notches],6,4,NA,6 x 4,6
+6153b,Wedge,Cutout with Stud Notches,6,4,NA,6 x 4,6
+6153p7a,Wedge  6 x  4,NA,6,4,NA,6 x 4,6
+6212,Brick,,4,10,NA,4 x 10,11
+6213,Brick,,2,6,3,2 x 6 x 3,11
+6213p02,Brick,"with Green, Yellow and Blue Dots Print",2,6,3,2 x 6 x 3,2
+64225,Wedge,[No Studs],4,3,NA,4 x 3,6
+64867,Wedge,Fractured Polygon Top,4,4,NA,4 x 4,6
+6564,Wedge,Right,3,2,NA,3 x 2,6
+6565,Wedge,Left,3,2,NA,3 x 2,6
+678,Homemaker Awning,,2,6,NA,2 x 6,3
+700,Brick,[Undetermined Underside Type],10,20,NA,10 x 20,11
+702,Brick,Corner,4,4,NA,4 x 4,11
+72454,Slope Inverted 45°,Double with 2 Holes,4,4,NA,4 x 4,3
+733,Brick,"without Bottom Tubes,",10,10,NA,10 x 10,11
+772,Brick,with Hollow Underside (without Inside Axle Holder or Stud Holder or Stud),1,2,2,1 x 2 x 2,11
+772p01,Brick,without Bottom Tube with Train Window Print,1,2,2,1 x 2 x 2,2
+85984,Slope 30°,,1,2,0.67,1 x 2 x 2/3,3
+87620,Facet,,2,2,NA,2 x 2,6
+92946,Slope 45°,with 2/3 Cutout [Original Version],2,1,NA,2 x 1,3
+93348,Wedge,Taper with Stud Notches,4,4,NA,4 x 4,6
+93589,Wedge,1/3 with 1 x 4 Base,4,2,1,4 x 2 x 1,6
+93591,Wedge,1/3 with 4 x 4 Base,6,4,1,6 x 4 x 1,6
+962,Slope 45°,Double Convex / Double Concave,2,2,NA,2 x 2,3
+99301,Slope 33°,Double Concave,3,3,NA,3 x 3,3

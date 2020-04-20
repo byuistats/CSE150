@@ -13,6 +13,7 @@
 
 <title>Syllabus</title>
 
+<script src="site_libs/header-attrs-2.1.2/header-attrs.js"></script>
 <script src="site_libs/jquery-1.11.3/jquery.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <link href="site_libs/bootstrap-3.3.5/css/readable.min.css" rel="stylesheet" />
@@ -48,6 +49,8 @@
 <meta name="msapplication-square150x150logo" content="icons/mstile-150x150.png" />
 <meta name="msapplication-wide310x150logo" content="icons/mstile-310x150.png" />
 <meta name="msapplication-square310x310logo" content="icons/mstile-310x310.png" />
+
+
 
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css">
@@ -589,10 +592,10 @@ div.tocify {
 <div class="footnotes">
 <hr />
 <ol>
-<li id="fn1"><p>See <a href="https://www.nytimes.com/2014/08/18/technology/for-big-data-scientists-hurdle-to-insights-is-janitor-work.html">New York Times artilce</a>. They say, <em>‘Yet far too much-handcrafted work — what data scientists call “data wrangling,” “data munging” and “data janitor work” — is still required. Data scientists, according to interviews and expert estimates, spend from 50 percent to 80 percent of their time mired in this more mundane labor of collecting and preparing unruly digital data, before it can be explored for useful nuggets.’</em> and quote Monica Rogati, <em>‘Data wrangling is a huge — and surprisingly so — part of the job, It’s something that is not appreciated by data civilians. At times, it feels like everything we do.’</em><a href="#fnref1" class="footnote-back">↩</a></p></li>
-<li id="fn2"><p><a href="https://plotly.com/python/">Plot.ly for Python</a>, <a href="https://plotly.com/r/">Plot.ly for R</a>, <a href="https://googlesheets4.tidyverse.org/">Google Sheets for R</a>, and <a href="https://developers.google.com/sheets/api/quickstart/python">Google Sheets for Python</a>. See <a href="https://matthewlincoln.net/2018/03/26/best-practices-for-using-google-sheets-in-your-data-project.html">Matthew Lincoln’s great post on using Google Sheets in his data science work</a>.<a href="#fnref2" class="footnote-back">↩</a></p></li>
-<li id="fn3"><p><a href="https://towardsdatascience.com/what-makes-a-good-data-scientist-engineer-a8b4d7948a86#.jr80wl98y">What makes a good data scientist-engineer?</a><a href="#fnref3" class="footnote-back">↩</a></p></li>
-<li id="fn4"><p>Donoho correctly confirms that applied statisticians regularly engage in all the activities touted in press releases, like the one he quotes: “the collection, management, processing, analysis, visualization, and interpretation of vast amounts of heterogeneous data associated with a diverse array of … applications.” <strong>But there is currently a big gap between what statisticians do and what is considered worthy of study. The incentive structures of academic statistics still signal that mathematical statistics and the creation of new models and inferential procedures are more valuable than work related to data manipulation, visualization, and programming.</strong> This is reflected in the content of for-credit courses, qualifying exams, and standards for funding and promotion. Graduate students and junior faculty are caught between a rock and a hard place (Waller 2017). It can be very difficult to present modern data scientific work as impactful scholarly activity when the system still defines that primarily as theory and methodology papers. - <a href="https://arxiv.org/pdf/1712.07349.pdf">Wickham and Bryan</a> -<a href="#fnref4" class="footnote-back">↩</a></p></li>
+<li id="fn1"><p>See <a href="https://www.nytimes.com/2014/08/18/technology/for-big-data-scientists-hurdle-to-insights-is-janitor-work.html">New York Times artilce</a>. They say, <em>‘Yet far too much-handcrafted work — what data scientists call “data wrangling,” “data munging” and “data janitor work” — is still required. Data scientists, according to interviews and expert estimates, spend from 50 percent to 80 percent of their time mired in this more mundane labor of collecting and preparing unruly digital data, before it can be explored for useful nuggets.’</em> and quote Monica Rogati, <em>‘Data wrangling is a huge — and surprisingly so — part of the job, It’s something that is not appreciated by data civilians. At times, it feels like everything we do.’</em><a href="#fnref1" class="footnote-back">↩︎</a></p></li>
+<li id="fn2"><p><a href="https://plotly.com/python/">Plot.ly for Python</a>, <a href="https://plotly.com/r/">Plot.ly for R</a>, <a href="https://googlesheets4.tidyverse.org/">Google Sheets for R</a>, and <a href="https://developers.google.com/sheets/api/quickstart/python">Google Sheets for Python</a>. See <a href="https://matthewlincoln.net/2018/03/26/best-practices-for-using-google-sheets-in-your-data-project.html">Matthew Lincoln’s great post on using Google Sheets in his data science work</a>.<a href="#fnref2" class="footnote-back">↩︎</a></p></li>
+<li id="fn3"><p><a href="https://towardsdatascience.com/what-makes-a-good-data-scientist-engineer-a8b4d7948a86#.jr80wl98y">What makes a good data scientist-engineer?</a><a href="#fnref3" class="footnote-back">↩︎</a></p></li>
+<li id="fn4"><p>Donoho correctly confirms that applied statisticians regularly engage in all the activities touted in press releases, like the one he quotes: “the collection, management, processing, analysis, visualization, and interpretation of vast amounts of heterogeneous data associated with a diverse array of … applications.” <strong>But there is currently a big gap between what statisticians do and what is considered worthy of study. The incentive structures of academic statistics still signal that mathematical statistics and the creation of new models and inferential procedures are more valuable than work related to data manipulation, visualization, and programming.</strong> This is reflected in the content of for-credit courses, qualifying exams, and standards for funding and promotion. Graduate students and junior faculty are caught between a rock and a hard place (Waller 2017). It can be very difficult to present modern data scientific work as impactful scholarly activity when the system still defines that primarily as theory and methodology papers. - <a href="https://arxiv.org/pdf/1712.07349.pdf">Wickham and Bryan</a> -<a href="#fnref4" class="footnote-back">↩︎</a></p></li>
 </ol>
 </div>
 
@@ -646,7 +649,7 @@ $(document).ready(function ()  {
       theme: "bootstrap3",
       context: '.toc-content',
       hashGenerator: function (text) {
-        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_').toLowerCase();
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
       },
       ignoreSelector: ".toc-ignore",
       scrollTo: 0

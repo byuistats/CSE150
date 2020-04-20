@@ -44,6 +44,8 @@ bricks <- bricks %>%
   mutate(height = sapply(.$height, function(x) eval(parse(text = x))) %>% round(2)) %>%
   select(part_num, type, description, length, width, height, size_name, part_cat_id) %>%
   mutate_if(is.character, str_trim)
+write_csv(bricks, "data/all_lego_bricks.csv")
+
 
 # pick a lego
 
@@ -91,4 +93,4 @@ build_samples_lego <- function(team, n_sample = 250){
 
 sample_info <- str_pad(1:20, width = 2, side = "left", pad = "0") %>% map(~build_samples_lego(.x))
 
-
+rand_lego()
