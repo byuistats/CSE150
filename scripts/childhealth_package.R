@@ -1,37 +1,37 @@
-pacman::p_load(tidyverse, downloader, fs, glue, rvest, digest)
+pacman::p_load(tidyverse, downloader, fs, glue, rvest)
 pacman::p_load_current_gh("byuidss/DataPushR")
 
 set.seed(150)
 
 ## Obfuscate data
 # https://clinepidb.org/ce/app/record/dataset/DS_5c41b87221
-dat <- read_csv("/Users/hathawayj/odrive/Dropbox/data/child_health.csv")
+dat <- read_csv("data/MALED_60m_height_weight_zscores.csv")
 
 childhealth_maled <- dat %>%
-  select(SUBJID, COUNTRY, SEX, BRTHYR, BRTHWEEK, AGEDAYS, BIRTHWT, HTCM, LENCM, HAZ, WAZ) %>%
-  arrange(desc(SUBJID)) %>%
-  mutate(HTCM = ifelse(is.na(HTCM), LENCM, HTCM), 
-         COUNTRY = COUNTRY %>% fct_infreq() %>% as.integer() %>% as.character()) %>%
-  filter(!is.na(HAZ), AGEDAYS <= 365*2.5) %>%
-  select(-LENCM) %>%
-  group_by(SUBJID, COUNTRY) %>%
-  mutate(SUBJID_change = digest(str_c(SUBJID, COUNTRY))) %>%
-  ungroup() %>%
-  arrange(COUNTRY, desc(SUBJID)) %>%
-  mutate(SUBJID = fct_inorder(SUBJID_change) %>% as.numeric()) %>%
-  select(-SUBJID_change) %>%
-  rename_all(str_to_lower) 
+  select(subjid = `Participant ID`, sex = Sex, country = Country, agedays = `Age (days)`, 
+         wtkg = `Weight (kg)`, stcm = `Stature (cm)`, htcm = `Height (cm)`, 
+         lncm = `Recumbent length (cm)`, lh_used = `Recumbent length or height used for stature`,
+         hccm = `Head circumference (cm)`, lhaz = `Length- or height-for-age z-score`,
+         haz = `Height-for-age z-score`, laz= `Length-for-age z-score`, waz = `Weight-for-age z-score`,
+         hcaz = `Head circumference-for-age z-score`, whz = `Weight-for-length or -height z-score`
+         )
 
 childhealth_maled_description <- list(subjid = "unique identifyer of each child",
                                       country = "Label for the varied countries",
                                       sex = "Male or Female",
-                                      brthyr = "Birth year of the infant",
-                                      brthweek = "Birth week of the year of the infant",
                                       agedays = "Age in days",
-                                      htcm = "Length/height in cm (34-102)",
                                       wtkg = "Weight measurement in kg (0.8-20.5)",
-                                      haz = "Height in SDS relative to WHO child growth standard",
-                                      waz = "Weight in SDS relative to WHO child growth standard")
+                                      stcm = "Stature either Length or height in cm", 
+                                      htcm = "Height in cm",
+                                      lncm = "Length in cm",
+                                      lh_used = "Lenght or Height used for stature",
+                                      hccm = "Head Circumference in cm",
+                                      lhaz = "Length or Height for age in SDS relative to WHO child growth standard",
+                                      haz = "Height for age in SDS relative to WHO child growth standard",
+                                      laz = "Length for age in SDS relative to WHO child growth standard",
+                                      waz = "Weight for age in SDS relative to WHO child growth standard",
+                                      hcaz = "Head cirumference for age in SDS relative to WHO child growth standard",
+                                      whz = "Weight for height or lenght in SDS relative to WHO child growth standard")
   
 # dat_ob %>%
 #   ggplot(aes(x = agedays, y = htcm, group = subjid)) +
@@ -142,6 +142,35 @@ weight_coef_description = list(agedays = "Age of child in days",
                                )
 
 height_coef_description <- c(weight_coef_description[c(1:3, 5:6, 8:9)], loh = "Length or height values")
+
+### 365 days data
+
+days_365 <- bind_rows(
+  childhealth_dutch %>%
+    filter(agedays %in% c(363:369)) %>%
+    select(subjid, sex, htcm, wtkg, haz, waz) %>%
+    mutate(country = "Finland", subjid = as.character(subjid)),
+  
+  childhealth_maled %>%
+    filter(agedays %in% c(363:369)) %>%
+    select(subjid, sex, htcm = stcm, wtkg, haz, waz, country),
+  
+  childhealth_us %>%
+    filter(agedays == 366) %>%
+    select(subjid, sex, htcm, wtkg, haz, waz) %>%
+    mutate(country = "United States", subjid = as.character(subjid))
+) %>%
+  as_tibble()
+
+days_365_description <- list(subjid = "unique identifyer of each child",
+                             sex = "Male or Female",
+                             wtkg = "Weight measurement in kg (0.8-20.5)",
+                             htcm = "Height in cm",
+                             haz = "Height for age in SDS relative to WHO child growth standard",
+                             waz = "Weight for age in SDS relative to WHO child growth standard",
+                             country = "Label for the varied countries")
+
+
     
 package_name_text <- "data4childhealth"
 base_folder <- "../../byuidatascience/"
@@ -163,6 +192,8 @@ package_path <- str_c(base_folder, package_name_text)
 github_info <- dpr_info_github(user, package_name_text)
 usethis::proj_set(package_path)
 
+dpr_export(childhealth_maled, export_folder = path(package_path, "data-raw"), 
+           export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
 
 dpr_export(childhealth_dutch, export_folder = path(package_path, "data-raw"), 
            export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
@@ -182,18 +213,21 @@ dpr_export(height_coef, export_folder = path(package_path, "data-raw"),
 dpr_export(weight_coef, export_folder = path(package_path, "data-raw"), 
            export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
 
-usethis::use_data(childhealth_dutch, childhealth_us, birth_dutch, birth_us, height_coef, weight_coef)
+dpr_export(days_365, export_folder = path(package_path, "data-raw"), 
+           export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
 
 
-# dpr_export(childhealth_maled, export_folder = path(package_path, "data-raw"), 
-#            export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
-# usethis::use_data(childhealth_maled)
-# 
-# dpr_document(childhealth_maled, extension = ".R.md", export_folder = usethis::proj_get(),
-#              object_name = "childhealth_maled", title = "Child height and weight measurements",
-#              description = "Subset of growth data from the MAL-ED study",
-#              source = "https://clinepidb.org/ce/app/record/dataset/DS_5c41b87221",
-#              var_details = childhealth_maled_description)
+usethis::use_data(childhealth_dutch, childhealth_us, birth_dutch, 
+                  birth_us, childhealth_maled, 
+                  height_coef, weight_coef, days_365)
+
+dpr_document(days_365, extension = ".R.md", export_folder = usethis::proj_get(),
+             object_name = "days_365", title = "Child height and weight measurements for all data from three studies at one year of age.",
+             description = "A subset of measurements from the three studies.",
+             source = "https://github.com/stefvanbuuren/brokenstick, https://github.com/hafen/hbgd, and https://clinepidb.org/ce/app/record/dataset/DS_5c41b87221",
+             var_details = days_365_description)
+
+
 
 dpr_document(childhealth_dutch, extension = ".R.md", export_folder = usethis::proj_get(),
              object_name = "childhealth_dutch", title = "Child height and weight measurements",
@@ -206,6 +240,13 @@ dpr_document(childhealth_us, extension = ".R.md", export_folder = usethis::proj_
              description = "Subset of growth data from the collaborative perinatal project (CPP).",
              source = "https://github.com/hafen/hbgd",
              var_details = childhealth_us_description)
+
+dpr_document(childhealth_maled, extension = ".R.md", export_folder = usethis::proj_get(),
+             object_name = "childhealth_maled", title = "Child height, weight, head circumference measurements",
+             description = "Subset of growth data from the Malnutrition and Enteric Disease Study (MAL-ED).",
+             source = "https://www.fic.nih.gov/About/Staff/Pages/mal-ed.aspx and https://clinepidb.org/ce/app/record/dataset/DS_5c41b87221",
+             var_details = childhealth_maled_description)
+
 
 dpr_document(birth_us, extension = ".R.md", export_folder = usethis::proj_get(),
              object_name = "birth_us", title = "Child birth data",
@@ -234,7 +275,7 @@ dpr_document(height_coef, extension = ".R.md", export_folder = usethis::proj_get
 dpr_readme(usethis::proj_get(), package_name_text, user)
 
 
-dpr_write_script(folder_dir = package_path, r_read = "scripts/tuberculosis_package.R", 
+dpr_write_script(folder_dir = package_path, r_read = "scripts/childhealth_package.R", 
                  r_folder_write = "data-raw", r_write = str_c(package_name_text, ".R"))
 devtools::document(package_path)
 dpr_push(folder_dir = package_path, message = "'documentation'", repo_url = NULL)

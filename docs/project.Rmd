@@ -90,21 +90,20 @@ You have been asked to create a short story that describes marathons that could 
 
 ## Background
 
-Do you remember you or your sibling going to the doctor for a check-up to hear a conversation about what percentile the measured height and weight were in?  The World Health Organization gets some bad press at times of pandemics, but they do much more than managing pandemics. With the US CDC, they define the standards for those percentiles that you hear - [https://www.cdc.gov/growthcharts/who_charts.htm](https://www.cdc.gov/growthcharts/who_charts.htm).
-
+Do you remember you or your sibling going to the doctor for a check-up to hear a conversation about what percentile the measured height and weight were in?  The World Health Organization gets some bad press at times of pandemics, but they do much more than managing pandemics. With the United States Centers for Disease Control (CDC), they define the standards for those percentiles that you hear - [https://www.cdc.gov/growthcharts/who_charts.htm](https://www.cdc.gov/growthcharts/who_charts.htm).
 
 ## Your Challenge
 
-We have repeated measurements of weights and heights for children from multiple countries.  We will use these measures to explain the health of the children in each country and to explore children that have poor health over most of their measurements. 
+We have repeated measurements of weights and heights for children from varied multiple countries (United States, Netherlands, Bangladesh, Brazil, India, Nepal, Pakistan, Peru, South Africa, and Tanzania).  We will use these measures to explain the health of the children in each country (note that the subjects were part of a study of specific groups within the country and don’t represent general health for the country as a whole) and to explore children that have poor health over most of their measurements. 
 
 ## Deliverables
 
 1. A short presentation (4-8 slides) that visualizes child health using the height measurements.
-2. One slide should show the distribution of heights for the US and Dutch data at ~365 days.
+2. One slide should show the distribution of heights for children from at least 4 countries at ~365 days.
 3. One slide should show a plot of the heights of the dutch children over time.
 4. One slide should explain what a z-score is and how it is calculated for our graphics.
 5. One slide should have visualizations of the health of the children at ~365 days for each country (height adjusted z-scores).
-6. One slide should show height adjusted z-scores (HAZ)  for a healthy and unhealthy child over all their measurements (don’t use the US data).
+6. One slide should show height adjusted z-scores (HAZ)  for a healthy and unhealthy child over all their measurements using the MAL-ED data.
 7. Be creative with the remaining slides.
 
 # Case Study 5: Does your birthday make you better at sports?
