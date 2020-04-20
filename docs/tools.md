@@ -14,17 +14,9 @@ Microsoft's Excel program has broad industry penetration and is used by virtuall
 
 ## Google Sheets
 
-We will be using Google Sheets in this course.  You will need a Google account to take full advantage of Google Sheets.  However, we will not be using G Suite and you don't need to create a G Suite account. Google has provided some nice documents to help us navigate Google Sheets - [sheets.html](sheets.html).
+We will be using Google Sheets in this course.  You will need a Google account to take full advantage of Google Sheets.  We have G-Suite with our byui.edu. Google has provided some nice documents to help us navigate Google Sheets - [sheets.html](sheets.html).
 
-## Chart Studio by Plotly
+## Tableau
 
-Plotly has provided a full suite of [tutorials](https://help.plot.ly/tutorials/) that we can use during the course. Chart Studio is the tool that was used to make the graphics in our textbook. It pretty intuitive and has Plotly has built R and Python packages as well.
-
-### Registering and Installing
-
-To keep track of your visualizations we recommend that you create a plotly account.  You can use there [How to sign up for Chart Studio](https://help.plot.ly/how-to-sign-up-to-plotly/) guide. Chart Studio is a web based tool and should work on any device with a browser.  
-
-### Exploring the Tool
-
-We invite you to move through the tutorials - https://help.plot.ly/tutorials/ or see our [curated set of tutorials](plotly.html)
+We will be using Tableau in this course. You will need to register for a student account. [Tableau](tableau.html)is widely used in industry.
 
