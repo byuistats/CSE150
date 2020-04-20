@@ -1,0 +1,43 @@
+---
+title: "Data Descriptions"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+---
+title: "Case Studies"
+output:
+  html_document:
+    toc_float: 
+      collapsed: true    
+    keep_md: true
+    variant: markdown_github  
+  
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+# Finding data
+
+All of the data for CSE 150 can be found within the `data4` packages in our GitHub group [byuidatascience](https://github.com/byuidatascience) and on our [Google Drive]()
+
+# Case Study 1: Introduction
+
+# Case Study 2: Lego my data
+
+# Case Study 3: What is normal about marathons?
+
+# Case Study 4: What is a healthy child?
+
+# Case Study 5: Does your birthday make you better at sports?
+
+# Case Study 6: Catch me, if you can?
+
+# Case Study 7: Can you help me with my data problem?
+
+# Case Study 8: Do you want to be a data scientist?

@@ -63,10 +63,12 @@ document_download <- function(x){
 
 repo_names <- c("data4benfords", "data4births", "data4marathons", "data4childhealth", "data4tuberculosis")
 
+repo_names <- "data4childhealth"
+
 csv_list <- repo_names %>%
   map( ~csv_files_get(repo_name = .x)) %>% 
-  unlist() %>% 
-  .[-str_which(. , "race_[0-9]{1,5}.csv")]
+  unlist() 
+#%>%  .[-str_which(. , "race_[0-9]{1,5}.csv")]
 
 repo_names %>%
   map(~document_download(.x))
