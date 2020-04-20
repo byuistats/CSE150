@@ -3,6 +3,7 @@ library(googledrive)
 library(googlesheets4)
 library(DataPushR)
 library(gh)
+#https://github.com/yihui/tinytex/issues/126
 
 csv_files_get <- function(repo_name = "data4benfords"){
   gh_data_raw <- gh::gh(glue::glue("GET /repos/byuidatascience/{repo}/contents/data-raw/", 
@@ -63,7 +64,7 @@ document_download <- function(x){
 
 repo_names <- c("data4benfords", "data4births", "data4marathons", "data4childhealth", "data4tuberculosis")
 
-repo_names <- "data4childhealth"
+x <- repo_names <- "data4childhealth"
 
 csv_list <- repo_names %>%
   map( ~csv_files_get(repo_name = .x)) %>% 
