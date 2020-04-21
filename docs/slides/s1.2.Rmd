@@ -1,29 +1,25 @@
 ---
-title: "Untitled"
-output: revealjs::revealjs_presentation
+title: "Using Data for Visualization"
 ---
 
-## R Markdown
+# Good Charts {data-background=#6897bb}
 
-This is an R Markdown presentation. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see <http://rmarkdown.rstudio.com>.
+## Chapter 2: When Charts hit our eyes
 
-When you click the **Knit** button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document.
+# Tidy Data ([Section 1.1](https://byuistats.github.io/BYUI_CSE150_StatBook/describing-data.html#tidy-data))
 
-## Slide with Bullets
+## How data is stored.
 
-- Bullet 1
-- Bullet 2
-- Bullet 3
+## How data is consumed by humans.
 
-## Slide with R Code and Output
+## How data is consumed by computers.
 
-```{r}
-summary(cars)
-```
+## How data is stored for visualization and analytics.
 
-## Slide with Plot
+# Google Sheets ([Section ](https://byuistats.github.io/BYUI_CSE150_StatBook/tools.html#sheets))
 
-```{r, echo=FALSE}
-plot(cars)
-```
+## What we have to do with Google Sheets.
 
+## What Google Sheets can do.
+
+## Sheets is a sidenote not our primary tool.
