@@ -75,7 +75,7 @@ We will complete work in the following areas.
 2. Case Study Preparation (5%)
 3. Case Study  (40%)
 4. Teach one another (15%)
-5. Visualization challenge(10%)
+5. Visualization challenge (10%)
 
 #### Weekly reading
 
