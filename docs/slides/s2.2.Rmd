@@ -1,0 +1,15 @@
+---
+title: "Finding meaning in Data"
+---
+
+
+# Good Reads {data-background=#6897bb}
+
+## Chapter 4: Better Charts in a couple of hours (73-86)
+
+# Supplemental Reading {data-background=#6897bb}
+
+## [Measures of Spread](https://byuistats.github.io/BYUI_CSE150_StatBook/describing-data.html#measures-of-spread)
+
+# Activity {data-background=#6897bb}
+

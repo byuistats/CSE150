@@ -14,6 +14,10 @@ output: html_document
 
 #### LEGO my data (Weeks 2-3)
 
+- [Swimming in data (finding meaning)](slides/s2.1.html)
+- [Finding meaning in Data](slides/s2.2.html)
+- [Data vs. Summaries](slides/s2.3.html)
+- [Presenting Data](slides/s2.4.html)
 
 #### What is normal about marathons? (Weeks 4-5)
 

@@ -126,26 +126,3 @@ Virtually no market share, but it seems like a good idea to try during COVID19 a
 ![](images/edconnect.png)
 
 
-
-# Is there an art to making visualizations? {data-background=#6897bb}
-
-## How humans see data -- John Rauser
-
-> Above all else, show the data
-
-**Tufte**
-
-## {data-background-iframe="https://docs.google.com/spreadsheets/d/13YcmNLdbrk3QiOLdDs7RP8t9bKpvz83bXGq-rt5yhCc/edit#gid=0"}
-
-> - [Rasuer's Presentation](https://www.youtube.com/embed/fSgEeI2Xpdc?rel=0&amp;start=0){target="blank"}
-
-## {data-background-iframe="https://www.youtube.com/embed/fSgEeI2Xpdc?rel=0&amp;start=1740"}
-
-[Rasuer's Presentation](https://www.youtube.com/embed/fSgEeI2Xpdc?rel=0&amp;start=0){target="blank"}
-
-## Hathaway highlights from Rauser
-
-> - [notes](https://byuistats.github.io/M335/presentations_class/rauser_notes.html){target="blank"}
-
-
-

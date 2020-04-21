@@ -1,0 +1,14 @@
+---
+title: "Data vs. Summaries"
+---
+
+
+# Good Reads {data-background=#6897bb}
+
+## Chapter 4: Better Charts in a couple of hours (87-108)
+
+# Supplemental Reading {data-background=#6897bb}
+
+## [Graphical Summaries](https://byuistats.github.io/BYUI_CSE150_StatBook/describing-data.html#graphical-summaries)
+
+# Activity {data-background=#6897bb}

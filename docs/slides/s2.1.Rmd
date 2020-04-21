@@ -1,28 +1,15 @@
 ---
-title: "Welcome to CSE 150: Data Intuition and Insight"
+title: "Swimming in data"
 ---
 
-## R Markdown
+# Good Reads {data-background=#6897bb}
 
-This is an R Markdown presentation. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see <http://rmarkdown.rstudio.com>.
+## Chapter 3: Two questions to four types
 
-When you click the **Knit** button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document.
+# Supplemental Reading {data-background=#6897bb}
 
-## Slide with Bullets
+## [Measures of Center](https://byuistats.github.io/BYUI_CSE150_StatBook/describing-data.html#measures-of-center)
 
-- Bullet 1
-- Bullet 2
-- Bullet 3
+## [Tools: Tableau](https://byuistats.github.io/BYUI_CSE150_StatBook/tools.html#tableau)
 
-## Slide with R Code and Output
-
-```{r}
-summary(cars)
-```
-
-## Slide with Plot
-
-```{r, echo=FALSE}
-plot(cars)
-```
-
+# Activity {data-background=#6897bb}
