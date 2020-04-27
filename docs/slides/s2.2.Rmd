@@ -11,5 +11,5 @@ title: "Finding meaning in Data"
 
 ## [Measures of Spread](https://byuistats.github.io/BYUI_CSE150_StatBook/describing-data.html#measures-of-spread)
 
-# Activity {data-background=#6897bb}
+# Case Study Work {data-background=#6897bb}
 

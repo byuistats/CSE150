@@ -13,7 +13,7 @@ Tableau is heavily used among business analysts and data scientists.  As we use 
 
 Tableau provides [free access for college students to their professional tools](https://www.tableau.com/academic/students#form).  They also have a [Tableau public](https://public.tableau.com/en-us/s/) option for all users.  We will be using their training videos and online guides to help us get up to speed with the tool.  You will need to create a `sign up` through the link at the top right of their website to see some of the videos we will use during the semester.
 
-1. [Download Tableau Desktop and Tableau Prep here](https://www.tableau.com/tft/activation)
+1. [Download Tableau Desktop here](https://www.tableau.com/tft/activation)
 2. Select each product download link to get started. When prompted, enter your school email address for Business Email and enter the name of your school for Organization.
 3. Activate with your product key found on Canvas. 
 

@@ -25,7 +25,7 @@ navbar:
           href: https://www.tableau.com/products/desktop
         - text: "----------------"
         - text: "Statistics Sheet"
-          href: https://docs.google.com/spreadsheets/d/1KUq-7qEHB642UB9olN7Fw0Yp9pYoKyCQIhs1TCPP198/template/preview
+          href: https://docs.google.com/spreadsheets/d/1MKIIJ6bi0tQSvSvqvbimGxy9TredQAUhd3XGTDl_QNQ/template/preview
     - text: "Class Meeting"
       icon: fa-university
       href: class.html
