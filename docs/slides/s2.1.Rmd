@@ -54,22 +54,22 @@ title: "Swimming in data"
 
 **First Try**
 
-*We have currated a list of tools readings and videos. I would not skip the material we have picked.*
+*We have curated a list of tools readings and videos. I would not skip the material we have picked.*
 
 > -[Connecting to Google Sheets](https://www.tableau.com/about/blog/2016/5/connect-directly-your-google-sheets-tableau-10-53954)
 > -[Registered Training (pill types)](https://www.tableau.com/learn/tutorials/on-demand/understanding-pill-types): Their videos are great and should be used.  
 
 ## Working with Tableau
 
-> -[Let's use the government_data_data4](https://docs.google.com/spreadsheets/d/1uPunkpysrF773ce2QxwqXiYQ3MkxaLCbXBHu3yeASfU/edit#gid=37313239)
+> -[Let's use the government_data_data4](https://docs.google.com/spreadsheets/d/1uPunkpysrF773ce2QxwqXiYQ3MkxaLCbXBHu3yeASfU/edit#gid=37313239)   
 
-**Tackle the following questions**
+**Tackle the following questions**   
 
-> -*Create a bar chart of the top 20 merchants by sales. What are the top 2 merchant's by sales?*
+> -*Create a bar chart of the top 20 merchants by sales. Which are the top 2 merchants by sales?*   
 
 # Case Study {data-background=#6897bb}
 
-> -[Measuring LEGO case study](https://byuistats.github.io/CSE150/project.html#Case_Study_2:_Lego_my_data) questions?
-> -Working with a partner but presenting and submitting individually.
->    - You work together to get data recording done, but each of you create your own visualizations and presentation.
->    - You can use similar images but your presentation and Tableau file should be your own creation.
+> -[Measuring LEGO case study](https://byuistats.github.io/CSE150/project.html#Case_Study_2:_Lego_my_data) questions?   
+> -Working with a partner but presenting and submitting individually.   
+>    - You work together to get data recording done, but each of you creates your own visualizations and presentation.   
+>    - You can use similar images, but your presentation and Tableau file should be your own creation.   
