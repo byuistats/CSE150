@@ -55,10 +55,10 @@ If you would like more details about each brick you can [read here](https://www.
 
 ## Deliverables
 
-1. 3-5 Plot Presentation of your team’s LEGO.
+1. 3-8 charts in a presentation of your team’s LEGO.
 2. A complete data set of each LEGO block in your bag.
-3. Estimated value or asking price for your bag.
-4. One extra visualization that is requested the day of the sale.
+3. Estimated value or asking price for your bag should be listed on a slide.
+4. One extra visualization that is requested during class.
 5. A set of three pictures of your LEGO spread out (on-campus only).
 
 # Case Study 3: What is normal about marathons?
