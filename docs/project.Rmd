@@ -67,16 +67,15 @@ If you would like more details about each brick you can [read here](https://www.
 
 In a nod to Greek history, the first marathon in 1896 commemorated the run of the soldier Pheidippides from a battlefield near the town of Marathon, Greece, to Athens in 490 B.C. For the 1908 London Olympics, the course was laid out from Windsor Castle to White City stadium, about 26 miles. An extra 385 yards was added inside the stadium to locate the finish line in front of the royal family's viewing box. 
 
-Despite the success of that first race, it took 13 more years of arguing before the International Amateur Athletic Federation (IAAF) adopted the 1908 distance as the official marathon. In fact, of the first seven modern Olympics, there were six different distances. Today, there are more than 500 organized marathons in 64 countries around the world each year, with more than 425,000 marathon finishers in the United States alone (reference). 
+Despite the success of that first race, it took 13 more years of arguing before the International Amateur Athletic Federation (IAAF) adopted the 1908 distance as the official marathon. Today, there are more than 500 organized marathons in 64 countries around the world each year, with more than 425,000 marathon finishers in the United States alone (reference). 
 
 Eric J. Allen published an article on marathon runners and they have shared much of the data that we will use. We have formatted their data and its size for use in our class. Their data has close to 10 million observations.
 
-
 ## Your Challenge
 
-You will need to work with your team to describe the finishing times of their associated spatial and temporal patterns. You will look at the individual marathon runners and the marathon’s themselves.  
+You will need to work with your team to describe the finishing times and how they relate to the associated spatial and temporal information about the marathon. You will look at the individual marathon runners and the marathon’s themselves.  You have been asked to create a short story that describes marathons that could be published in a local newspaper the week before a marathon is to be held in their community.
 
-You have been asked to create a short story that describes marathons that could be published in a local newspaper the week before a marathon is to be held in their community.
+You can find varied data sources available for your use on the data page in Canvas. You will need to use more than one of the data sets provided but you are not expected to use them all.
 
 ## Deliverables
 
@@ -84,7 +83,8 @@ You have been asked to create a short story that describes marathons that could 
 2. Your article should introduce the reader to what a normal distribution is with the use of a visualization of the marathon data.
 3. Your article should contain at least one spatial, temporal, and variable graphic.
 4. Your article should contain one table that provides data summaries.
-5. The end of your article should contain one quote from a reader (like a comment on the article).  The reader should be a spouse or parent.
+5. The end of your article should contain one quote from a reader (like a comment on the article).  The reader should be a spouse, parent, or friend.
+
 
 # Case Study 4: What is a healthy child?
 
@@ -95,6 +95,8 @@ Do you remember you or your sibling going to the doctor for a check-up to hear a
 ## Your Challenge
 
 We have repeated measurements of weights and heights for children from varied multiple countries (United States, Netherlands, Bangladesh, Brazil, India, Nepal, Pakistan, Peru, South Africa, and Tanzania).  We will use these measures to explain the health of the children in each country (note that the subjects were part of a study of specific groups within the country and don’t represent general health for the country as a whole) and to explore children that have poor health over most of their measurements. 
+
+You can find varied data sources available for your use on the data page in Canvas. You will need to use more than one of the data sets provided but you are not expected to use them all.
 
 ## Deliverables
 
@@ -121,9 +123,11 @@ Hockey’s cutoff date is December 31st, but baseball’s cutoff date has histor
 
 Malcolm Gladwell’s chapter on the Matthew Effect is persuasive as a narrative.  He even has a couple of tables.  After reading his [Matthew Effect chapter](https://byuistats.github.io/CSE150/files/matthew_effect_gladwell.pdf), your job is to create a few persuasive visualizations about the birthday distributions within each sport.  In addition, you will need to compare the sport birthday distributions to the distributions of birthdays in the US population to verify that the population of birthdays is in fact different.  
 
+You can find varied data sources available for your use on the data page in Canvas. You will need to use more than one of the data sets provided but you are not expected to use them all.
+
 ## Deliverables
 
-1. Build a 6-10 slide presentation that provides data visualizations to pair up with text from Malcolm Gladwell’s chapter on the Matthew Effect.
+1. Build a 6-10 slide presentation that provides data visualizations to pair up with the text from Malcolm Gladwell’s chapter on the Matthew Effect.
 2. At least one slide should have a visualization that compares the US population of births to a sport of your preference with persuasive annotations added to the graphics.
 3. At least three slides should describe and show the statistical comparison you performed to provide justification for your inference.
 4. Your final slide should have your conclusions beyond the observed data.
@@ -141,6 +145,8 @@ You have recently been hired by the U.S. internal revenue service (IRS) to catch
 ## Your Challenge
 
 You will be responsible to report as much evidence as you can with the data provided for each institution above.  The government entity has more available data than the other two which will require you to dig deeper to find additional clues.
+
+You can find varied data sources available for your use on the data page in Canvas. You will need to use more than one of the data sets provided but you are not expected to use them all.
 
 ## Deliverables
 

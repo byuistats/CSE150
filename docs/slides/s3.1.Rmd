@@ -1,0 +1,28 @@
+---
+title: "Presenting Data"
+---
+
+
+# Good Reads {data-background=#6897bb}
+
+## Chapter 5: Refine to impress (Pg. 109-120)
+
+
+# Supplemental Reading {data-background=#6897bb}
+
+## Questions?
+
+# Tableau Tools {data-background=#6897bb}
+
+## Building a Histogram
+
+https://help.tableau.com/current/pro/desktop/en-us/buildexamples_histogram.htm
+
+## Create Bins from a Continuous Measure
+
+https://help.tableau.com/current/pro/desktop/en-us/calculations_bins.htm
+
+
+
+# Case Study {data-background=#6897bb}
+
