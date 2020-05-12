@@ -35,29 +35,28 @@ Make sure you understand the course objectives and that you are introduced to th
 
 Lego has become one of the [most valuable toys on the planet](https://www.vox.com/the-goods/2019/1/29/18202463/lego-resale-market-high-return-rate?__c=1). You can even download software and create your own sets from bulk toys ([https://www.leocad.org/index.html](https://www.leocad.org/index.html)).
 
-We will be selling bulk LEGO in 1/2-lb bags.  According to this [LEGO selling guide](https://bricks.stackexchange.com/questions/9716/how-to-sell-a-large-amount-of-lego), the more organized the bricks are the better they will sell. While most Ebayers take a couple of photos and list the number of pounds to sell their project, we will be selling our bags of LEGO with data visualizations.  
+We will be selling bulk LEGO in 1-lb bags.  According to this [LEGO selling guide](https://bricks.stackexchange.com/questions/9716/how-to-sell-a-large-amount-of-lego), the more organized the bricks are the better they will sell. While most Ebayers take a couple of photos and list the number of pounds to sell their project, we will be selling our bags of LEGO with data visualizations.  If you would like more details about each brick you can [read here](https://www.bricklink.com/catalog.asp?utm_content=subnav).
 
 ## Your Challenge
 
-You will need to work with your team to enter your LEGO data and then create a set of visualizations that sell your product. We will need to prepare our sales material to make sure we can communicate our bag of LEGO without them handling or seeing the product (no pictures of your bag of LEGO).[^1]
+You will need to work with your team to enter your LEGO data and then create a set of visualizations that sell your product. We will need to prepare our sales material to make sure we can communicate our bag of LEGO without them handling or seeing the product (no pictures of your bag of LEGO).
 
 With your team, record information for each LEGO brick in your bag (such as color). Then create data visualizations to answer questions you think the buyers might have. Some example questions are listed below.
 
 *   How many slanted bricks do you have?
 *   What is the distribution of colors available in your set?
-*   What makes your bag of LEGO unique?
 *   What is the total area by color?
-*   What are your biggest pieces?
-
-If you would like more details about each brick you can [read here](https://www.bricklink.com/catalog.asp?utm_content=subnav).
 
 ## Deliverables
 
-1. 3-8 charts in a presentation of your team’s LEGO.
-2. A complete data set of each LEGO block in your bag.
-3. Estimated value or asking price for your bag should be listed on a slide.
-4. One extra visualization that is requested during class.
-5. A set of three pictures of your LEGO spread out (on-campus only).
+All of your deliverables will be provided in a 6 slide Google Slides. Use the provided template. Data collection happens as a team. Each student from the team should have their own charts.
+
+1. Slide 1: Include the team that collected the data and a project title.
+2. Slide 2: Include a data snippet and a description of why you chose your varaibles.
+3. Slide 3: A polished bar chart that you feel provides the best description of your data.
+4. Slides 4-6: Three charts ordered by quality. Include a description for each chart.
+5. Slides 7-9:  Three pictures of your LEGO spread out (on-campus only).
+6. A complete .csv file of your data set.
 
 # Case Study 3: What is normal about marathons?
 
