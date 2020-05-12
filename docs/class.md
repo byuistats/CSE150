@@ -21,6 +21,11 @@ output: html_document
 
 #### What is normal about marathons? (Weeks 4-5)
 
+- [One variable: Histograms](slides/s3.1.html)
+- [Time series: Line Charts](slides/s3.2.html)
+- [Spatial Data: Maps](slides/s3.3.html)
+- [Z-scores and the Normal Distribution](slides/s3.4.html)
+
 #### What is a healthy child? (Weeks 6-7)
 
 #### Does your birthday make you better at sports? (Weeks 8-9)
