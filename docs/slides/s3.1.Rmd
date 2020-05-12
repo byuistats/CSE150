@@ -1,5 +1,5 @@
 ---
-title: "Presenting Data"
+title: "Presenting Data & Histograms"
 ---
 
 
