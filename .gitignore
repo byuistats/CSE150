@@ -27,3 +27,4 @@ rsconnect/
 .Rproj.user
 CSE150.Rproj
 .DS_Store
+.vscode

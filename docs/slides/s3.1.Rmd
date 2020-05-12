@@ -8,21 +8,72 @@ title: "Presenting Data"
 ## Chapter 5: Refine to impress (Pg. 109-120)
 
 
+**The ambiguity is paralyzing! People don't want to crash into your chart.**
+
+![](images/gc/Ch5_street_sign_paralyzing.png)
+
+## The traffic metaphor of visualization
+
+<div class="container">
+
+<div class="col">
+
+![](images/gc/Ch5_street_sign_paralyzing.png)
+
+</div>
+
+<div class="col">
+
+<p style="font-size:2vw;text-align:left">
+With bad charts, instead of using the chart to guide the meeting, each member has to assign meaning themselves. The team members must slow down purposeful thinking and shift the focus of the meeting from decision making to thinking about the chart while trying to keep focused on the meeting purpose. Everyone gets distracted trying to figure the chart out as quickly as possible. The stress rises as understanding fades. A thought accident has ground insight to a halt. Some participants are shifting attention to their phones or screens to avoid the collision. We are reading the chart instead of using it to get where the meeting is intended to go! 
+</p>
+
+</div>
+
+</div>
+
+## Look-up Effect (Limit eye travel)
+
+*Which was better - 2014 East or 2018 South?*
+
+![](images/other/look_up_legends.png)
+   
+[Chart Source](https://www.wallstreetmojo.com/legends-in-excel-chart/)
+
 # Supplemental Reading {data-background=#6897bb}
 
 ## Questions?
 
 # Tableau Tools {data-background=#6897bb}
 
-## Building a Histogram
+## [Building a Histogram](https://help.tableau.com/current/pro/desktop/en-us/buildexamples_histogram.htm)
 
-https://help.tableau.com/current/pro/desktop/en-us/buildexamples_histogram.htm
+> 1. Drag Quantity to Columns
+> 2. Click Show Me on the toolbar, then select the histogram chart type.
 
-## Create Bins from a Continuous Measure
+## [Create Bins from a Continuous Measure](https://help.tableau.com/current/pro/desktop/en-us/calculations_bins.htm)
 
-https://help.tableau.com/current/pro/desktop/en-us/calculations_bins.htm
-
-
+> 1. In the Data pane, right-click (control-click on Mac) a measure and select Create > Bins.   
+   
+*How do you change the bin size?*   
+*Why would we change the bin size?*
 
 # Case Study {data-background=#6897bb}
 
+## Review: Lego Case Study
+
+1. Who is willing to let me share their visualization with the class from the LEGO project?
+2. What do you think about the new deliverables for future semesters?
+3. Each presentation is your own work and should show your personal style. You work with partners for ideas not to have the same product.
+
+## Running marathons
+
+[What is normal about marathons?](https://byuistats.github.io/CSE150/project.html#Case_Study_3:_What_is_normal_about)_marathons
+
+> 1. I will be providing a template for your article.
+> 2. Each article has one other.  Cite partner if they helped with the graph.
+> 3. Read the 'Your Challenge' section to see if you understand the objective.
+
+## Plotting Marathons
+
+Let's make a histogram.

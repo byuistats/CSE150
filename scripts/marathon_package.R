@@ -51,7 +51,8 @@ dat <- dat %>%
   select(age, gender, chiptime, year, marathon, country, finishers)
 
 marathon_berlin <- dat %>%
-  filter(marathon == "Berlin Marathon")
+  filter(marathon == "Berlin Marathon", !is.na(gender), 
+         year %in% c(seq(2005, 2009, by = 2), 2011:2013))
 
 marathon_jerusalem <- dat %>%
   filter(marathon == "Jerusalem Marathon")
@@ -124,8 +125,6 @@ dpr_export(marathon_jerusalem, export_folder = path(package_path, "data-raw"),
 
 usethis::use_data(race_info, marathon_sample, marathon_2010,
                   marathon_nyc, marathon_berlin, marathon_big_sur, marathon_jerusalem)
-
-
 
 runner_details <- list(age = "The age of the runner", 
                        gender = "The gender of the runner (M/F)",
