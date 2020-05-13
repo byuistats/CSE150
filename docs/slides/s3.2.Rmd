@@ -1,0 +1,61 @@
+---
+title: "Time Series: Line Charts"
+---
+
+
+# Good Reads {data-background=#6897bb}
+
+## Chapter 5: Refine to impress (Pg. 121-132)
+
+> - A visualization is an abstraction
+> - Avoid the 'belt-and-suspenders' design
+> - Understanding? - Clarity? - Detail? (Simple)
+
+![](images/gc/Ch5_which_elements.png)
+
+# Tableau Tools {data-background=#6897bb}
+
+## The tools
+
+- [Using Shelves and Cards](https://help.tableau.com/current/pro/desktop/en-us/buildmanual_shelves.htm)
+- [Changing the mark or geometry of the graphic](https://help.tableau.com/current/pro/desktop/en-us/viewparts_marks_marktypes.htm)
+- [Editing the marks or geometry](https://help.tableau.com/current/pro/desktop/en-us/viewparts_marks_markproperties.htm)
+- [Reference Lines, Bands, Distributions, and Boxes](https://help.tableau.com/current/pro/desktop/en-us/reference_lines.htm#Add_Bullet_Graphs)
+
+## Tools Activity
+
+> - You and a partner will take one of the following readings and build a 1-minute guide on how to use that option. > - You get 5 minutes to review and prep the guide.
+> - Each of you will present your 1-minute guide to the class.
+
+
+## [Using Shelves and Cards](https://help.tableau.com/current/pro/desktop/en-us/buildmanual_shelves.htm)
+
+> - The **Columns shelf** creates the columns of a table  (x-axis), while the **Rows shelf** creates the rows of a table (y-axis). You can place any number of fields on these shelves.
+> - Right-click (control-click on Mac) the row or column you want to hide, and then select Hide.
+> - Open the field menu for a field that has hidden columns or rows and select Show Hidden Data.
+> - The Pages shelf lets you break a view into a series of pages so you can better analyze how a specific field affects the rest of the data in a view. 
+> - [Measure Values and Measure Names](https://help.tableau.com/current/pro/desktop/en-us/datafields_understanddatawindow_meavalues.htm)
+> - [Summary Cards](https://help.tableau.com/current/pro/desktop/en-us/inspectdata_summary.htm)
+
+## [Changing the mark or geometry of the graphic](https://help.tableau.com/current/pro/desktop/en-us/viewparts_marks_marktypes.htm)
+
+This is where we change the geometries shown on the page.
+
+## [Editing the marks or geometry](https://help.tableau.com/current/pro/desktop/en-us/viewparts_marks_markproperties.htm)
+
+
+## [Reference Lines, Bands, Distributions, and Boxes](https://help.tableau.com/current/pro/desktop/en-us/reference_lines.htm#Add_Bullet_Graphs)
+
+Check out the Analytics (much more like data summaries tab) next to Data.
+
+# Case Study {data-background=#6897bb}
+
+## Examples of data journalism
+
+- [Star Wars article](https://fivethirtyeight.com/features/americas-favorite-star-wars-movies-and-least-favorite-characters/)
+- [Lebron James article](https://www.espn.com/nba/story/_/id/24999715/lebron-james-atlas-kirk-goldsberry-king-evolving-offensive-game)
+- [Most wanted cars in America](https://priceonomics.com/the-most-wanted-cars-in-america/)
+
+## Partner assignments
+
+

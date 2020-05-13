@@ -55,6 +55,8 @@ list_clean <- function(dat_locs) {
   
 }
 
+# sometimes it doesn't rip clean.  Just rerun the rip.
+
 dat_locs <- map(list_dat_locs, list_clean) %>%
   bind_rows() %>%
   group_by(full_detail) %>%
@@ -88,8 +90,6 @@ elev_function <- function(x,y) {
 
 
 elevations_df <- map2(dat_locs$lng, dat_locs$lat, ~elev_function(.x, .y)) 
-
-
 
 dat_locs <-dat_locs %>%
   mutate(elevation_m = map(elevations_df, as_tibble) %>% map("elevation") %>% unlist())
