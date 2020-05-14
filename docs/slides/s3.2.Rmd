@@ -9,7 +9,7 @@ title: "Time Series: Line Charts"
 
 > - A visualization is an abstraction
 > - Avoid the 'belt-and-suspenders' design
-> - Understanding? - Clarity? - Detail? (Simple)
+> - Simple: Understanding? - Clarity? - Detail? 
 
 ![](images/gc/Ch5_which_elements.png)
 
@@ -24,7 +24,8 @@ title: "Time Series: Line Charts"
 
 ## Tools Activity
 
-> - You and a partner will take one of the following readings and build a 1-minute guide on how to use that option. > - You get 5 minutes to review and prep the guide.
+> - You and a partner will take one of the following readings and build a 1-minute guide on how to use that option.    
+>     - You get 5 minutes to review and prep the guide.
 > - Each of you will present your 1-minute guide to the class.
 
 
