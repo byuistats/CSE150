@@ -76,7 +76,10 @@ title: "Spatial Data: Maps"
 
 ## Making maps in Tableau
 
-[Get Started Mapping with Tableau](https://help.tableau.com/current/pro/desktop/en-us/buildexamples_maps.htm)
+> - [Get Started Mapping with Tableau](https://help.tableau.com/current/pro/desktop/en-us/buildexamples_maps.htm)
+> - Multiple data sets in one Tableau file
+> - Joining data sets in a Tableau file
+
 
 # Case Study {data-background=#6897bb}
 

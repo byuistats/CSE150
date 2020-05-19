@@ -58,6 +58,8 @@ All of your deliverables will be provided in a 6 slide Google Slides. Use the pr
 5. Slides 7-9:  Three pictures of your LEGO spread out (on-campus only).
 6. A complete .csv file of your data set.
 
+**[CS2 Template](https://docs.google.com/presentation/d/1Sk0Fq6zxKM2tx8oxgtVOAk5qa5zCjMI-VVTcW5IQiYI/template/preview)**
+
 # Case Study 3: What is normal about marathons?
 
 ## Background
@@ -82,6 +84,7 @@ You can find varied data sources available for your use on the data page in Canv
 4. Your article should contain one table that provides data summaries.
 5. The end of your article should contain one quote from a reader (like a comment on the article).  The reader should be a spouse, parent, or friend.
 
+**[CS3 Template](https://docs.google.com/document/d/1LRhYy3MUZ_YIG7QMjKsZJC-VFIQ5AqhVjeT8ZkWnSZM/template/preview)**
 
 # Case Study 4: What is a healthy child?
 
