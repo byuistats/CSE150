@@ -1,0 +1,23 @@
+---
+title: "Time Series: Line Charts"
+---
+
+
+# Good Reads {data-background=#6897bb}
+
+## Chapter 5: Refine to impress (Pg. 143-152)
+
+- 
+
+# Tableau Tools {data-background=#6897bb}
+
+## The tools
+
+## Tools Activity
+
+
+# Case Study {data-background=#6897bb}
+
+## Partner assignments
+
+

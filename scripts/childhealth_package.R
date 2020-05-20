@@ -43,7 +43,7 @@ childhealth_maled_description <- list(subjid = "unique identifyer of each child"
 # https://github.com/stefvanbuuren/brokenstick
 
 t.dat <- tempfile()
-download("https://github.com/stefvanbuuren/brokenstick/raw/master/data/smocc_hgtwgt.rda",t.dat, mode = "wb")
+download("https://github.com/stefvanbuuren/brokenstick/raw/71dc99e62ce57b58d5c1d2a1074fbd4bf394e559/data/smocc_hgtwgt.rda",t.dat, mode = "wb")
 
 load(t.dat)
 
@@ -108,40 +108,41 @@ birth_dutch_descriptions <- birth_us_description[1:3]
 weight_coef <- growthstandards::who_coefs$wtkg_agedays$Male$data %>%
   as_tibble() %>%
   filter(x < 900) %>%
-  select(agedays = x, mean_male = m, cv_male = s, l_male = l) %>%
-  right_join(
+  select(agedays = x, mean = m, cv = s, l = l) %>%
+  mutate(sex = "Female") %>%
+  bind_rows(
     growthstandards::who_coefs$wtkg_agedays$Female$data %>%
       as_tibble() %>%
       filter(x < 900) %>%
-      select(agedays = x, mean_female = m, cv_female = s, l_female = l) 
+      select(agedays = x, mean = m, cv = s, l = l) %>%
+      mutate(sex = "Male")
   ) %>%
-  mutate(sd_female = mean_female * cv_female, sd_male = mean_male * cv_male)
+  mutate(sd = mean * cv) %>%
+  select(agedays, sex, mean, sd, cv, l)
 
 
 height_coef <- growthstandards::who_coefs$htcm_agedays$Female$data %>%
   as_tibble() %>%
   filter(x < 900) %>%
-  select(loh, agedays = x, mean_female = m, cv_female = s) %>%
-  left_join(
+  select(agedays = x, mean = m, cv = s, l = l) %>%
+  mutate(sex = "Female") %>%
+  bind_rows(
     growthstandards::who_coefs$htcm_agedays$Male$data %>%
       as_tibble() %>%
       filter(x < 900) %>%
-      select(loh, agedays = x, mean_male = m, cv_male = s) 
+      select(agedays = x, mean = m, cv = s, l = l) %>%
+      mutate(sex = "Male")
   ) %>%
-  mutate(sd_female = mean_female * cv_female, sd_male = mean_male * cv_male)
+  mutate(sd = mean * cv) %>%
+  select(agedays, sex, mean, sd, cv, l)
 
-weight_coef_description = list(agedays = "Age of child in days",
-                               mean_male = "The mean height for a male child",
-                               cv_male = "The coefficient of variation for male children - https://en.wikipedia.org/wiki/Coefficient_of_variation",
-                               l_male = "The box-cox tranformation for male children - https://www.cdc.gov/nchs/data/nhsr/nhsr063.pdf",
-                               mean_female = "The mean height for a female child",
-                               cv_female = "The coefficient of variation for female children",
-                               l_female = "The box-cox tranformation for female children",
-                               sd_female = "The standard deviation for female children",
-                               sd_male = "The standard deviation for male children")
-                               )
+wh_coef_description = list(agedays = "Age of child in days",
+                               sex = "The gender of the child",
+                               mean = "The mean for a child at agedays",
+                               cv = "The coefficient of variation for children at agedays - https://en.wikipedia.org/wiki/Coefficient_of_variation",
+                               l = "The box-cox tranformation for children at agedays - https://www.cdc.gov/nchs/data/nhsr/nhsr063.pdf",
+                               sd = "The standard deviation of weights for children at agedays")
 
-height_coef_description <- c(weight_coef_description[c(1:3, 5:6, 8:9)], loh = "Length or height values")
 
 ### 365 days data
 
@@ -180,10 +181,10 @@ package_path <- str_c(base_folder, package_name_text)
 ####  Run to create repo locally and on GitHub.  ######
 
 # github_info <- dpr_create_github(user, package_name_text)
-#  
-# package_path <- dpr_create_package(list_data = NULL, 
-#                                     package_name = package_name_text, 
-#                                     export_folder = base_folder, 
+# 
+# package_path <- dpr_create_package(list_data = NULL,
+#                                     package_name = package_name_text,
+#                                     export_folder = base_folder,
 #                                     git_remote = github_info$clone_url)
 
  ##### dpr_delete_github(user, package_name_text) ####
@@ -219,7 +220,7 @@ dpr_export(days_365, export_folder = path(package_path, "data-raw"),
 
 usethis::use_data(childhealth_dutch, childhealth_us, birth_dutch, 
                   birth_us, childhealth_maled, 
-                  height_coef, weight_coef, days_365)
+                  height_coef, weight_coef, days_365, overwrite = TRUE)
 
 dpr_document(days_365, extension = ".R.md", export_folder = usethis::proj_get(),
              object_name = "days_365", title = "Child height and weight measurements for all data from three studies at one year of age.",
@@ -264,13 +265,13 @@ dpr_document(weight_coef, extension = ".R.md", export_folder = usethis::proj_get
              object_name = "weight_coef", title = "WHO coeficients for weight Z-score calculations",
              description = "See https://www.cdc.gov/nchs/data/nhsr/nhsr063.pdf for a desciption on how calculations are made.  However, the CDC has different coefficients.",
              source = "https://github.com/hafen/growthstandards",
-             var_details = weight_coef_description)
+             var_details = wh_coef_description)
 
 dpr_document(height_coef, extension = ".R.md", export_folder = usethis::proj_get(),
              object_name = "height_coef", title = "WHO coeficients for height Z-score calculations",
              description = "See https://www.cdc.gov/nchs/data/nhsr/nhsr063.pdf for a desciption on how calculations are made.  However, the CDC has different coefficients.  The l values were all 1 so they were removed",
              source = "https://github.com/hafen/growthstandards",
-             var_details = height_coef_description)
+             var_details = wh_coef_description)
 
 dpr_readme(usethis::proj_get(), package_name_text, user)
 
