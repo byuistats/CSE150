@@ -5,7 +5,7 @@ title: "Normal Distribution and Z-scores"
 
 # Good Reads {data-background=#6897bb}
 
-## Chapter 5: Refine to impress (Pg. 143-152)
+## Chapter 6: Refine to impress (Pg. 143-152)
 
 - Every chart is a manipulation.
 

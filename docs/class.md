@@ -28,6 +28,11 @@ output: html_document
 
 #### What is a healthy child? (Weeks 6-7)
 
+- [No Class](slides/s4.1.html)
+- [Z-scores](slides/s4.2.html)
+- [Confidence Intervals](slides/s4.3.html)
+- [Plotting uncertainty](slides/s4.4.html)
+
 #### Does your birthday make you better at sports? (Weeks 8-9)
 
 #### Catch me, if you can? (Weeks 10-11)
