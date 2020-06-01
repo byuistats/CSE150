@@ -20,6 +20,7 @@ title: "The healthy child"
 ## Chapter 7: Persuasion or Manipulation? (Maps)
 
 ![](images/gc/Ch7_maps_area_combined.png)
+
 # Tableau Tools {data-background=#6897bb}
 
 ## Tools questions
