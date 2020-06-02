@@ -1,23 +1,43 @@
 ---
-title: "Time Series: Line Charts"
+title: "Probability & Confidence Intervals"
 ---
 
 
 # Good Reads {data-background=#6897bb}
 
-## Chapter 5: Refine to impress (Pg. 143-152)
+## Questions
 
-- 
+# Supplemental Reading: [Probability, Sampling and Confidence Intervals](https://byuistats.github.io/BYUI_CSE150_StatBook/probability-sampling-and-confidence-intervals.html)
 
-# Tableau Tools {data-background=#6897bb}
+## Understanding Probability
 
-## The tools
+**[One dice probability](https://istats.shinyapps.io/RandomNumbers/)**
 
-## Tools Activity
+$$p(x) = \frac{1}{6} \approx 0.1667$$
 
+**Sum of two dice probability**
+
+What is $x$ or the event now now?
+
+- [Catan Tokens](images/other/catan_tokens.jpg)
+- [Sum of two dice](images/other/sum_of_two_dice.jpg)
+
+
+## Sampling from a Population
+
+You have 150 students that graduated from a major in 2019 and you want to take a sample of 25 of them to estimate starting salaries.
+
+Describe the way you would do each sampling method for the scenario above.
+
+> - Convenience sample
+> - simple random sample (SRS) 
+> - systematic random sample 
+> - Clustered random sample
+> - Stratified random sample
+
+## Confidence Intervals (interval estimators)
 
 # Case Study {data-background=#6897bb}
 
-## Partner assignments
 
 
