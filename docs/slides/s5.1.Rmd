@@ -1,0 +1,24 @@
+---
+title: "From data decision to population decisions"
+---
+
+# Case Study {data-background=#6897bb}
+
+## Do birthdays matter?
+
+1. Build a 6-10 slide presentation that provides data visualizations to pair up with the text from Malcolm Gladwell’s chapter on the Matthew Effect.
+2. At least one slide should have a visualization that compares the US population of births to a sport of your preference with persuasive annotations added to the graphics.
+3. At least three slides should describe and show the statistical comparison you performed to provide justification for your inference.
+4. Your final slide should have your conclusions beyond the observed data.
+
+
+# Good Reads {data-background=#6897bb}
+
+## Connecting Inference to Good Charts
+
+![](images/gc/ch3_four_quadrants.png)
+
+# Supplemental Reading: {data-background=#6897bb}
+
+
+
