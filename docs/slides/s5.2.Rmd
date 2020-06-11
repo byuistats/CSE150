@@ -37,3 +37,5 @@ Confidence intervals are like coin flips, just that the probabilities move from 
 > - How could we use a proportion test to test if the Matthew effect is real?
 > - What are our Null and Alternative hypotheses?
 > - How else could we set up the comparison?
+
+## Data time
