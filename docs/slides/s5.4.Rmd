@@ -3,10 +3,15 @@ title: "Do birthdays matter?"
 ---
 
 
-# Good Reads {data-background=#6897bb}
-
-
 # Supplemental Reading: {data-background=#6897bb}
+
+## [Chi-Squared Goodness of Fit Test](https://byuistats.github.io/BYUI_CSE150_StatBook/inferential-decision-making.html#chi-squared-goodness-of-fit-test)
+
+## [Goodness of Fit (Google Sheet)](https://docs.google.com/spreadsheets/d/1MKIIJ6bi0tQSvSvqvbimGxy9TredQAUhd3XGTDl_QNQ/template/preview)
+
+> - [Monthly Birth Totals](https://docs.google.com/spreadsheets/d/1qjBYOTPG1OOTcwkLUT_vRWUIi-Ys-g1npEICDdBrrpg/edit?usp=sharing)
 
 
 # Case Study {data-background=#6897bb}
+
+## Time to task questions and finish your case study
