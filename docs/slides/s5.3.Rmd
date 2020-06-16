@@ -26,8 +26,8 @@ Finish the following sentences for comparing two *measures*
 Let's think about our counts of birth by month and sport data.
 
 - Does being in a professional sport provide information about what month they were born in?
-- If yes, they are correlated or their is a relationship. The are not independent
-- if no, then birthday months are independent of what sport a professional plays.
+- If yes, they are correlated or their is a relationship. They are **not independent**
+- if no, then birthday months are **independent** of what sport a professional plays.
 
 # Case Study {data-background=#6897bb}
 
@@ -38,8 +38,6 @@ Let's think about our counts of birth by month and sport data.
     A. Edit table calculations
 3. Build a table that has the counts for the US and Baseball for July and August.
     A. Filter
-
-
 
 ## Cut off dates
 

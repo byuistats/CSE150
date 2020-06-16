@@ -1,0 +1,13 @@
+---
+title: "Goodness of fit"
+---
+
+# Good Reads {data-background=#6897bb}
+
+# Supplemental Reading {data-background=#6897bb}
+
+# Tableau Tools {data-background=#6897bb}
+
+# Case Study {data-background=#6897bb}
+
+
