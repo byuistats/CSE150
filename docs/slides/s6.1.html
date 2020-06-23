@@ -488,6 +488,8 @@ document.getElementsByTagName('head')[0].appendChild(style);
 <ul>
 <li>Let’s use the <a href="https://docs.google.com/spreadsheets/d/14-ERiaeVo5ljqBYHoa-O5HrfsykWVxFaiM2c2yq0zNA/edit?usp=sharing">benford_data4</a> file and look at the cities data in the data column.</li>
 </ul>
+<p>Expected count under Benford’s law (Tableau Calculated Field)</p>
+<pre><code>sum([Benford Percent]) * TOTAL(sum([N]))</code></pre>
 <p>A data frame with columns:</p>
 <ul>
 <li><strong>data</strong> - The data object used to calculate digit counts</li>
@@ -500,8 +502,14 @@ document.getElementsByTagName('head')[0].appendChild(style);
 </section>
 <section id="tableau-calculated-field" class="slide level2">
 <h2>Tableau Calculated Field</h2>
-<p>Expected count under Benford’s law</p>
-<pre><code>sum([Benford Percent]) * TOTAL(sum([N]))</code></pre>
+</section>
+<section id="statistical-power-the-chi-square-distribution" class="slide level2">
+<h2>Statistical Power &amp; The Chi-Square Distribution</h2>
+<p>The Chi-Square test is not very powerful. When in fact the the Null Hypothesis is wrong, the test can’t tell it is wrong. All tests can tell the difference with enough samples. Statistical power is a key element in driving a sample size.</p>
+<ul>
+<li class="fragment"><a href="https://www.simplypsychology.org/type_I_and_type_II_errors.html">Type I, Type II, and Power</a></li>
+<li class="fragment"><a href="https://www.statisticsteacher.org/2017/09/15/what-is-power/">What is power?</a></li>
+</ul>
 </section></section>
 <section>
 <section id="case-study" class="title-slide slide level1" data-background="#6897bb">
