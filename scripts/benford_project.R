@@ -97,4 +97,19 @@ data4benfords::last_digit %>%
   count(last) %>%
   mutate(percent = n/sum(n)))
 
-chisq.test(x = pull(dat_random, n), p = rep(.1, 10), y = NULL)
+chisq.test(x = pull(dat_random, n), p = rep(.10, 10), y = NULL)
+
+
+
+## Random numbers distribution
+## 
+
+
+(dat_random <- tibble(number = sample(10000000, 100000, replace = TRUE)) %>%
+    separate(number, into = c("junk", "last"), sep = -1, remove = FALSE) %>%
+    separate(number, into = "first", sep = 1, remove = FALSE) %>%
+    select(-junk) %>%
+    count(first) %>%
+    mutate(percent = n/sum(n)))
+
+chisq.test(x = pull(dat_random, n), p = rep(1/9, 9), y = NULL)
