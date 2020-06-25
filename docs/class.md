@@ -43,7 +43,17 @@ output: html_document
 
 #### Catch me, if you can? (Weeks 10-11)
 
+- [Goodness of fit](slides/s6.1.html)
+- [Visualizing Benford's Law](slides/s6.2.html)
+- [Building a Story: Visual Crit](slides/s6.3.html)
+- [Catching the cheat](slides/s6.4.html)
+
 #### Can you help me with my data problem? (Weeks 12-13)
+
+- [Call Centers and Data Requests](slides/s7.1.html)
+- [](slides/s7.2.html)
+- [](slides/s7.3.html)
+- [](slides/s7.4.html)
 
 #### Do you want to be a data scientist? (Week 14)
 
