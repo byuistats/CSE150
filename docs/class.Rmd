@@ -26,12 +26,12 @@ knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
 - [One variable: Histograms](slides/s3.1.html)
 - [Time series: Line Charts](slides/s3.2.html)
 - [Spatial Data: Maps](slides/s3.3.html)
-- [Z-scores and the Normal Distribution](slides/s3.4.html)
+- [What is normal about marathons](slides/s3.4.html)
 
 #### What is a healthy child? (Weeks 6-7)
 
-- [No Class](slides/s4.1.html)
-- [Z-scores](slides/s4.2.html)
+- [Z-scores and the Normal Distribution](slides/s4.1.html)
+- [Z-scores and more](slides/s4.2.html)
 - [Presenting Charts](slides/s4.3.html)
 - [Probability and Sampling](slides/s4.4.html)
 

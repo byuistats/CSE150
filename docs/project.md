@@ -157,7 +157,7 @@ You can find varied data sources available for your use on the data page in Canv
 2. At least one slide that shows the statistical test results from the analysis you performed.
 3. At least one slide per institution that visualizes their first digit distribution compared to Benford’s law.
 4. At least one slide for one of the institutions that compares the last digit distribution to what would be expected. 
-5. Multiple visualizations of the **Government Entity** data to find other interesting insights.
+5. Multiple visualizations of the **Government Entity** data to find other interesting insights. For each chart, please provide a follow on question to ask the **Government Entity** about the data discrepancy you displayed.
 
 
 # Case Study 7: Can you help me with my data problem?
