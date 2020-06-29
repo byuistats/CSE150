@@ -51,9 +51,9 @@ output: html_document
 #### Can you help me with my data problem? (Weeks 12-13)
 
 - [Call Centers and Data Requests](slides/s7.1.html)
-- [](slides/s7.2.html)
-- [](slides/s7.3.html)
-- [](slides/s7.4.html)
+- [The request and data science tools](slides/s7.2.html)
+- [What is data science?](slides/s7.3.html)
+- [Building a resume](slides/s7.4.html)
 
 #### Do you want to be a data scientist? (Week 14)
 
