@@ -4,7 +4,7 @@ title: "Call Centers and Data Requests"
 
 # Finishing the Semester {data-background=#6897bb}
 
-- Case Study 8: Messy data and data science
+- Case Study 7: Messy data and data science
    - The next project will be done with a partner.  How do we want to pick partners?
    - Partners can work heavily together on the data request.
    - Each person needs to do their own slides and research on the data science languages and tools.
