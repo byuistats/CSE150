@@ -2,11 +2,20 @@
 title: "Call Centers and Data Requests"
 ---
 
-# Good Reads {data-background=#6897bb}
+# Finishing the Semester {data-background=#6897bb}
 
-# Supplemental Reading {data-background=#6897bb}
+- Case Study 8: Messy data and data science
+   - The next project will be done with a partner.  How do we want to pick partners?
+   - Partners can work heavily together on the data request.
+   - Each person needs to do their own slides and research on the data science languages and tools.
+- Next Thursday will be spent with you guys requesting data and figuring out what needs to be cleaned.
 
-# Tableau Tools {data-background=#6897bb}
+# Extra Readings {data-background=#6897bb}
+
+- [How to ask for data sets](https://medium.com/@ckreibich/how-to-ask-for-datasets-d5ef791cb38c) 
+- [Call Centers and Data Requests](https://byuistats.github.io/CSE150/files/FSCPD_Donahue_callcenter.pdf)  
+
+## Call Center Conversation.
 
 # Case Study {data-background=#6897bb}
 
