@@ -26,6 +26,8 @@ navbar:
         - text: "----------------"
         - text: "Statistics Sheet"
           href: https://docs.google.com/spreadsheets/d/1MKIIJ6bi0tQSvSvqvbimGxy9TredQAUhd3XGTDl_QNQ/template/preview
+        - text: "Datasets"
+          href: data.html
     - text: "Class Meeting"
       icon: fa-university
       href: class.html

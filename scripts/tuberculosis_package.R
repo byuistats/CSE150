@@ -7,7 +7,7 @@ tb_budget <- read_csv("https://extranet.who.int/tme/generateCSV.asp?ds=budget")
 tb_utilization <- read_csv("https://extranet.who.int/tme/generateCSV.asp?ds=expenditure_utilisation")
 tb_outcomes <- read_csv("https://extranet.who.int/tme/generateCSV.asp?ds=outcomes")
 tb_dictionary <- read_csv("https://extranet.who.int/tme/generateCSV.asp?ds=dictionary")
-
+tb_estimates <- read_csv("https://extranet.who.int/tme/generateCSV.asp?ds=estimates")
 tb_rfds <- tidyr::who
 
 ## Build package
@@ -20,12 +20,12 @@ package_path <- str_c(base_folder, package_name_text)
 
 ####  Run to create repo locally and on GitHub.  ######
 
-# github_info <- dpr_create_github(user, package_name_text)
-#    
-# package_path <- dpr_create_package(list_data = NULL,
-#                                       package_name = package_name_text,
-#                                       export_folder = base_folder,
-#                                        git_remote = github_info$clone_url)
+github_info <- dpr_create_github(user, package_name_text)
+
+package_path <- dpr_create_package(list_data = NULL,
+                                      package_name = package_name_text,
+                                      export_folder = base_folder,
+                                       git_remote = github_info$clone_url)
 
 ##### dpr_delete_github(user, package_name_text) ####
 
@@ -33,7 +33,7 @@ package_path <- str_c(base_folder, package_name_text)
 github_info <- dpr_info_github(user, package_name_text)
 usethis::proj_set(package_path)
 
-usethis::use_data(tb_cases, tb_budget, tb_utilization, tb_outcomes, tb_rfds, tb_dictionary, overwrite = TRUE)
+usethis::use_data(tb_cases, tb_budget, tb_utilization, tb_outcomes, tb_rfds, tb_dictionary,tb_estimates, overwrite = TRUE)
 
 dpr_export(tb_cases, export_folder = path(package_path, "data-raw"), 
            export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
@@ -47,6 +47,9 @@ dpr_export(tb_rfds, export_folder = path(package_path, "data-raw"),
            export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
 dpr_export(tb_dictionary, export_folder = path(package_path, "data-raw"), 
            export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
+dpr_export(tb_estimates, export_folder = path(package_path, "data-raw"), 
+           export_format = c(".csv", ".json", ".xlsx", ".sav", ".dta"))
+
 
 dpr_document(tb_cases, extension = ".md.R", export_folder = usethis::proj_get(),
              object_name = "tb_cases", 
@@ -83,14 +86,19 @@ dpr_document(tb_dictionary, extension = ".md.R", export_folder = usethis::proj_g
              source = "https://www.who.int/tb/country/data/download/en/",
              var_details = list(nothing = "nothing"))
 
+dpr_document(tb_estimates, extension = ".md.R", export_folder = usethis::proj_get(),
+             object_name = "tb_estimates", 
+             title = "Word Health Organization (WHO) Tuberculosis csv file column names",
+             description = "File found at https://extranet.who.int/tme/generateCSV.asp?ds=dictionary",
+             source = "https://www.who.int/tb/country/data/download/en/",
+             var_details = list(nothing = "nothing"))
+
 dpr_document(tb_rfds, extension = ".md.R", export_folder = usethis::proj_get(),
              object_name = "tb_rfds", 
              title = "Word Health Organization (WHO) Tuberculosis as found in the R for Data Science Book",
              description = "See the tidy data chapter https://r4ds.had.co.nz/tidy-data.html",
              source = "https://tidyr.tidyverse.org/reference/who.html",
              var_details = list(nothing = "nothing"))
-
-devtools::document(package_path)
 
 dpr_readme(usethis::proj_get(), package_name_text, user)
 
