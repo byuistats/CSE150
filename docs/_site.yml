@@ -50,7 +50,7 @@ navbar:
           href: https://dataremixed.com/books/cdwt/
     - text: "Visit Me"
       icon: fa-calendar
-      href: visitme.html
+      href: https://byuistats.github.io/schedule.html
 output_dir: '.'
 output:
   html_document:
