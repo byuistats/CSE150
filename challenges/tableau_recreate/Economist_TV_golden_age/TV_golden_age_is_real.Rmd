@@ -1,0 +1,32 @@
+---
+title: "TV Golden Age is real"
+output:
+  pdf_document: default
+  html_document: default
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Directions
+
+Recreate the following elements of the below chart in Tableau using [this modified Excel file](https://byuistats.github.io/CSE150/data/IMDb_Economist_tv_ratings.xlsx) <https://byuistats.github.io/CSE150/data/IMDb_Economist_tv_ratings.xlsx>.
+
+- the dot locations and sizes
+- the TV show lines and names as shown.
+- the dashed trend line
+
+Submit your your Tableau file and your exported image in Canvas.
+
+## Charts
+
+
+![](TV_golden_age_is_real.png)
+
+This chart was taken from the following [article](https://www.economist.com/graphic-detail/2018/11/24/tvs-golden-age-is-real) <https://www.economist.com/graphic-detail/2018/11/24/tvs-golden-age-is-real>. 
+
+Here is what I recreated in Tableau.
+
+![](hathaway_tableau.png)
+
