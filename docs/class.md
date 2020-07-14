@@ -61,6 +61,7 @@ output: html_document
 
 ### Other stuff
 
+- [Visualization Challenge Template](https://docs.google.com/document/d/1U07jlvPjhCx02JAxYm0HZ8hKiocfaM9Rk6m9TjuTQ4Q/template/preview)
 - [Resume stuff](resume.html)
 - [Data Science languages](languages.html)
 - [Tableau links](tableau.html)

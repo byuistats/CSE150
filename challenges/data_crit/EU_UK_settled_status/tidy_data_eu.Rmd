@@ -1,0 +1,23 @@
+---
+title: "Imagine the Tidy Data"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Description
+
+I am looking at your ability to percieve what the tidy data may look like to create the plot in the following article.
+
+Please provide an example data set with all the columns (variables) with 2-3 rows of example values that you would need to generate the graphic in the following article.  You may need to read the article to understand elements of the graphic.
+
+## Visualizaton
+
+Here is the article with an included visualization. The pdf should open on everyone's computer.  Simply Zoom in to read the article. The webloc may not open on your computer.
+
+- [pdf](https://byuistats.github.io/CSE150/reads/EU_settled_status_Financial%20Times.pdf)
+- [webloc](https://byuistats.github.io/CSE150/reads/EU%20settled%20status%20applicants%20exceed%20official%20tally%20%7C%20Financial%20Times.webarchive)
+- [first link google search](https://www.google.com/search?q=EU+settled+status+applicants+exceed+official+tally&oq=EU+settled+status+applicants+exceed+official+tally&aqs=chrome..69i57j69i60.856j0j4&sourceid=chrome&ie=UTF-8)
+

@@ -1,0 +1,28 @@
+---
+title: "Visaulization Interpretation and Critique"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Description
+
+I am looking at your ability to discuss and understand charts that use concepts from our course. You will use a modified Critique process that we discovered in Good Charts. You do not have to finish the questions in order. I do hope that you spend time on each question.
+
+> 1. Make a note of the first few things you see.
+> 2. Write a short description of the message of the chart. Describe what the grey bars mean for each country. Why are the dot's colored? What is the x-axis showing?
+> 3. Note 2-3 likes, 2-3 dislikes, and 2-3 wish-I-saws.
+> 4. Explain the changes you would make to make a clearer presentation of their message.
+> 5. Sketch and/or prototype your own version, and write a 3-4 sentence paragraph critique of your prototype.
+
+
+## Visualizaton
+
+Here is the article with an included visualization. The pdf should open on everyone's computer.  Simply Zoom in to read the article. The webloc may not open on your computer.
+
+- [pdf](https://byuistats.github.io/CSE150/reads/EU_settled_status_Financial%20Times.pdf)
+- [webloc](https://byuistats.github.io/CSE150/reads/EU%20settled%20status%20applicants%20exceed%20official%20tally%20%7C%20Financial%20Times.webarchive)
+- [first link google search](https://www.google.com/search?q=EU+settled+status+applicants+exceed+official+tally&oq=EU+settled+status+applicants+exceed+official+tally&aqs=chrome..69i57j69i60.856j0j4&sourceid=chrome&ie=UTF-8)
+
