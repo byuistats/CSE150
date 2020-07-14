@@ -1,19 +1,26 @@
 ---
 title: "Visualization Challenge"
-output: html_document
+output:
+  pdf_document:
+    toc: yes
+  html_document:
+    toc: yes
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-```
+Use the [visualization challenge template](https://docs.google.com/document/d/1U07jlvPjhCx02JAxYm0HZ8hKiocfaM9Rk6m9TjuTQ4Q/template/preview) to document your work.  Please submit your finished work in Canvas by the end of class.
+
 
 ```{r child="data_crit/EU_UK_settled_status/tidy_data_eu.Rmd"}
 
 ```
 
+______________
+
 ```{r child="viz_crit/EU_UK_settled_status/critique_eu.Rmd"}
 
 ```
+
+__________
 
 ```{r child="tableau_recreate/Economist_TV_golden_age/TV_golden_age_is_real.Rmd"}
 

@@ -1,0 +1,154 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Visualization Challenge},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Visualization Challenge}
+\author{}
+\date{\vspace{-2.5em}}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+Use the
+\href{https://docs.google.com/document/d/1U07jlvPjhCx02JAxYm0HZ8hKiocfaM9Rk6m9TjuTQ4Q/template/preview}{visualization
+challenge template} to document your work. Please submit your finished
+work in Canvas by the end of class.
+
+\hypertarget{tidy-data-from-a-visualization}{%
+\subsection{Tidy data from a
+visualization}\label{tidy-data-from-a-visualization}}
+
+Here is the article with an included visualization. The pdf should open
+on everyone's computer. Simply Zoom in to read the article. The webloc
+may not open on your computer.
+
+\begin{itemize}
+\tightlist
+\item
+  \href{https://byuistats.github.io/CSE150/reads/EU_settled_status_Financial\%20Times.pdf}{pdf}
+\item
+  \href{https://byuistats.github.io/CSE150/reads/EU\%20settled\%20status\%20applicants\%20exceed\%20official\%20tally\%20\%7C\%20Financial\%20Times.webarchive}{webloc}
+\item
+  \href{https://www.google.com/search?q=EU+settled+status+applicants+exceed+official+tally\&oq=EU+settled+status+applicants+exceed+official+tally\&aqs=chrome..69i57j69i60.856j0j4\&sourceid=chrome\&ie=UTF-8}{first
+  link google search}
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\hypertarget{visualization-interpretation-and-critique}{%
+\subsection{Visualization Interpretation and
+Critique}\label{visualization-interpretation-and-critique}}
+
+Here is the article with an included visualization. The pdf should open
+on everyone's computer. Simply Zoom in to read the article. The webloc
+may not open on your computer.
+
+\begin{itemize}
+\tightlist
+\item
+  \href{https://byuistats.github.io/CSE150/reads/EU_settled_status_Financial\%20Times.pdf}{pdf}
+\item
+  \href{https://byuistats.github.io/CSE150/reads/EU\%20settled\%20status\%20applicants\%20exceed\%20official\%20tally\%20\%7C\%20Financial\%20Times.webarchive}{webloc}
+\item
+  \href{https://www.google.com/search?q=EU+settled+status+applicants+exceed+official+tally\&oq=EU+settled+status+applicants+exceed+official+tally\&aqs=chrome..69i57j69i60.856j0j4\&sourceid=chrome\&ie=UTF-8}{first
+  link google search}
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\hypertarget{tableau-visualization-challenge}{%
+\subsection{Tableau Visualization
+Challenge}\label{tableau-visualization-challenge}}
+
+Recreate the following elements of the below chart in Tableau using
+\href{https://byuistats.github.io/CSE150/data/IMDb_Economist_tv_ratings.xlsx}{this
+modified Excel file}
+\url{https://byuistats.github.io/CSE150/data/IMDb_Economist_tv_ratings.xlsx}.
+
+\begin{itemize}
+\tightlist
+\item
+  the dot locations and sizes
+\item
+  the TV show lines and names as shown.
+\item
+  the dashed trend line
+\end{itemize}
+
+Submit your Tableau file and your exported image in Canvas.
+
+\hypertarget{charts}{%
+\subsubsection{Charts}\label{charts}}
+
+\includegraphics{https://byuistats.github.io/CSE150/images/TV_golden_age_is_real.png}
+
+This chart was taken from the following
+\href{https://www.economist.com/graphic-detail/2018/11/24/tvs-golden-age-is-real}{article}
+\url{https://www.economist.com/graphic-detail/2018/11/24/tvs-golden-age-is-real}.
+
+Here is what I recreated in Tableau.
+
+\includegraphics{https://byuistats.github.io/CSE150/images/hathaway_tableau.png}
+
+\end{document}

@@ -5,7 +5,7 @@ output:
   pdf_document: default
 ---
 
-## Directions
+## Tableau Visualization Challenge
 
 Recreate the following elements of the below chart in Tableau using [this modified Excel file](https://byuistats.github.io/CSE150/data/IMDb_Economist_tv_ratings.xlsx) <https://byuistats.github.io/CSE150/data/IMDb_Economist_tv_ratings.xlsx>.
 
@@ -13,16 +13,16 @@ Recreate the following elements of the below chart in Tableau using [this modifi
 - the TV show lines and names as shown.
 - the dashed trend line
 
-Submit your your Tableau file and your exported image in Canvas.
+Submit your Tableau file and your exported image in Canvas.
 
-## Charts
+### Charts
 
 
-![](TV_golden_age_is_real.png)
+![](https://byuistats.github.io/CSE150/images/TV_golden_age_is_real.png)
 
 This chart was taken from the following [article](https://www.economist.com/graphic-detail/2018/11/24/tvs-golden-age-is-real) <https://www.economist.com/graphic-detail/2018/11/24/tvs-golden-age-is-real>. 
 
 Here is what I recreated in Tableau.
 
-![](hathaway_tableau.png)
+![](https://byuistats.github.io/CSE150/images/hathaway_tableau.png)
 
