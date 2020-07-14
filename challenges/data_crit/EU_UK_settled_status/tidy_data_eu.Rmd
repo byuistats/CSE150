@@ -3,17 +3,8 @@ title: "Imagine the Tidy Data"
 output: html_document
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-```
 
-## Description
-
-I am looking at your ability to percieve what the tidy data may look like to create the plot in the following article.
-
-Please provide an example data set with all the columns (variables) with 2-3 rows of example values that you would need to generate the graphic in the following article.  You may need to read the article to understand elements of the graphic.
-
-## Visualizaton
+## Tidy data from a visualization
 
 Here is the article with an included visualization. The pdf should open on everyone's computer.  Simply Zoom in to read the article. The webloc may not open on your computer.
 

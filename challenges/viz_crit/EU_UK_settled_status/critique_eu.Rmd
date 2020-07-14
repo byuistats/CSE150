@@ -3,10 +3,6 @@ title: "Visaulization Interpretation and Critique"
 output: html_document
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-```
-
 ## Description
 
 I am looking at your ability to discuss and understand charts that use concepts from our course. You will use a modified Critique process that we discovered in Good Charts. You do not have to finish the questions in order. I do hope that you spend time on each question.
