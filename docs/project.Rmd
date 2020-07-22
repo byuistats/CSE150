@@ -21,15 +21,22 @@ We have built the class around a set of data driven projects.  During each of th
 
 ## Background
 
-Data intuition and insight is not rocket science.  However, there is a science to data handling,  visualization, and decision making with data. The material we cover this semester will introduce to topics around this science.  
+In this class (and in life) you will be asked to make decisions about data and visualizations. What makes a good chart “good”? What chart type is the best way to present this data? What message is most important for the audience? Is this chart honest or deceiving? Questions and assignments are often open ended, and you may reach a different conclusion than your classmates. Following the principles taught in this class will build your skills and confidence in making data decisions.
+
+**Check Points**
+
+Case Study 1 does not have check points. Every other case study you do this semester will have a Beginning Quiz and a Midpoint Quiz. These quizzes serve as check points to motivate and track your progress.
 
 ## Your Challenge
 
-Make sure you understand the course objectives and that you are introduced to the material and tools of the course.
+Your challenge is to find one chart you think is “good” and one chart you think is “bad”. You can find charts on social media, in news articles, or by doing a google search. You will need to describe the message each chart is trying to send and justify the good/bad label you chose. Principles from the assigned reading and John Rauser’s video can help you decide if the chart is good or bad.
 
 ## Deliverables
 
-1. Complete the quizzes for the first two days of class in Canvas.
+1. A 2-slide presentation created using PowerPoint or Google Slides. Put your good chart on the first slide, and your bad chart on the second slide.
+2. For each chart, write a sentence or two describing the main message of the chart.
+3. For each chart, provide a detailed explanation for why you decided the chart was “good” or “bad”.
+4. Grade yourself according to the Case Study Grading Rubric and put your desired grade in the comment box.
 
 # Case Study 2: Lego my data
 
