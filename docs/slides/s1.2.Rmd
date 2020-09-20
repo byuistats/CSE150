@@ -5,8 +5,6 @@ title: "Using Data for Visualization"
 
 ## Canvas Course Structure, Tableau Questions 
 
-
-
 # Is there an art to making visualizations? {data-background=#6897bb}
 
 ## How humans see data -- John Rauser
