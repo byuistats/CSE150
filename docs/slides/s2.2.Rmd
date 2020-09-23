@@ -4,25 +4,15 @@ title: "Finding meaning in Data"
 
 ## [Tools: Tableau](https://byuistats.github.io/BYUI_CSE150_StatBook/tools.html#tableau)
 
-**Two tools: Both should work**
-
 > - [Full Tableau Tool](https://www.tableau.com/tft/activation)
-> - [Tableau Public](https://public.tableau.com/en-us/s/)
 
 **First Try**
 
 *We have curated a list of tools readings and videos. I would not skip the material we have picked.*
 
 > - [Connecting to Google Sheets](https://www.tableau.com/about/blog/2016/5/connect-directly-your-google-sheets-tableau-10-53954)
+> - [Connecting to csv files](https://byuistats.github.io/CSE150/data.html)
 > - [Registered Training (pill types)](https://www.tableau.com/learn/tutorials/on-demand/understanding-pill-types): Their videos are great and should be used.  
-
-## Working with Tableau
-
-> - [Let's use the government_data_data4](https://docs.google.com/spreadsheets/d/1uPunkpysrF773ce2QxwqXiYQ3MkxaLCbXBHu3yeASfU/edit#gid=37313239)   
-
-**Tackle the following questions**   
-
-> - *Create a bar chart of the top 20 merchants by sales. Which are the top 2 merchants by sales?*   
 
 # Case Study {data-background=#6897bb}
 
