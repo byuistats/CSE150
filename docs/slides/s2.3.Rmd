@@ -29,7 +29,21 @@ title: "Data vs. Summaries"
 
 Cassirer observes, ... the owner of a herd of four to five hundred cattle could recognize even at a distance whether any were missing and which ones. Here individual groups are recognized and differentiated by some individual characteristic: in so far as one can speak of 'number', it appears not in the form of a specified measured magnitude, but as a kind of concrete 'numerical gestalt', an intuitive quality adhering to a totally unarticulated general impression of quantity. [Hebrew Thought Compared with Greek (Pg. 166)](https://www.goodreads.com/book/show/958876.Hebrew_Thought_Compared_with_Greek)
 
+# Tableau Questions {data-background=#6897bb}
+
 # Activity {data-background=#6897bb}
 
-## Let's play with LEGO
+## How are we doing on data entry?
+
+> - Can you share your data sheet to show the class?
+> - Thinking about this process as representative of all data creation, what did you learn?
+
+## Talk/Listen and Sketch
+
+> 1. **With your partner, go to a white board and talk about what you think you need to show.**
+> 2. Write down a few bulleted questions that you think a customer will be asking when they decide on a bag.
+> 3. Now, try to sketch on the white board a few charts that use your data to answer those questions. [Visualisation Catalog](https://datavizcatalogue.com/)
+> 4. Let's build one of the charts in Tableau.
+> 
+
 
