@@ -118,7 +118,7 @@ A short presentation (4-8 slides) that visualizes child health using the height 
     2. One chart should have visualizations of the health of the children at ~365 days for each country (height adjusted z-scores).
     3. Take the time to explain your concerns about the health of the children of the study based on their z-scores.
 4. One slide should show a plot of the heights of the dutch children over time. Take the time to describe the key takeaways about their growth.
-5. Be creative with the remaining slides.
+
 
 # Case Study 5: Does your birthday make you better at sports?
 
