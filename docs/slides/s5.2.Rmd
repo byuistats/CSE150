@@ -31,8 +31,6 @@ Confidence intervals are like coin flips, just that the probabilities move from 
 
 ## [Comparing Proportional Measures](https://byuistats.github.io/BYUI_CSE150_StatBook/inferential-decision-making.html#comparing-proportions)
 
-*Lets see if we can have a zoom meeting and a slack meeting going at the same time*
-
 > - Moving from the idea of the Matthew effect to measuring the Matthew effect.
 > - How could we use a proportion test to test if the Matthew effect is real?
 > - What are our Null and Alternative hypotheses?
