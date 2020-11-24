@@ -1,0 +1,30 @@
+---
+title: "What is data science? & DS Resumes"
+---
+
+# Supplemental Readings {data-background=#6897bb}
+
+## Data Science in general
+
+- [What is Data Science](https://byuistats.github.io/BYUI_CSE150_StatBook/what-is-data-science.html)
+- [The Data Science Process: What a data scientist actually does day-to-day](https://medium.springboard.com/the-data-science-process-the-complete-laymans-guide-to-what-a-data-scientist-actually-does-ca3e166b7c67)
+
+
+## Data Science Resumes
+
+- [How to Write a Great Data Science Resume](https://www.dataquest.io/blog/how-data-science-resume-cv/)
+- [How to Build an Effective Data Science Resume?](https://www.analyticsvidhya.com/blog/2019/07/how-to-build-effective-data-science-resume-4-key-aspects/)
+- [How to Write the Perfect Data Scientist Resume](https://elitedatascience.com/resume-tips)
+
+# Case Study {data-background=#6897bb}
+
+## TB and the Gates Foundation
+
+The Bill and Melinda Gates Foundation wants to eradicate Tuberculosis (Links to an external site.) (TB).  They have asked your team to use the World Health Organization’s report on TB to guide them on their next steps in fighting this disease. Address the following questions;
+
+> 1. Which countries require our attention?
+> 2. What age groups are of the most concern?
+> 3. Are there differences between males and females?
+> 4. What data science programming language should we use moving forward?
+
+## Group time
