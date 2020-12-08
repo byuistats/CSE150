@@ -20,12 +20,12 @@ package_path <- str_c(base_folder, package_name_text)
 
 ####  Run to create repo locally and on GitHub.  ######
 
-github_info <- dpr_create_github(user, package_name_text)
-
-package_path <- dpr_create_package(list_data = NULL,
-                                      package_name = package_name_text,
-                                      export_folder = base_folder,
-                                       git_remote = github_info$clone_url)
+# github_info <- dpr_create_github(user, package_name_text)
+# 
+# package_path <- dpr_create_package(list_data = NULL,
+#                                       package_name = package_name_text,
+#                                       export_folder = base_folder,
+#                                        git_remote = github_info$clone_url)
 
 ##### dpr_delete_github(user, package_name_text) ####
 
