@@ -57,7 +57,7 @@ cases_clean <- tb_cases %>%
     )) %>%
   select(country, g_whoregion, year, sex, age, age_middle, var, cases)
 
-write_csv('cases_clean_tb.csv')
+write_csv(cases_clean, 'data/cases_clean_tb.csv')
 
 pacman::p_load(DataPushR, fs)
 package_name_text <- "data4tuberculosis"

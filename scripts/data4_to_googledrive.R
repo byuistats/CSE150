@@ -3,6 +3,7 @@ library(googledrive)
 library(googlesheets4)
 library(DataPushR)
 library(gh)
+library(archive)
 #https://github.com/yihui/tinytex/issues/126
 
 csv_files_get <- function(repo_name = "data4benfords"){
@@ -35,11 +36,13 @@ dir_download <- function(x, drive_folder = "data4"){
   
   
   subfolder <- str_extract(x, str_c(drive_folder, "[a-z|A-Z|0-9]{1,}")) %>% 
+    
     str_remove(drive_folder)
+  
   
   newname_path <- fs::path_file(x) %>% 
     fs::path_ext_remove() %>% 
-    str_c("_",drive_folder, ".", fs::path_ext(x))
+    str_c(".", fs::path_ext(x))
   download_path <- str_c(drive_folder,"/", subfolder,"/", newname_path)
   download.file(x, download_path)
   print(newname_path)
@@ -64,7 +67,7 @@ document_download <- function(x){
 
 repo_names <- c("data4benfords", "data4births", "data4marathons", "data4childhealth", "data4tuberculosis")
 
-x <- repo_names <- "data4childhealth"
+#x <- repo_names <- "data4childhealth"
 
 csv_list <- repo_names %>%
   map( ~csv_files_get(repo_name = .x)) %>% 
@@ -76,5 +79,17 @@ repo_names %>%
 
 csv_list %>% map(~dir_download(.x))
 
+
+## now zip each folder
+
+subfolder <- str_remove(repo_names, "data4")
+
+
+zip_create <- function(x) {
+  archive::archive_write_dir(str_c("data4/", x, ".zip"), str_c("data4/", x))
+  }
+
+subfolder |>
+  map(, ~zip_create(.x))
 
 
